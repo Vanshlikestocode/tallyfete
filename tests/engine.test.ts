@@ -44,8 +44,25 @@ describe("sums", () => {
   it("allows £1 of rounding", () => expect(bad(rp("301", "401"))).toEqual([]));
 });
 
+describe("sums: awkward layouts", () => {
+  const bad = (kind: "rp" | "bs", rows: [string, number | null][]) => { const p = page(1, rows.map(([l, v]) => v === null ? [[l, 50]] : [[l, 50], [v.toLocaleString("en-GB"), 320]])); return checkTable(tableOf({ kind, lines: p.lines }, 2026)).filter((s) => !s.ok).map((s) => s.id); };
+  it("accepts a nil sub-total for an empty section", () => expect(bad("rp", [["Donations", 100], ["Grants", 400], ["Sub total", 500], ["Sub total", 0], ["Total receipts", 500]])).toEqual([]));
+  it("doesn't count fixed assets as current assets", () => expect(bad("bs", [["Fixed assets", 1000], ["Debtors", 300], ["Cash at bank", 450], ["Total current assets", 750]])).toEqual([]));
+  it("doesn't let part of a list explain a wrong total", () => expect(bad("rp", [["Donations", 100], ["Grants", 400], ["Fees", 30], ["Total receipts", 430]])).toContain("cast"));
+  it("reads a deficit without brackets as a deficit", () => expect(bad("rp", [["Donations", 100], ["Grants", 400], ["Total receipts", 500], ["Rent", 400], ["Materials", 300], ["Total payments", 700], ["Deficit for the year", 200], ["Cash funds brought forward", 900], ["Cash funds carried forward", 700]])).toEqual([]));
+});
+
 describe("whole documents", () => {
   const st = (pages: Page[], id: string, a = A) => check(pages, a).findings.filter((f) => f.id === id).map((f) => f.status);
+  it("doesn't take the year end as the date of signing", () => {
+    const sign = (d: string) => { const p = rp(); p.lines.push(...page(1, [...Array(14).fill([]), [["Signed on behalf of the trustees by A Person, Chair", 50]], [[d, 50]]]).lines); return st([p], "sign-accounts"); };
+    expect(sign("Accounts to 31 March 2026")).toEqual(["missing"]);
+    expect(sign("12 June 2026")).toEqual(["seen"]);
+  });
+  it("doesn't mistake a bracketed note reference for a placeholder", () => {
+    const left = (t: string) => check([rp(), page(2, [[[t, 50]]])], A).findings.filter((f) => /placeholder|left in|template/i.test(f.id + f.title)).map((f) => f.status);
+    expect(left("Grants are explained further [Note 5] below")).not.toContain("missing");
+  });
   it("flags a company using receipts and payments", () => expect(st([rp()], "basis", { ...A, kind: "company" })).toEqual(["sums"]));
   it("never says missing when a page couldn't be read", () => {
     const blank: Page = { n: 2, width: 595, height: 842, lines: [], readable: false };

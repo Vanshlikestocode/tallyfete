@@ -34,7 +34,7 @@ export function linesOf(items: Item[], page: number): Line[] {
       } else cells.push({ text, x0: it.x, x1: it.x + it.w });
     }
     const clean = cells.flatMap(splitAmounts).map((c) => ({ ...c, text: c.text.trim() })).filter((c) => c.text);
-    return { page, y: row[0].y, h: Math.max(...row.map((i) => i.h)), x0: clean[0]?.x0 ?? 0, x1: clean.at(-1)?.x1 ?? 0, text: clean.map((c) => c.text).join(" ").trim(), cells: clean };
+    return { page, y: row[0].y, h: row.reduce((m, i) => Math.max(m, i.h), 0), x0: clean[0]?.x0 ?? 0, x1: clean.at(-1)?.x1 ?? 0, text: clean.map((c) => c.text).join(" ").trim(), cells: clean };
   }).filter((l) => l.text);
 }
 
@@ -69,12 +69,14 @@ export function amount(raw: string): number | null {
 export function isReadable(lines: Line[]) {
   const t = lines.map((l) => l.text).join(" ");
   if (t.length < 25) return false;
-  return (t.match(/[A-Za-z0-9£,.()' -]/g)?.length ?? 0) / t.length > 0.85 && /\b(the|of|and|to|for|total|charity)\b/i.test(t);
+  const short = t.length < 160;
+  return (t.match(/[A-Za-z0-9£,.()' -]/g)?.length ?? 0) / t.length > 0.85 && (short || /\b(the|of|and|to|for|total|charity)\b/i.test(t));
 }
 
 type PdfPage = {
   getViewport(o: { scale: number }): { width: number; height: number; transform: number[] };
   getTextContent(): Promise<{ items: unknown[] }>;
+  getOperatorList(): Promise<{ fnArray: number[] }>;
 };
 export type PdfDoc = { numPages: number; getPage(n: number): Promise<PdfPage> };
 export const MAX_PAGES = 120;
@@ -93,7 +95,11 @@ export async function readPdf(doc: PdfDoc): Promise<Page[]> {
       items.push({ str: raw.str, x: t[0] * m[4] + t[2] * m[5] + t[4], y: t[1] * m[4] + t[3] * m[5] + t[5], w: raw.width, h });
     }
     const lines = linesOf(items, n);
-    pages.push({ n, width: v.width, height: v.height, lines, readable: isReadable(lines) });
+    let readable = isReadable(lines);
+    // Almost no text: a blank page is fine, but a picture or a page of outlines isn't. (82 to 88 are pdf.js's image operations.)
+    if (!readable && lines.map((l) => l.text).join(" ").length < 25) { const ops = (await p.getOperatorList()).fnArray; readable = ops.length < 150 && !ops.some((o) => o >= 82 && o <= 88); }
+    pages.push({ n, width: v.width, height: v.height, lines, readable });
   }
+  for (let n = MAX_PAGES + 1; n <= Math.min(doc.numPages, 1000); n++) pages.push({ n, width: 595, height: 842, lines: [], readable: false });
   return pages;
 }

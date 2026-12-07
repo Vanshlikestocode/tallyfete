@@ -2,7 +2,7 @@
 import type { Fund, Row, Section, Table } from "./structure.ts";
 
 export type Mark = { page: number; x0: number; x1: number; y: number; h: number; ok: boolean };
-export type Sum = { id: string; ok: boolean; say: string; page: number; marks: Mark[] };
+export type Sum = { prior?: boolean; id: string; ok: boolean; say: string; page: number; marks: Mark[] };
 
 export const money = (n: number) => (n < 0 ? "-" : "") + "£" + Math.abs(n).toLocaleString("en-GB", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
 const round = (n: number) => Math.round(n * 100) / 100;
@@ -56,7 +56,7 @@ function checkBlock(t: Table): Sum[] {
   const out: Sum[] = [], a = anchors(t), tol = t.pence ? 0.011 : 2;
   const add = (id: string, r: Row, c: number, want: number, how: string) => {
     const got = r.v[c]!, ok = Math.abs(got - want) <= tol;
-    out.push({ id, ok, page: r.line.page, marks: [mark(r, c, ok)], say: ok ? "" : `"${r.label || "The total"}" (${colName(t, c)}) shows ${money(got)}, but ${how} ${money(round(want))}.` });
+    out.push({ id, ok, prior: t.cols[c].year === "prior", page: r.line.page, marks: [mark(r, c, ok)], say: ok ? "" : `"${r.label || "The total"}" (${colName(t, c)}) shows ${money(got)}, but ${how} ${money(round(want))}.` });
   };
 
   t.cols.forEach((col, c) => {
@@ -67,26 +67,32 @@ function checkBlock(t: Table): Sum[] {
       if (r === a.close || r === a.net || r === a.open || r === a.move) return;
       if (/total assets|total net assets|total liabilities|less current/i.test(r.label)) return;
       const got = r.v[c]!, tries: number[] = [];
-      // Every run of lines ending just above: items alone, sub-totals alone, and loose items plus sub-totals.
-      let items = 0, subs = 0, loose = 0, n = 0, since: number | null = null;
+      // Runs of lines ending just above and starting at the top, at a heading or after a sub-total: items alone,
+      // sub-totals alone, or loose items plus sub-totals. Never back past the receipts total, or the total of the other half.
+      let items = 0, subs = 0, loose = 0, n = 0, nsubs = 0, since: number | null = null;
       for (let k = i - 1; k >= 0; k--) {
-        const x = t.rows[k].v[c] ?? 0;
-        if (isTotal(t.rows[k].label)) { if (n && since === null) since = items; subs += x; }
+        const row = t.rows[k], x = row.v[c] ?? 0;
+        if (row === a.inc || row === a.exp || row === a.net || row === a.open) { since ??= items; tries.push(items); break; }
+        if (isTotal(row.label)) { if (n && since === null) since = items; subs += x; nsubs++; }
         else { items += x; n++; if (since === null) loose += x; }
-        tries.push(items, subs, loose + subs);
+        const above = k ? t.lines.slice(t.lines.indexOf(t.rows[k - 1].line) + 1, t.lines.indexOf(row.line)) : [];
+        if (k === 0 || isTotal(t.rows[k - 1].label) || t.kind === "bs" && /\b(fixed|tangible) assets/i.test(t.rows[k - 1].label) || above.some((l) => l.cells.length === 1)) { tries.push(items); if (nsubs) tries.push(subs, loose + subs); }
       }
-      if (!n) return;
+      // An empty section: a nil sub-total straight after another one.
+      if (!n || !got && i && isTotal(t.rows[i - 1].label)) return;
       const hit = tries.find((x) => Math.abs(x - got) <= tol);
       if (hit !== undefined) add("cast", r, c, got, "");
       // A line with no label is usually a sub-total, but only a balance sheet is regular enough to say so.
       else if (r.label || t.kind === "bs" && n > 1 && t.rows[i - 1]?.v[c] != null) add(r.label ? "cast" : "bs", r, c, since ?? items, "the lines above add to");
     });
 
-    const inc = val(a.inc), exp = val(a.exp), net = val(a.net), open = val(a.open), close = val(a.close);
+    // "Deficit 5,000" is five thousand down, brackets or not.
+    const down = a.net && /^\(?(deficit|net (payments|expenditure|outgoing|spending))/i.test(a.net.label) && !/surplus|income|receipts|incoming/i.test(a.net.label);
+    const shown = val(a.net), inc = val(a.inc), exp = val(a.exp), net = down && shown !== null ? -Math.abs(shown) : shown, open = val(a.open), close = val(a.close);
     const between = (x: Row, y: Row) => anyOf(t.rows.slice(t.rows.indexOf(x) + 1, Math.max(0, t.rows.indexOf(y))).filter((r) => r !== a.open && r !== a.net && r !== a.move && !/^net |total|^$/i.test(r.label)).map((r) => r.v[c] ?? 0).filter(Boolean));
     if ((t.kind === "rp" || t.kind === "sofa") && inc !== null && exp !== null && a.net && net !== null) {
       const plain = inc - Math.abs(exp), want = between(a.exp!, a.net).map((x) => plain + x).find((w) => Math.abs(w - net) <= tol) ?? plain;
-      add("net", a.net, c, want, "what came in less what went out is");
+      add("net", a.net, c, net === shown || Math.abs(want - net) > tol ? want : shown!, "what came in less what went out is");
     }
     if ((t.kind === "rp" || t.kind === "sofa") && a.close && open !== null && close !== null && (net !== null || (inc !== null && exp !== null))) {
       const base = net ?? inc! - Math.abs(exp!), moved = a.move?.v[c] ?? null;

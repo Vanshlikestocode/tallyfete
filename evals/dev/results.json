@@ -4,11 +4,11 @@
  "cleanDocuments": 10,
  "total": {
   "planted": 197,
-  "caught": 123,
-  "hinted": 47,
-  "missed": 27,
-  "alarms": 32,
-  "clean": 417
+  "caught": 164,
+  "hinted": 28,
+  "missed": 5,
+  "alarms": 1,
+  "clean": 409
  },
  "per": {
   "tar": {
@@ -29,9 +29,9 @@
   },
   "accounts": {
    "planted": 3,
-   "caught": 2,
+   "caught": 3,
    "hinted": 0,
-   "missed": 1,
+   "missed": 0,
    "clean": 10,
    "alarms": 0
   },
@@ -41,7 +41,7 @@
    "hinted": 0,
    "missed": 0,
    "clean": 10,
-   "alarms": 1
+   "alarms": 0
   },
   "basis": {
    "planted": 3,
@@ -61,8 +61,8 @@
   },
   "cast": {
    "planted": 6,
-   "caught": 3,
-   "hinted": 3,
+   "caught": 6,
+   "hinted": 0,
    "missed": 0,
    "clean": 10,
    "alarms": 0
@@ -73,46 +73,38 @@
    "hinted": 0,
    "missed": 0,
    "clean": 10,
-   "alarms": 1
+   "alarms": 0
   },
   "roll": {
    "planted": 3,
-   "caught": 1,
-   "hinted": 2,
+   "caught": 3,
+   "hinted": 0,
    "missed": 0,
-   "clean": 10,
-   "alarms": 1
-  },
-  "bfwd": {
-   "planted": 4,
-   "caught": 1,
-   "hinted": 3,
-   "missed": 0,
-   "clean": 10,
-   "alarms": 2
-  },
-  "agree": {
-   "planted": 6,
-   "caught": 2,
-   "hinted": 4,
-   "missed": 0,
-   "clean": 10,
-   "alarms": 1
-  },
-  "narrative": {
-   "planted": 8,
-   "caught": 0,
-   "hinted": 5,
-   "missed": 3,
    "clean": 10,
    "alarms": 0
   },
-  "income": {
-   "planted": 0,
-   "caught": 0,
+  "bfwd": {
+   "planted": 4,
+   "caught": 4,
    "hinted": 0,
    "missed": 0,
-   "clean": 5,
+   "clean": 10,
+   "alarms": 0
+  },
+  "agree": {
+   "planted": 6,
+   "caught": 6,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "narrative": {
+   "planted": 8,
+   "caught": 6,
+   "hinted": 2,
+   "missed": 0,
+   "clean": 10,
    "alarms": 0
   },
   "tar-number": {
@@ -121,7 +113,7 @@
    "hinted": 1,
    "missed": 0,
    "clean": 10,
-   "alarms": 1
+   "alarms": 0
   },
   "tar-address": {
    "planted": 3,
@@ -133,9 +125,9 @@
   },
   "tar-trustees": {
    "planted": 3,
-   "caught": 1,
-   "hinted": 0,
-   "missed": 2,
+   "caught": 2,
+   "hinted": 1,
+   "missed": 0,
    "clean": 10,
    "alarms": 0
   },
@@ -149,19 +141,19 @@
   },
   "tar-appoint": {
    "planted": 3,
-   "caught": 3,
-   "hinted": 0,
+   "caught": 0,
+   "hinted": 3,
    "missed": 0,
    "clean": 10,
-   "alarms": 2
+   "alarms": 0
   },
   "tar-purposes": {
    "planted": 3,
-   "caught": 2,
-   "hinted": 1,
-   "missed": 0,
+   "caught": 0,
+   "hinted": 2,
+   "missed": 1,
    "clean": 10,
-   "alarms": 2
+   "alarms": 0
   },
   "tar-benefit": {
    "planted": 4,
@@ -173,35 +165,35 @@
   },
   "tar-achieve": {
    "planted": 3,
-   "caught": 2,
-   "hinted": 0,
+   "caught": 0,
+   "hinted": 2,
    "missed": 1,
    "clean": 10,
-   "alarms": 3
+   "alarms": 0
   },
   "tar-reserves": {
    "planted": 5,
    "caught": 3,
-   "hinted": 0,
-   "missed": 2,
+   "hinted": 2,
+   "missed": 0,
    "clean": 10,
    "alarms": 0
   },
   "sign-tar": {
    "planted": 4,
-   "caught": 1,
-   "hinted": 3,
+   "caught": 4,
+   "hinted": 0,
    "missed": 0,
    "clean": 10,
-   "alarms": 1
+   "alarms": 0
   },
   "sign-accounts": {
    "planted": 4,
-   "caught": 0,
-   "hinted": 4,
+   "caught": 4,
+   "hinted": 0,
    "missed": 0,
    "clean": 10,
-   "alarms": 1
+   "alarms": 0
   },
   "dates-order": {
    "planted": 4,
@@ -213,11 +205,11 @@
   },
   "year": {
    "planted": 4,
-   "caught": 2,
+   "caught": 4,
    "hinted": 0,
-   "missed": 2,
+   "missed": 0,
    "clean": 10,
-   "alarms": 1
+   "alarms": 0
   },
   "ier-145": {
    "planted": 3,
@@ -237,8 +229,8 @@
   },
   "ier-records": {
    "planted": 3,
-   "caught": 1,
-   "hinted": 2,
+   "caught": 3,
+   "hinted": 0,
    "missed": 0,
    "clean": 10,
    "alarms": 0
@@ -257,7 +249,7 @@
    "hinted": 0,
    "missed": 0,
    "clean": 10,
-   "alarms": 1
+   "alarms": 0
   },
   "ier-identity": {
    "planted": 4,
@@ -265,47 +257,15 @@
    "hinted": 0,
    "missed": 1,
    "clean": 10,
-   "alarms": 1
-  },
-  "placeholder": {
-   "planted": 4,
-   "caught": 3,
-   "hinted": 0,
-   "missed": 1,
-   "clean": 0,
    "alarms": 0
   },
   "crosscast": {
    "planted": 5,
-   "caught": 2,
-   "hinted": 3,
+   "caught": 5,
+   "hinted": 0,
    "missed": 0,
    "clean": 8,
    "alarms": 0
-  },
-  "ier-oldact": {
-   "planted": 3,
-   "caught": 3,
-   "hinted": 0,
-   "missed": 0,
-   "clean": 1,
-   "alarms": 1
-  },
-  "deficit": {
-   "planted": 4,
-   "caught": 0,
-   "hinted": 0,
-   "missed": 4,
-   "clean": 0,
-   "alarms": 0
-  },
-  "ier-opinion": {
-   "planted": 3,
-   "caught": 2,
-   "hinted": 0,
-   "missed": 1,
-   "clean": 2,
-   "alarms": 2
   },
   "n-cio": {
    "planted": 0,
@@ -317,40 +277,40 @@
   },
   "bs": {
    "planted": 5,
-   "caught": 0,
-   "hinted": 4,
-   "missed": 1,
+   "caught": 5,
+   "hinted": 0,
+   "missed": 0,
    "clean": 5,
    "alarms": 0
   },
   "notes": {
    "planted": 4,
-   "caught": 0,
-   "hinted": 4,
+   "caught": 4,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 5,
+   "alarms": 1
+  },
+  "comparatives": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
    "missed": 0,
    "clean": 5,
    "alarms": 0
   },
-  "comparatives": {
-   "planted": 3,
-   "caught": 2,
-   "hinted": 0,
-   "missed": 1,
-   "clean": 5,
-   "alarms": 1
-  },
   "tar-review": {
    "planted": 3,
-   "caught": 2,
-   "hinted": 1,
+   "caught": 0,
+   "hinted": 3,
    "missed": 0,
    "clean": 5,
-   "alarms": 1
+   "alarms": 0
   },
   "ier-form": {
    "planted": 3,
-   "caught": 2,
-   "hinted": 1,
+   "caught": 3,
+   "hinted": 0,
    "missed": 0,
    "clean": 5,
    "alarms": 0
@@ -358,8 +318,8 @@
   "ier-qualified": {
    "planted": 3,
    "caught": 1,
-   "hinted": 1,
-   "missed": 1,
+   "hinted": 2,
+   "missed": 0,
    "clean": 2,
    "alarms": 0
   },
@@ -389,9 +349,9 @@
   },
   "n-trusteepay": {
    "planted": 3,
-   "caught": 1,
+   "caught": 3,
    "hinted": 0,
-   "missed": 2,
+   "missed": 0,
    "clean": 5,
    "alarms": 0
   },
@@ -401,7 +361,7 @@
    "hinted": 0,
    "missed": 0,
    "clean": 5,
-   "alarms": 2
+   "alarms": 0
   },
   "n-fee": {
    "planted": 3,
@@ -414,10 +374,10 @@
   "n-staff": {
    "planted": 3,
    "caught": 2,
-   "hinted": 0,
-   "missed": 1,
+   "hinted": 1,
+   "missed": 0,
    "clean": 5,
-   "alarms": 3
+   "alarms": 0
   },
   "n-60k": {
    "planted": 3,
@@ -430,8 +390,8 @@
   "n-related": {
    "planted": 2,
    "caught": 0,
-   "hinted": 0,
-   "missed": 2,
+   "hinted": 1,
+   "missed": 1,
    "clean": 5,
    "alarms": 0
   },
@@ -441,7 +401,7 @@
    "hinted": 1,
    "missed": 1,
    "clean": 5,
-   "alarms": 2
+   "alarms": 0
   },
   "ier-company": {
    "planted": 2,
@@ -469,11 +429,11 @@
   },
   "tar-plans": {
    "planted": 3,
-   "caught": 3,
-   "hinted": 0,
+   "caught": 0,
+   "hinted": 3,
    "missed": 0,
    "clean": 3,
-   "alarms": 1
+   "alarms": 0
   },
   "tar-volunteers": {
    "planted": 3,
@@ -482,6 +442,1225 @@
    "missed": 0,
    "clean": 3,
    "alarms": 0
+  },
+  "placeholder": {
+   "planted": 4,
+   "caught": 4,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 0,
+   "alarms": 0
+  },
+  "ier-oldact": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 0,
+   "alarms": 0
+  },
+  "deficit": {
+   "planted": 4,
+   "caught": 4,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 0,
+   "alarms": 0
+  },
+  "ier-opinion": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 0,
+   "alarms": 0
   }
- }
+ },
+ "docs": [
+  {
+   "id": "roll",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "brought-forward balances raised by 250.00 in both years (and 2024 opening), closing balance left, so this year no longer rolls",
+   "got": "caught"
+  },
+  {
+   "id": "bfwd",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "last year's opening and closing balance both 80.10 higher, so 2026 opening is not 2025 closing",
+   "got": "caught"
+  },
+  {
+   "id": "net",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "last year's surplus shown 100.00 too high (opening balance adjusted so it still rolls)",
+   "got": "caught"
+  },
+  {
+   "id": "cast",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "minibus fuel printed 4,061.38 instead of 4,016.38 (digits transposed); totals unchanged",
+   "got": "caught"
+  },
+  {
+   "id": "tar-number",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "registered charity number removed from the heading and the report",
+   "got": "caught"
+  },
+  {
+   "id": "tar-govdoc",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "sentence naming the constitution cut from the report",
+   "got": "caught"
+  },
+  {
+   "id": "tar-benefit",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "reference to the Commission’s public benefit guidance reworded away",
+   "got": "caught"
+  },
+  {
+   "id": "narrative",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "total receipts in the report given as 33,456.47 (accounts 34,356.47)",
+   "got": "caught"
+  },
+  {
+   "id": "tar-reserves",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "reserves policy paragraph replaced by a remark about the minibus",
+   "got": "caught"
+  },
+  {
+   "id": "placeholder",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "leftover “XXX volunteers … [Owen to check number]” in the thanks paragraph",
+   "got": "caught"
+  },
+  {
+   "id": "sign-tar",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "report signature line left blank and undated",
+   "got": "caught"
+  },
+  {
+   "id": "position",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "statement of assets and liabilities page dropped; accounts signature moved to foot of the receipts and payments page",
+   "got": "caught"
+  },
+  {
+   "id": "dates-order",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "examiner’s report dated 2nd June 2026, a week before the committee approved the accounts",
+   "got": "caught"
+  },
+  {
+   "id": "ier-identity",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "examiner’s address cut from the head of the report",
+   "got": "caught"
+  },
+  {
+   "id": "ier-145",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "reference to section 145 removed from the basis paragraph",
+   "got": "caught"
+  },
+  {
+   "id": "ier-accord",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "second statement (accounts accord with records) cut",
+   "got": "caught"
+  },
+  {
+   "id": "tar",
+   "charity": "Thistlewick Vale Good Neighbours",
+   "where": "annual report of the committee left out of the pack",
+   "got": "caught"
+  },
+  {
+   "id": "funds",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "fund columns removed from the account and fund column from the assets statement, leaving one Total column although restricted kitchen money is received",
+   "got": "caught"
+  },
+  {
+   "id": "net",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "last year's net receipts shown 90 too low (funds b/f adjusted to still roll)",
+   "got": "caught"
+  },
+  {
+   "id": "crosscast",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "restricted column: kitchen appeal and grant differ from the total column by +/- 300 (two rows no longer add across, columns still add)",
+   "got": "caught"
+  },
+  {
+   "id": "agree",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "current account balance on the assets statement 198 lower, so cash does not equal closing cash funds",
+   "got": "caught"
+  },
+  {
+   "id": "year",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "the assets and liabilities statement is headed 30 June 2025",
+   "got": "caught"
+  },
+  {
+   "id": "tar-govdoc",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "type of governing document row deleted from section B",
+   "got": "caught"
+  },
+  {
+   "id": "tar-address",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "principal address row deleted from section A",
+   "got": "caught"
+  },
+  {
+   "id": "tar-achieve",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "section D main achievements box left with a heading remark only",
+   "got": "missed"
+  },
+  {
+   "id": "tar-reserves",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "reserves policy row left blank in section E",
+   "got": "hinted"
+  },
+  {
+   "id": "sign-accounts",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "signature and date boxes under the assets statement left empty",
+   "got": "caught"
+  },
+  {
+   "id": "ier-oldact",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "examiner’s report cites the Charities Act 1993 instead of 2011",
+   "got": "caught"
+  },
+  {
+   "id": "ier-directions",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "clause about the Commission’s Directions cut",
+   "got": "caught"
+  },
+  {
+   "id": "ier-understanding",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "proper-understanding statement cut to “I have no concerns.”",
+   "got": "caught"
+  },
+  {
+   "id": "basis",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "answers say the charity is a company, yet it files receipts and payments accounts (document unchanged)",
+   "got": "caught"
+  },
+  {
+   "id": "position",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "section B statement of assets and liabilities left out",
+   "got": "caught"
+  },
+  {
+   "id": "ier",
+   "charity": "Pennyhithe and Sallow Green Village Hall",
+   "where": "examiner’s report left out",
+   "got": "caught"
+  },
+  {
+   "id": "basis",
+   "charity": "Marrowdale Foodshare",
+   "where": "an extra 95,000 restricted grant and matching pantry spending: income goes over the 250,000 limit for a year ending Aug 2026, still receipts and payments",
+   "got": "caught"
+  },
+  {
+   "id": "deficit",
+   "charity": "Marrowdale Foodshare",
+   "where": "34,000 of wages moved from General to the restricted pantry column, leaving the restricted fund overdrawn with no explanation in the report",
+   "got": "caught"
+  },
+  {
+   "id": "roll",
+   "charity": "Marrowdale Foodshare",
+   "where": "last year’s opening balance shown 1,000 too low, so 2025 column does not roll to its closing figure",
+   "got": "caught"
+  },
+  {
+   "id": "crosscast",
+   "charity": "Marrowdale Foodshare",
+   "where": "Total 2026 cells of two payment rows (rent, van running) swapped, so neither row adds across",
+   "got": "caught"
+  },
+  {
+   "id": "cast",
+   "charity": "Marrowdale Foodshare",
+   "where": "“IT, phones, till” printed 2,460 in the 2025 column (should be 2,640); total unchanged",
+   "got": "caught"
+  },
+  {
+   "id": "agree",
+   "charity": "Marrowdale Foodshare",
+   "where": "Savings balance on the assets and liabilities statement 1,080 higher than needed, total cash does not match closing funds",
+   "got": "caught"
+  },
+  {
+   "id": "year",
+   "charity": "Marrowdale Foodshare",
+   "where": "receipts and payments account headed “year ended 31 August 2025”",
+   "got": "caught"
+  },
+  {
+   "id": "tar-trustees",
+   "charity": "Marrowdale Foodshare",
+   "where": "list of trustees’ names replaced by a bare statement that there are seven",
+   "got": "caught"
+  },
+  {
+   "id": "tar-purposes",
+   "charity": "Marrowdale Foodshare",
+   "where": "purposes section removed from the report",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-achieve",
+   "charity": "Marrowdale Foodshare",
+   "where": "“The year in numbers” achievements section deleted; only the shop opening hours remain",
+   "got": "hinted"
+  },
+  {
+   "id": "narrative",
+   "charity": "Marrowdale Foodshare",
+   "where": "total payments quoted in the report 1,800 less than the account",
+   "got": "caught"
+  },
+  {
+   "id": "sign-tar",
+   "charity": "Marrowdale Foodshare",
+   "where": "report signature and date left as blank underlines",
+   "got": "caught"
+  },
+  {
+   "id": "ier-records",
+   "charity": "Marrowdale Foodshare",
+   "where": "first statement (records kept under section 130) removed, list renumbered",
+   "got": "caught"
+  },
+  {
+   "id": "ier-opinion",
+   "charity": "Marrowdale Foodshare",
+   "where": "added sentence: in my opinion the accounts give a true and fair view",
+   "got": "caught"
+  },
+  {
+   "id": "ier-understanding",
+   "charity": "Marrowdale Foodshare",
+   "where": "proper-understanding statement replaced by thanks to the treasurer",
+   "got": "caught"
+  },
+  {
+   "id": "accounts",
+   "charity": "Marrowdale Foodshare",
+   "where": "receipts and payments account sheet left out",
+   "got": "caught"
+  },
+  {
+   "id": "deficit",
+   "charity": "Brindlemere Ponies for All",
+   "where": "41,000 of groom wages charged to the restricted arena/bursary column instead of unrestricted, so restricted funds are overdrawn and the report does not say so",
+   "got": "caught"
+  },
+  {
+   "id": "roll",
+   "charity": "Brindlemere Ponies for All",
+   "where": "last year’s opening balance shown as 2,700 higher so that column does not roll",
+   "got": "caught"
+  },
+  {
+   "id": "bfwd",
+   "charity": "Brindlemere Ponies for All",
+   "where": "last year’s opening and closing figures both 615 lower; this year’s opening left alone",
+   "got": "caught"
+  },
+  {
+   "id": "crosscast",
+   "charity": "Brindlemere Ponies for All",
+   "where": "unrestricted cells of farrier and saddlery rows changed by +450/-450, rows no longer add across",
+   "got": "caught"
+  },
+  {
+   "id": "cast",
+   "charity": "Brindlemere Ponies for All",
+   "where": "deposit interest row (1,046) deleted from the unrestricted and total columns’ list; totals unchanged",
+   "got": "caught"
+  },
+  {
+   "id": "dates-order",
+   "charity": "Brindlemere Ponies for All",
+   "where": "trustees’ report and accounts approved 14 October 2026, before the 31 October year end",
+   "got": "caught"
+  },
+  {
+   "id": "tar-address",
+   "charity": "Brindlemere Ponies for All",
+   "where": "principal office address replaced by a vague sentence; contact page has no address either",
+   "got": "caught"
+  },
+  {
+   "id": "tar-trustees",
+   "charity": "Brindlemere Ponies for All",
+   "where": "trustees’ names removed from the report",
+   "got": "caught"
+  },
+  {
+   "id": "tar-benefit",
+   "charity": "Brindlemere Ponies for All",
+   "where": "statement on Commission guidance replaced with a claim of public benefit",
+   "got": "hinted"
+  },
+  {
+   "id": "narrative",
+   "charity": "Brindlemere Ponies for All",
+   "where": "income in the report includes the 2,500 tractor sale so disagrees with the accounts",
+   "got": "caught"
+  },
+  {
+   "id": "placeholder",
+   "charity": "Brindlemere Ponies for All",
+   "where": "“[insert]” left in the finances paragraph",
+   "got": "caught"
+  },
+  {
+   "id": "ier-oldact",
+   "charity": "Brindlemere Ponies for All",
+   "where": "examiner’s report says Charities Act 1993",
+   "got": "caught"
+  },
+  {
+   "id": "ier-directions",
+   "charity": "Brindlemere Ponies for All",
+   "where": "sentence on Commission Directions replaced by one about vouchers",
+   "got": "caught"
+  },
+  {
+   "id": "ier-identity",
+   "charity": "Brindlemere Ponies for All",
+   "where": "examiner’s report is undated",
+   "got": "caught"
+  },
+  {
+   "id": "tar",
+   "charity": "Brindlemere Ponies for All",
+   "where": "Report of the Trustees left out (and struck from the contents)",
+   "got": "caught"
+  },
+  {
+   "id": "funds",
+   "charity": "Orrelby Youth Brass",
+   "where": "the two fund accounts are merged into one with no mention of fund types, though the report says tour money is restricted",
+   "got": "hinted"
+  },
+  {
+   "id": "net",
+   "charity": "Orrelby Youth Brass",
+   "where": "general fund, 2025 column: surplus shown as 1,350 instead of computed figure (opening adjusted)",
+   "got": "caught"
+  },
+  {
+   "id": "cast",
+   "charity": "Orrelby Youth Brass",
+   "where": "tour fund: sponsored blow line shown 1,660 instead of 1,642; total receipts unchanged",
+   "got": "caught"
+  },
+  {
+   "id": "agree",
+   "charity": "Orrelby Youth Brass",
+   "where": "bank balance and total on the assets and liabilities statement 450 lower than the account balances",
+   "got": "caught"
+  },
+  {
+   "id": "tar-number",
+   "charity": "Orrelby Youth Brass",
+   "where": "charity number deleted everywhere",
+   "got": "caught"
+  },
+  {
+   "id": "year",
+   "charity": "Orrelby Youth Brass",
+   "where": "examiner’s report refers to the year ended 30 September 2025",
+   "got": "caught"
+  },
+  {
+   "id": "ier-145",
+   "charity": "Orrelby Youth Brass",
+   "where": "reference to section 145 taken out of both places",
+   "got": "caught"
+  },
+  {
+   "id": "ier-opinion",
+   "charity": "Orrelby Youth Brass",
+   "where": "basis paragraph calls the work an audit and gives a view that the accounts present fairly",
+   "got": "caught"
+  },
+  {
+   "id": "ier-accord",
+   "charity": "Orrelby Youth Brass",
+   "where": "words about accounts according with the records removed",
+   "got": "caught"
+  },
+  {
+   "id": "tar-purposes",
+   "charity": "Orrelby Youth Brass",
+   "where": "sentence giving the charity’s purpose replaced with chat",
+   "got": "missed"
+  },
+  {
+   "id": "narrative",
+   "charity": "Orrelby Youth Brass",
+   "where": "general fund income in the report 990 higher than the account",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-reserves",
+   "charity": "Orrelby Youth Brass",
+   "where": "reserves policy and amount removed, only the basses sentence kept",
+   "got": "caught"
+  },
+  {
+   "id": "sign-accounts",
+   "charity": "Orrelby Youth Brass",
+   "where": "accounts carry the treasurer’s name but no signature or date",
+   "got": "caught"
+  },
+  {
+   "id": "basis",
+   "charity": "Orrelby Youth Brass",
+   "where": "answers say the charity is a company although it files receipts and payments accounts (document unchanged)",
+   "got": "caught"
+  },
+  {
+   "id": "accounts",
+   "charity": "Orrelby Youth Brass",
+   "where": "both receipts and payments accounts left out",
+   "got": "caught"
+  },
+  {
+   "id": "comparatives",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "2025 columns removed from the SoFA, balance sheet and every note, and the comparative notes removed",
+   "got": "caught"
+  },
+  {
+   "id": "deficit",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "36,000 of staff costs moved to restricted funds so the restricted column closes overdrawn; nothing in the report explains it",
+   "got": "caught"
+  },
+  {
+   "id": "bfwd",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "2025 opening and closing unrestricted funds (and the 2025 balance sheet and notes) all 900 higher; 2026 opening left",
+   "got": "caught"
+  },
+  {
+   "id": "notes",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "note 5 hardship payments and note total 1,300 higher than the charitable activities line on the SoFA",
+   "got": "caught"
+  },
+  {
+   "id": "crosscast",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "SoFA 2026 total column: “raising funds” shown 9,415 and “charitable activities” 1,000 lower, so those rows do not add across",
+   "got": "caught"
+  },
+  {
+   "id": "bs",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "balance sheet: “net current assets” 2026 overstated by 1,090, total net assets unchanged",
+   "got": "caught"
+  },
+  {
+   "id": "tar-address",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "principal office line deleted from the report",
+   "got": "caught"
+  },
+  {
+   "id": "tar-appoint",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "trustee appointment sentence replaced by one about meetings and delegation",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-benefit",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "public benefit guidance statement weakened so it does not mention the guidance",
+   "got": "caught"
+  },
+  {
+   "id": "tar-review",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "Financial review section removed, reserves paragraph kept",
+   "got": "hinted"
+  },
+  {
+   "id": "dates-order",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "examiner’s report dated 29 September 2026, before the trustees approved on 6 October",
+   "got": "caught"
+  },
+  {
+   "id": "ier-directions",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "following the Commission’s Directions replaced by “good professional practice”",
+   "got": "caught"
+  },
+  {
+   "id": "ier-qualified",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "listed-body membership replaced by “suitably qualified and experienced”, and ACA dropped from signature",
+   "got": "hinted"
+  },
+  {
+   "id": "ier-form",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "third statement (form and content) omitted, as if this were receipts and payments",
+   "got": "caught"
+  },
+  {
+   "id": "n-sorp",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "note 1 names SORP 2005",
+   "got": "caught"
+  },
+  {
+   "id": "n-pbe",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "public benefit entity sentence cut",
+   "got": "caught"
+  },
+  {
+   "id": "n-fee",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "examiner’s fee line removed from note 5 (merged into “Legal and professional”) and sentence deleted",
+   "got": "caught"
+  },
+  {
+   "id": "n-60k",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "sentence about employees over £60,000 removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-trusteepay",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "sentence on trustee remuneration removed, expenses sentence kept",
+   "got": "caught"
+  },
+  {
+   "id": "n-related",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "statement that there were no related party transactions removed",
+   "got": "missed"
+  },
+  {
+   "id": "accounts",
+   "charity": "Tarnside Debt Advice Point",
+   "where": "Statement of financial activities left out",
+   "got": "caught"
+  },
+  {
+   "id": "cast",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "SoFA 2025: unrestricted “Other trading activities” (and 2025 total) printed 1,000 low; total income unchanged",
+   "got": "caught"
+  },
+  {
+   "id": "agree",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "balance sheet bank, net assets and unrestricted funds all 3,000 lower than the SoFA closing funds",
+   "got": "caught"
+  },
+  {
+   "id": "bs",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "2025 balance sheet: current assets subtotal 500 too high",
+   "got": "caught"
+  },
+  {
+   "id": "notes",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "trade debtors and total in note 8 both 360 higher than the balance sheet",
+   "got": "caught"
+  },
+  {
+   "id": "tar-trustees",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "trustees’ names removed from the reference page, replaced by “details held at Companies House”",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-purposes",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "heading and paragraph giving the charity’s objects removed",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-review",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "financial position section removed; reserves policy kept",
+   "got": "hinted"
+  },
+  {
+   "id": "narrative",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "total income in the financial review 318,572 (digits of 315,872 transposed)",
+   "got": "caught"
+  },
+  {
+   "id": "tar-reserves",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "reserves policy and amount replaced by “under review”",
+   "got": "hinted"
+  },
+  {
+   "id": "placeholder",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "“[DN – client to provide wording]” left under a Principal risks heading",
+   "got": "caught"
+  },
+  {
+   "id": "ier-company",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "clause that no audit is required under Part 16 removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-qualified",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "examiner claims membership of a body that is not listed (Institute of Certified Bookkeepers); firm and letters changed to match",
+   "got": "hinted"
+  },
+  {
+   "id": "ier-qualified",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "whole paragraph naming the listed body removed; firm name shortened and letters dropped",
+   "got": "caught"
+  },
+  {
+   "id": "ier-opinion",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "true and fair opinion sentence added",
+   "got": "caught"
+  },
+  {
+   "id": "ier-records",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "statement 1 (section 386 records) removed and list renumbered",
+   "got": "caught"
+  },
+  {
+   "id": "ier-accord",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "statement 2 (accord with records) removed and list renumbered",
+   "got": "caught"
+  },
+  {
+   "id": "n-ie",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "subheading “incorporating an income and expenditure account” removed from the SoFA",
+   "got": "hinted"
+  },
+  {
+   "id": "n-company-bs",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "s477 exemption and s476 member statements removed, the directors’ responsibility and small companies wording kept",
+   "got": "caught"
+  },
+  {
+   "id": "sign-accounts",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "balance sheet signature and approval date left as dotted lines",
+   "got": "caught"
+  },
+  {
+   "id": "n-funds",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "note 10 movement in funds removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-sorp",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "reference to the Charities SORP removed, FRS 102 and the Companies Act kept",
+   "got": "hinted"
+  },
+  {
+   "id": "n-going",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "going concern policy removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-fee",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "examiner’s fee disclosure removed and the analysis row renamed “Governance”",
+   "got": "caught"
+  },
+  {
+   "id": "n-trusteeexp",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "trustees’ expenses paragraph removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-staff",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "average number of employees table removed",
+   "got": "hinted"
+  },
+  {
+   "id": "n-60k",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "sentence on emoluments over £60,000 removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-related",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "“no related party transactions” sentence replaced by one about the guarantee",
+   "got": "hinted"
+  },
+  {
+   "id": "ier",
+   "charity": "Kestrelby Furniture Reuse Limited",
+   "where": "examiner’s report left out and removed from the contents",
+   "got": "caught"
+  },
+  {
+   "id": "comparatives",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "all 2025 columns and the comparative statement and funds tables removed",
+   "got": "caught"
+  },
+  {
+   "id": "crosscast",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "restricted column cells of exhibitions and community projects changed by +600/-600 so those rows do not add across",
+   "got": "caught"
+  },
+  {
+   "id": "deficit",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "18,000 of community project cost moved from general to restricted funds: restricted funds close overdrawn, no mention in the report",
+   "got": "caught"
+  },
+  {
+   "id": "agree",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "balance sheet cash, net assets and general fund all 2,420 higher than the SoFA",
+   "got": "caught"
+  },
+  {
+   "id": "bs",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "2026 “Total current assets” on the balance sheet 700 less than its parts; everything below unchanged",
+   "got": "caught"
+  },
+  {
+   "id": "year",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "the balance sheet is headed “at 31 December 2025”",
+   "got": "caught"
+  },
+  {
+   "id": "tar-volunteers",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "volunteers section removed",
+   "got": "caught"
+  },
+  {
+   "id": "narrative",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "expenditure in the report overstated by 8,100",
+   "got": "caught"
+  },
+  {
+   "id": "tar-reserves",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "reserves paragraph replaced by a comment on the cash position",
+   "got": "caught"
+  },
+  {
+   "id": "tar-plans",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "plans for the future section removed",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-appoint",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "recruitment and appointment of trustees replaced by a line on board meetings",
+   "got": "hinted"
+  },
+  {
+   "id": "sign-tar",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "approval date and signature removed from the report, chair’s name only",
+   "got": "caught"
+  },
+  {
+   "id": "ier-company",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "sentence that Part 16 audit is not required removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-145",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "section 145 references reworded out",
+   "got": "caught"
+  },
+  {
+   "id": "ier-form",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "statement on section 396 accounting requirements removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-understanding",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "proper-understanding statement replaced by thanks",
+   "got": "caught"
+  },
+  {
+   "id": "n-ie",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "words “and income and expenditure account” dropped from the SoFA heading and footnote",
+   "got": "caught"
+  },
+  {
+   "id": "n-company-bs",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "section 477/476 audit exemption sentence removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-sorp",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "note 1 names the 2019 SORP though the year began on 1 January 2026",
+   "got": "caught"
+  },
+  {
+   "id": "n-pbe",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "public benefit entity statement swapped for place of registration",
+   "got": "caught"
+  },
+  {
+   "id": "n-fee",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "sentence giving the examiner’s fee removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-staff",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "average headcount sentence removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-trusteepay",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "statement that trustees are not paid removed",
+   "got": "caught"
+  },
+  {
+   "id": "tar",
+   "charity": "Ludmoor Arts Exchange Ltd",
+   "where": "trustees’ annual report replaced by a title page",
+   "got": "caught"
+  },
+  {
+   "id": "comparatives",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "the figures for the year to 31 December 2025 removed from every statement and note",
+   "got": "caught"
+  },
+  {
+   "id": "cast",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "utilities in the unrestricted and total columns printed 8,195 (should be 8,915); total expenditure unchanged",
+   "got": "caught"
+  },
+  {
+   "id": "agree",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "on the balance sheet, cash, net assets and unrestricted funds are each 540 below the SoFA closing figure",
+   "got": "caught"
+  },
+  {
+   "id": "bs",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "balance sheet fixed assets subtotal for 2026 shown 1,000 too high",
+   "got": "caught"
+  },
+  {
+   "id": "notes",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "note 6: investment loss 6,420 and closing value 180 lower than the balance sheet (and SoFA loss 6,240)",
+   "got": "caught"
+  },
+  {
+   "id": "tar-number",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "registered number removed from the report; given nowhere",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-appoint",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "sentence on nomination and co-option of trustees replaced by one on meetings",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-achieve",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "the paragraph on the period’s work removed, leaving only activities in general terms",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-volunteers",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "paragraph about volunteers removed",
+   "got": "caught"
+  },
+  {
+   "id": "narrative",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "reserves figure in the report 70,778 (unrestricted funds are 77,708)",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-plans",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "section on future plans removed",
+   "got": "hinted"
+  },
+  {
+   "id": "sign-accounts",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "two blank lines in place of signatures on the balance sheet, no approval date",
+   "got": "caught"
+  },
+  {
+   "id": "n-funds",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "note 8 on the movement of funds removed",
+   "got": "hinted"
+  },
+  {
+   "id": "n-pbe",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "public benefit entity sentence removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-going",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "going concern sentence removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-trusteepay",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "no-remuneration statement replaced by a remark that trustees give time willingly",
+   "got": "caught"
+  },
+  {
+   "id": "n-trusteeexp",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "words “and claimed no expenses” cut",
+   "got": "caught"
+  },
+  {
+   "id": "placeholder",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "“xx/xx/xxxx” left in note 8",
+   "got": "caught"
+  },
+  {
+   "id": "ier-records",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "statement on keeping records under section 130 removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-form",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "third statement (form and content under the 2008 Regulations) removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-identity",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "examiner’s name removed, signed with initials only",
+   "got": "missed"
+  },
+  {
+   "id": "position",
+   "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+   "where": "balance sheet left out, approval and signature kept",
+   "got": "caught"
+  },
+  {
+   "id": "funds",
+   "charity": "Saltmarrow Family Centre",
+   "where": "unrestricted/restricted columns removed from the SoFA and balance sheet, and the funds note and comparative removed, though the report speaks of restricted grants",
+   "got": "caught"
+  },
+  {
+   "id": "bfwd",
+   "charity": "Saltmarrow Family Centre",
+   "where": "2025 opening and closing unrestricted funds, 2025 bank and funds note all 1,040 lower; 2026 opening left",
+   "got": "caught"
+  },
+  {
+   "id": "bs",
+   "charity": "Saltmarrow Family Centre",
+   "where": "balance sheet: net assets for 2026 do not equal fixed plus net current assets (net current assets 400 too low)",
+   "got": "caught"
+  },
+  {
+   "id": "notes",
+   "charity": "Saltmarrow Family Centre",
+   "where": "note 2: Early Years Partnership and the note total 2,500 less than donations and grants on the SoFA",
+   "got": "caught"
+  },
+  {
+   "id": "dates-order",
+   "charity": "Saltmarrow Family Centre",
+   "where": "examiner’s report dated 1 March 2027, before the trustees approved the accounts on 22 March",
+   "got": "caught"
+  },
+  {
+   "id": "tar-govdoc",
+   "charity": "Saltmarrow Family Centre",
+   "where": "constitution sentence changed so no governing document is named",
+   "got": "caught"
+  },
+  {
+   "id": "tar-benefit",
+   "charity": "Saltmarrow Family Centre",
+   "where": "public benefit guidance sentence replaced with “think hard about what will do most good”",
+   "got": "caught"
+  },
+  {
+   "id": "tar-volunteers",
+   "charity": "Saltmarrow Family Centre",
+   "where": "volunteers paragraph deleted",
+   "got": "caught"
+  },
+  {
+   "id": "tar-review",
+   "charity": "Saltmarrow Family Centre",
+   "where": "the “How the money went” review deleted, reserves kept",
+   "got": "hinted"
+  },
+  {
+   "id": "narrative",
+   "charity": "Saltmarrow Family Centre",
+   "where": "income in the report 6,000 less than the accounts (town council grant left out)",
+   "got": "caught"
+  },
+  {
+   "id": "tar-plans",
+   "charity": "Saltmarrow Family Centre",
+   "where": "Looking ahead section deleted",
+   "got": "hinted"
+  },
+  {
+   "id": "sign-tar",
+   "charity": "Saltmarrow Family Centre",
+   "where": "report signature and meeting date blank",
+   "got": "caught"
+  },
+  {
+   "id": "n-funds",
+   "charity": "Saltmarrow Family Centre",
+   "where": "note 8 (fund movements) removed and its reference left on the SoFA",
+   "got": "missed"
+  },
+  {
+   "id": "n-sorp",
+   "charity": "Saltmarrow Family Centre",
+   "where": "SORP and FRS 102 reference replaced by “normal accounting practice”",
+   "got": "caught"
+  },
+  {
+   "id": "n-going",
+   "charity": "Saltmarrow Family Centre",
+   "where": "going concern wording cut, budgets sentence kept",
+   "got": "caught"
+  },
+  {
+   "id": "n-staff",
+   "charity": "Saltmarrow Family Centre",
+   "where": "average staff number sentence removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-60k",
+   "charity": "Saltmarrow Family Centre",
+   "where": "sentence on £60,000 removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-trusteeexp",
+   "charity": "Saltmarrow Family Centre",
+   "where": "trustee expenses sentence removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-oldact",
+   "charity": "Saltmarrow Family Centre",
+   "where": "examiner’s report cites the 1993 Act",
+   "got": "caught"
+  },
+  {
+   "id": "ier-directions",
+   "charity": "Saltmarrow Family Centre",
+   "where": "reference to the Commission’s Directions cut",
+   "got": "caught"
+  },
+  {
+   "id": "ier-accord",
+   "charity": "Saltmarrow Family Centre",
+   "where": "second bullet (accord with records) cut",
+   "got": "caught"
+  },
+  {
+   "id": "ier-identity",
+   "charity": "Saltmarrow Family Centre",
+   "where": "examiner’s address removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier",
+   "charity": "Saltmarrow Family Centre",
+   "where": "examiner’s report left out of the file",
+   "got": "caught"
+  }
+ ],
+ "alarms": [
+  "ALARM 10-saltmarrow--clean.pdf notes: \"Depreciation\" is £1,481 on page 2, but that figure isn't in note 6 on page 4."
+ ]
 }

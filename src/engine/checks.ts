@@ -134,35 +134,37 @@ export function check(pages: Page[], a: Answers): Result {
     if (!misread) marks.push(...mine.flatMap((s) => s.marks));
     if (!mine.length) put(id, S, title, "unsure", "Couldn't read enough of the figures to check this. Do it by hand.", rule, act ? { page: act.lines[0].page } : null);
     else if (misread) put(id, S, title, "unsure", `Some figures didn't agree, but the layout was hard to read, so check by hand: ${bad[0].say}`, rule, bad[0]);
-    else if (bad.length) for (const b of byRow(bad).slice(0, 4)) put(id, S, title, "sums", b.say, rule, b);
+    else if (bad.length) { const each = byRow(bad); each.slice(0, 6).forEach((b, i) => put(id, S, title, "sums", b.say + (i === 5 && each.length > 6 ? ` And ${each.length - 6} more.` : ""), rule, b)); }
     else put(id, S, title, "seen", `${mine.length} ${mine.length === 1 ? "sum" : "sums"} checked and agreed.`, rule, mine[0]);
   }
   if (accr && actT) {
     const has = actT.cols.some((c) => c.year === "prior");
-    put("comparatives", S, "Last year's figures", has ? "seen" : "missing", has ? "Found." : "No column for last year was found in the statement.", sorpRef("4.10", "4.2"), { page: act!.lines[0].page });
+    const apart = has ? null : all.find(/(last|prior|previous) (year|period)'?s? (statement|sofa)|(prior|previous|comparative)[^.]{0,20}statement of financial|statement of financial activities[^.]{0,30}(prior|previous|comparative|last year)/i);
+    put("comparatives", S, "Last year's figures", has ? "seen" : apart || !actT.clean ? "unsure" : "missing", has ? "Found." : apart ? "They seem to be in a statement of their own. Check it." : "No column for last year was found in the statement.", sorpRef("4.10", "4.2"), { page: act!.lines[0].page });
   }
 
   // Figures quoted in the trustees' report.
   // With an account per fund there is no one total to compare with.
   const an = actT && blocks(actT).length === 1 ? anchors(actT) : {};
   const tot = actT ? actT.cols.findIndex((c) => c.fund === "t" && c.year === "cur") : -1, one = tot >= 0 ? tot : 0;
-  const known = new Set(tables.flatMap((t) => t.rows.flatMap((r) => r.v.filter((x): x is number => x !== null).map((x) => Math.round(Math.abs(x))))));
+  const known = new Set(tables.flatMap((t) => t.rows.flatMap((r) => r.v.filter((x, i): x is number => x !== null && t.cols[i].year === "cur").map((x) => Math.round(Math.abs(x))))));
   const NARR: [string, RegExp, number | null | undefined][] = [
-    ["income", /\b(?:total |gross )?(?:income|receipts)\b(?: for the year| in the year| this year| during the year)?(?: was| were| came to| totalled| amounted to| of| stood at|:)+ (?:a total of )?£([\d,]+(?:\.\d\d)?)/gi, an.inc?.v[one]],
-    ["spending", /\b(?:total )?(?:expenditure|payments|spending|costs)\b(?: for the year| in the year| this year| during the year)?(?: was| were| came to| totalled| amounted to| of| stood at|:)+ (?:a total of )?£([\d,]+(?:\.\d\d)?)/gi, an.exp?.v[one]],
-    ["reserves", /\breserves?\b[^.£]{0,70}£([\d,]+(?:\.\d\d)?)/gi, undefined],
+    ["income", /\b(?:total |gross )?(?:income|receipts)\b(?: for the year| in the year| this year| during the year)?(?: was| were| came to| totalled| amounted to| of| stood at|:)+ (?:a total of )?£(\d[\d,]*(?:\.\d\d)?)(?![\d,.]*\d|\s?(?:k|m|bn|million|thousand)\b)/gi, an.inc?.v[one]],
+    ["spending", /\b(?:total )?(?:expenditure|payments|spending|costs)\b(?: for the year| in the year| this year| during the year)?(?: was| were| came to| totalled| amounted to| of| stood at|:)+ (?:a total of )?£(\d[\d,]*(?:\.\d\d)?)(?![\d,.]*\d|\s?(?:k|m|bn|million|thousand)\b)/gi, an.exp?.v[one]],
+    ["reserves", /\breserves?\b[^.£]{0,70}£(\d[\d,]*(?:\.\d\d)?)(?![\d,.]*\d|\s?(?:k|m|bn|million|thousand)\b)/gi, undefined],
   ];
   let narr = 0;
+  let matched = 0;
   const wrongFigure = (what: string, v: number, want: number | null | undefined, sure: boolean, hit: { page: number; quote: string }) => {
-    if (known.has(Math.round(v))) return;
+    if (known.has(Math.round(v))) return void matched++;
     if (want === undefined || want === null) return void put("narrative", S, "Trustees' report against the accounts", "unsure", `The report gives ${what} of ${money(v)}. That figure isn't in the statements, so check how it was worked out.`, R.cc32("Direction 12, para 12.3"), hit);
     // "about £12,000" is allowed to be rounded.
-    if (v % 100 === 0 && Math.abs(v - Math.abs(want)) < Math.max(100, want * 0.01)) return;
+    if (v % 100 === 0 && Math.abs(v - Math.abs(want)) < Math.max(100, want * 0.01)) return void matched++;
     put("narrative", S, "Trustees' report against the accounts", sure ? "sums" : "unsure", `The report gives ${what} of ${money(v)}. The accounts show ${money(Math.abs(want))}.`, R.cc32("Direction 12"), hit);
   };
   const num = (t: string) => Number(t.replace(/,/g, "")), said = new Set<number>();
   // "We took in £x and spent £y."
-  for (const m of tar.text.matchAll(/\b(?:income|receipts|received|took in|takings|raised)\b[^.£]{0,40}£([\d,]+(?:\.\d\d)?)(?: \([^)]*\))?,?[^.£]{0,60}?\b(?:spent|spending|paid out|payments|expenditure|outgoings|costs)\b[^.£]{0,30}£([\d,]+(?:\.\d\d)?)/gi)) {
+  for (const m of tar.text.matchAll(/\b(?:income|receipts|received|took in|takings|raised)\b[^.£]{0,40}£(\d[\d,]*(?:\.\d\d)?)(?![\d,.]*\d|\s?(?:k|m|bn|million|thousand)\b)(?: \([^)]*\))?,?[^.£]{0,60}?\b(?:spent|spending|paid out|payments|expenditure|outgoings|costs)\b[^.£]{0,30}£(\d[\d,]*(?:\.\d\d)?)(?![\d,.]*\d|\s?(?:k|m|bn|million|thousand)\b)/gi)) {
     if (narr >= 12) break;
     const hit = { page: tar.page(m.index), quote: m[0] }, x = num(m[1]), y = num(m[2]);
     narr += 2; said.add(x).add(y);
@@ -172,11 +174,11 @@ export function check(pages: Page[], a: Answers): Result {
     const v = num(m[1]), hit = { page: tar.page(m.index), quote: m[0] };
     if (said.has(v)) continue;
     if (++narr > 12) break;
-    if (what === "reserves" && [...known].some((x) => known.has(Math.round(x - v)) && x > v)) continue; // one figure less another, such as funds less fixed assets
+    if (what === "reserves" && [...known].some((x) => known.has(Math.round(x - v)) && x > v)) { matched++; continue; } // one figure less another, such as funds less fixed assets
     if (/target|policy|aim|at least|between|equivalent|months|weeks/i.test(m[0])) continue;
     wrongFigure(what, v, want, /^[A-Z]|total|gross|for the year|in the year/.test(m[0]), hit);
   }
-  if (!findings.some((f) => f.id === "narrative")) put("narrative", S, "Trustees' report against the accounts", narr ? "seen" : "unsure", narr ? `${narr} figure${narr > 1 ? "s" : ""} in the report matched the accounts.` : "No figures in the report could be matched. Compare them by eye.", R.cc32("Direction 12"), tarLines[0]);
+  if (!findings.some((f) => f.id === "narrative")) put("narrative", S, "Trustees' report against the accounts", matched ? "seen" : "unsure", matched ? `${matched} figure${matched > 1 ? "s" : ""} in the report matched the accounts.` : "No figures in the report could be matched. Compare them by eye.", R.cc32("Direction 12"), tarLines[0]);
   if (an.inc && an.inc.v[one] && Math.abs(an.inc.v[one]! - a.income) > Math.max(2, a.income * 0.02))
     put("income", S, "Your income answer", "unsure", `You entered ${money(a.income)}; the accounts show ${money(an.inc.v[one]!)}. Gross income leaves out some receipts, so they can differ, but it decides which rules apply.`, thr, { page: an.inc.line.page });
 
@@ -211,12 +213,13 @@ export function check(pages: Page[], a: Answers): Result {
 
   // ---- Signatures and dates
   const G: Group = "Signatures and dates";
+  const strong = /\bsigned\b|\bapproved by\b|on behalf of/i;
   const signed = /\b(signed|approved|agreed|adopted)\b[^.]{0,160}|on behalf of (the )?(trustees|board|charity|committee)/gi;
-  const stamps = (t: Text) => [...t.text.matchAll(signed)].map((m) => ({ at: m.index, page: t.page(m.index), quote: m[0].slice(0, 160), dates: datesIn(t.text.slice(m.index, m.index + 320)).map((d) => d.iso).filter((d) => d !== a.end && d > a.start) }));
+  const stamps = (t: Text) => [...t.text.matchAll(signed)].map((m) => ({ at: m.index, page: t.page(m.index), quote: m[0].slice(0, 160), dates: datesIn(t.text.slice(m.index, m.index + 320)).map((d) => d.iso).filter((d) => d > a.end || d > a.start && d < a.end && strong.test(m[0])) }));
   const sign = (id: string, title: string, t: Text, miss: string, rule: Rule) => {
-    const st = stamps(t), ok = st.find((s) => s.dates.length);
-    put(id, G, title, ok ? "seen" : "missing", ok ? `Dated ${say(ok.dates[0])}. Check the signature itself.` : st.length ? "There's a place to sign, but no date was found." : miss, rule, ok ?? st[0]);
-    return ok?.dates[0];
+    const st = stamps(t), ok = st.find((s) => s.dates.some((d) => d > a.end)) ?? st.find((s) => s.dates.length);
+    put(id, G, title, ok ? "seen" : "missing", ok ? `Dated ${say(ok.dates.find((d) => d > a.end) ?? ok.dates[0])}. Check the signature itself.` : st.length ? "There's a place to sign, but no date was found." : miss, rule, ok ?? st[0]);
+    return ok?.dates.find((d) => d > a.end) ?? ok?.dates[0];
   };
   const tarDate = tarLines.length ? sign("sign-tar", "Trustees' report signed and dated", tar, "The trustees' report doesn't look signed or dated.", R.tar("about reports")) : undefined;
   const accText = new Text([...(act?.lines ?? []), ...(pos && pos !== act ? pos.lines : [])]);
@@ -230,8 +233,9 @@ export function check(pages: Page[], a: Answers): Result {
   else put("dates-order", G, "Order of signing", ierDate && approved ? "seen" : "unsure", ierDate && approved ? "Trustees first, then you." : "Couldn't find both dates. You must sign after the trustees approve.", R.cc32("Direction 13, para 13.16"));
   const wrong: { iso: string; page: number; quote: string }[] = [];
   const before = new Date(Date.parse(a.start) - 864e5).toISOString().slice(0, 10), prior = `${endYear - 1}${a.end.slice(4)}`, next = `${endYear + 1}${a.end.slice(4)}`;
-  for (const m of all.text.matchAll(/(year|period|month)s? (ended|ending|to)(?: on)? ([^.]{0,30})/gi)) {
-    const d = datesIn(m[3])[0]?.iso;
+  for (const m of all.text.matchAll(/\b(?:(year|period) (ended|ending|to)|months (ended|ending))(?: on)? ([^.]{0,30})/gi)) {
+    const d = datesIn(m[4])[0]?.iso;
+    if (d && d > next) continue;
     if (d && d !== a.end && d !== prior && d !== next && d !== before && d.slice(0, 7) !== a.end.slice(0, 7)) wrong.push({ iso: d, page: all.page(m.index), quote: m[0] });
     else if (d && (d === prior || d === next) && ier.text.includes(m[0]) && !/(last|previous|prior|comparative)/i.test(all.text.slice(Math.max(0, m.index - 60), m.index)))
       wrong.push({ iso: d, page: all.page(m.index), quote: m[0] });
@@ -243,7 +247,7 @@ export function check(pages: Page[], a: Answers): Result {
   }
   if (wrong.length) put("year", G, "Year end throughout", "sums", `Page ${wrong[0].page} says ${say(wrong[0].iso)}, not ${say(a.end)}. Often a leftover from another year.`, R.tar("the report must give its financial year"), wrong[0]);
   else put("year", G, "Year end throughout", datesIn(all.text).some((d) => d.iso === a.end) ? "seen" : "missing", datesIn(all.text).some((d) => d.iso === a.end) ? `${say(a.end)} throughout, as far as could be read.` : `The year end ${say(a.end)} doesn't appear anywhere.`, R.tar("the report must give its financial year"));
-  const ph = all.find(/\[(insert|name|date|charity|address|amount|delete|your|enter)[^\]]*\]|\bx{3,}\b|\bDD ?\/ ?MM|\bTBC\b|lorem ipsum|delete as (applicable|appropriate)|please delete|\[(DN|TBA|draft|client|note)\b[^\]]*\]|\[[^\]]{0,60}(to (provide|confirm|follow|be )|check with)[^\]]{0,60}\]/i);
+  const ph = all.find(/\[(insert|name|date|charity|address|amount|delete|your|enter)[^\]]{0,80}\]|\bx{3,}\b|\bDD ?\/ ?MM|\bTBC\b|lorem ipsum|delete as (applicable|appropriate)|please delete|\[(DN|TBA|draft|client|note(?!s? ?\d))\b[^\]]{0,80}\]|\[[^\]]{0,60}(to (provide|confirm|follow|be )|check with)[^\]]{0,60}\]/i);
   if (ph) put("placeholder", G, "Leftover template wording", "sums", "This looks like wording nobody filled in.", R.bench("report worded correctly"), ph);
 
   // ---- Examiner's report
@@ -305,9 +309,9 @@ export function check(pages: Page[], a: Answers): Result {
     put("n-cio", N, "Guarantees and secured debts", g ? "seen" : "unsure", g ? "Found." : "A CIO must note any guarantee or secured debt. Nothing mentions one, so ask the trustees.", { ref: "CC16b, notes for CIOs", url: SRC.cc16 }, g);
   }
 
-  return { findings, marks, basis, unreadable, profile: p, cast: marks.filter((m) => m.ok).length };
+  return { findings, marks, basis, unreadable, profile: p, cast: new Set(marks.filter((m) => m.ok).map((m) => `${m.page}|${m.x1}|${m.y}`)).size };
 }
 
 /** One mistake usually shows in both the fund column and the total. Report each line once, from its last column. */
-const byRow = (bad: Sum[]) => [...new Map(bad.map((s) => [`${s.page}|${s.marks.at(-1)?.y}`, s])).values()];
+const byRow = (bad: Sum[]) => [...new Map(bad.map((s) => [`${s.page}|${s.marks.at(-1)?.y}|${s.prior}`, s])).values()];
 const textLen = (l: Line[]) => l.reduce((s, x) => s + x.text.length, 0);

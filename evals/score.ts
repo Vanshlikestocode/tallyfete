@@ -16,6 +16,7 @@ const row = (id: string) => (per[id] ??= { planted: 0, caught: 0, hinted: 0, mis
 const cleanSays = new Map<string, Set<string>>();
 const key = (f: Finding) => `${f.id}|${f.status}|${f.say}`;
 man.sort((a, b) => Number(!!a.fault) - Number(!!b.fault));
+const docs: { id: string; charity: string; where: string; got: "caught" | "hinted" | "missed" }[] = [];
 const alarmLog: string[] = [], missLog: string[] = [];
 for (const e of man) {
   const doc = await getDocument({ data: new Uint8Array(readFileSync(`${dir}/pdf/${e.file}`)), verbosity: 0 }).promise;
@@ -24,6 +25,7 @@ for (const e of man) {
   if (e.fault) {
     const mine = r.findings.filter((f) => f.id === e.fault && !cleanSays.get(e.charity)?.has(key(f))), x = row(e.fault);
     x.planted++;
+    docs.push({ id: e.fault, charity: e.charity, where: e.where ?? "", got: mine.some(strong) ? "caught" : mine.some((f) => f.status === "unsure") ? "hinted" : "missed" });
     if (mine.some(strong)) x.caught++; else if (mine.some((f) => f.status === "unsure")) { x.hinted++; missLog.push(`hint  ${e.file} ${e.where ?? ""}`); } else { x.missed++; missLog.push(`MISS  ${e.file} ${e.where ?? ""} (${mine.map((f) => f.status)})`); }
   } else {
     cleanSays.set(e.charity, new Set(r.findings.map(key)));
@@ -33,4 +35,4 @@ for (const e of man) {
 }
 const t = Object.values(per).reduce((s, x) => ({ planted: s.planted + x.planted, caught: s.caught + x.caught, hinted: s.hinted + x.hinted, missed: s.missed + x.missed, alarms: s.alarms + x.alarms, clean: s.clean + x.clean }), { planted: 0, caught: 0, hinted: 0, missed: 0, alarms: 0, clean: 0 });
 console.log([...missLog, ...alarmLog].join("\n")); console.log(t, "clean documents", man.filter((e) => !e.fault).length);
-if (process.argv.includes("--write")) writeFileSync(`${dir}/results.json`, JSON.stringify({ documents: man.length, charities: new Set(man.map((e) => e.charity)).size, cleanDocuments: man.filter((e) => !e.fault).length, total: t, per }, null, 1));
+if (process.argv.includes("--write")) writeFileSync(`${dir}/results.json`, JSON.stringify({ documents: man.length, charities: new Set(man.map((e) => e.charity)).size, cleanDocuments: man.filter((e) => !e.fault).length, total: t, per, docs, alarms: alarmLog.filter((a) => a.startsWith("ALARM")) }, null, 1));

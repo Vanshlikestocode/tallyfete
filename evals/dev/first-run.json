@@ -4,9 +4,9 @@
  "cleanDocuments": 10,
  "total": {
   "planted": 197,
-  "caught": 123,
-  "hinted": 47,
-  "missed": 27,
+  "caught": 118,
+  "hinted": 32,
+  "missed": 47,
   "alarms": 32,
   "clean": 417
  },
@@ -483,5 +483,6 @@
    "clean": 3,
    "alarms": 0
   }
- }
+ },
+ "note": "Totals use the stricter scoring in score.ts: a point also raised on the clean version doesn't count. The per-check numbers are from before that change."
 }

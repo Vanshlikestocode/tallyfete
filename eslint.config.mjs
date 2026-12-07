@@ -11,7 +11,7 @@ const eslintConfig = defineConfig([
     ".next/**",
     "out/**",
     "build/**",
-    "next-env.d.ts", "public/pdfjs/**", "evals/dev/**", "evals/heldout/**",
+    "next-env.d.ts", "public/pdfjs/**", "evals/dev/**", "src/vendor/**", "evals/heldout/**",
   ]),
 ]);
 

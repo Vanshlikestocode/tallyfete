@@ -1,4 +1,4 @@
-// Runs the real checks on the demo accounts and saves one statement, with its ticks, for the home page.
+// Saves one statement from the invented tuning charity, and what the demo's report check found, for the home page.
 import { readFileSync, writeFileSync } from "node:fs";
 import { getDocument } from "pdfjs-dist/legacy/build/pdf.mjs";
 import { readPdf, type PdfDoc } from "../src/engine/read.ts";
@@ -6,9 +6,15 @@ import { check } from "../src/engine/checks.ts";
 import { sectionsOf, tableOf } from "../src/engine/structure.ts";
 import type { Answers } from "../src/engine/rules.ts";
 const answers: Answers = JSON.parse(readFileSync("src/demo.json", "utf8")).rp;
-const doc = await getDocument({ data: new Uint8Array(readFileSync("public/demo/rp.pdf")), verbosity: 0 }).promise;
-const pages = await readPdf(doc as unknown as PdfDoc), r = check(pages, answers);
-const t = tableOf(sectionsOf(pages).find((s) => s.kind === "rp")!, 2026);
-const state = (y: number, page: number, x1?: number) => { const m = r.marks.filter((k) => k.page === page && k.y === y && k.x1 === x1); return m.some((k) => !k.ok) ? "bad" : m.length ? "ok" : ""; };
-writeFileSync("src/hero.json", JSON.stringify({ sums: r.marks.length, problem: r.findings.find((f) => f.id === "cast" && f.status === "sums")?.say, rows: t.rows.map((x) => ({ label: x.label, v: x.v, m: x.v.map((_, i) => state(x.line.y, x.line.page, x.marks[i]?.x1)) })) }, null, 1));
-for (const f of r.findings) if (f.status !== "seen") console.log(f.status, f.id, f.say);
+const open = async (f: string) => readPdf((await getDocument({ data: new Uint8Array(readFileSync(f)), verbosity: 0 }).promise) as unknown as PdfDoc);
+const all = await open("evals/tuning/pdf/rp0-clean.pdf"), secs = sectionsOf(all), t = tableOf(secs.find((s) => s.kind === "rp")!, 2026);
+const keep = new Set(secs.filter((s) => s.kind === "rp").flatMap((s) => s.lines.map((l) => l.page)));
+const pages = all.filter((p) => keep.has(p.n)).map((p) => ({ ...p, lines: p.lines.map((l) => ({ ...l, cells: l.cells.map((c) => ({ ...c, x0: Math.round(c.x0 * 10) / 10, x1: Math.round(c.x1 * 10) / 10 })) })) }));
+const col = t.cols.findIndex((c) => c.fund === "t" && c.year === "cur");
+const exp = t.rows.findIndex((r) => /^total payments/i.test(r.label)), inc = t.rows.findIndex((r) => /^total receipts/i.test(r.label));
+const flags = t.rows.slice(0, exp + 1).map((r, i) => ({ label: r.label, v: r.v[col]!, group: i <= inc ? 0 : 1, total: i === inc || i === exp, page: r.line.page, y: r.line.y, x1: Math.round(r.marks[col].x1 * 10) / 10 }));
+const bad = check(pages, answers).findings.filter((f) => f.status === "sums"); if (bad.length) throw new Error(bad[0].say);
+const titles = check(await open("public/demo/rp.pdf"), answers).findings.filter((f) => f.group === "Trustees' report" || f.group === "Your report" || f.group === "The documents");
+const lost = titles.filter((f) => f.status === "missing"), found = titles.filter((f) => f.status === "seen");
+writeFileSync("src/hero.json", JSON.stringify({ answers, pages, flags, lost: lost.map((f) => f.title), found: found.map((f) => f.title).slice(0, flags.length - lost.length) }));
+console.log(flags.map((f) => `${f.label} ${f.v}`), lost.map((f) => f.title), found.length);
