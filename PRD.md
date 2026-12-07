@@ -1,4 +1,4 @@
-# PRD (working name: charity-checker)
+# Tallyfete PRD
 
 **User.** An independent examiner in England or Wales: a volunteer or a sole practitioner, doing 1 to 40 small charities a year.
 **Job.** "Before I sign, tell me what's missing and what doesn't add up, and where."

@@ -1,4 +1,4 @@
-# Charity accounts checker
+# Tallyfete
 
 For independent examiners of small charities in England and Wales. Open the draft accounts (PDF) and get a list of what's
 missing and what doesn't add up, with the page and the rule. It runs in the browser; the file isn't uploaded.

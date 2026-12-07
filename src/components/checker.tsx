@@ -2,7 +2,7 @@
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import { useEffect, useRef, useState } from "react";
 import demo from "@/demo.json";
-import { animate, stagger } from "animejs";
+import { animate } from "animejs";
 import { check, type Finding, type Result, type Status } from "@/engine/checks";
 import { guess } from "@/engine/guess";
 import { MAX_PAGES, readPdf, type Page, type PdfDoc } from "@/engine/read";
@@ -158,7 +158,7 @@ function Results({ run, onDone }: { run: Run; onDone: () => void }) {
     if (!nums.current || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const els = [...nums.current.querySelectorAll<HTMLElement>("[data-n]")].map((el) => ({ el, n: Number(el.dataset.n) }));
     const c = { p: 0 }, a = animate(c, { p: 1, duration: 900, ease: "outExpo", onUpdate: () => els.forEach((x) => { x.el.textContent = String(Math.round(x.n * c.p)); }) });
-    const b = animate("[data-finding]", { opacity: [0, 1], y: [22, 0], duration: 480, delay: stagger(55, { start: 500 }), ease: "outQuad" });
+    const b = animate("[data-finding]", { opacity: [0, 1], y: [22, 0], duration: 480, delay: (_: unknown, i?: number) => 300 + Math.min(i ?? 0, 6) * 55, ease: "outQuad" });
     return () => { a.revert(); b.revert(); els.forEach((x) => { x.el.textContent = String(x.n); }); };
   }, []);
   const jump = (i: number) => { const el = document.getElementById(`f${i}`); el?.closest("details")?.setAttribute("open", ""); el?.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); el?.focus({ preventScroll: true }); if (r.findings[i].page && innerWidth >= 1024) setPage(r.findings[i].page!); };
