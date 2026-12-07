@@ -58,7 +58,7 @@ test("home to demo results", async ({ page }) => {
 });
 test("accruals demo", async ({ page }) => {
   await page.goto("/check"); await page.getByRole("button", { name: /Accruals/ }).click();
-  await expect(page.getByText(/accruals, SORP 2026/)).toBeVisible(); await expect(page.getByRole("heading", { name: "The right SORP" })).toBeVisible(); await clean(page);
+  await expect(page.getByText(/accruals, SORP 2026/)).toBeVisible(); await expect(page.getByRole("heading", { name: "The right SORP" })).toBeVisible(); await page.waitForTimeout(1200); await clean(page);
 });
 test("your own file: the answers are read for you", async ({ page }) => {
   await page.goto("/check"); await choose(page, "public/demo/rp.pdf"); await expect(page.getByRole("heading", { name: "Is this right?" })).toBeFocused();
