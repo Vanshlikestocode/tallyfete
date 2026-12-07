@@ -10,7 +10,7 @@ export type Table = { cols: Col[]; rows: Row[]; clean: boolean; pence: boolean; 
 const HEADINGS: [Kind, RegExp][] = [
   ["ier", /independent examiner'?s?'? (report|statement)|report of (the|an) independent examiner|examiner'?s'? report/i],
   ["audit", /auditor'?s?'? report/i],
-  ["sal", /statement of (the )?assets (and|&) liabilities|^(section b )?assets (and|&) liabilities/i],
+  ["sal", /statement of (the )?assets (and|&) liabilities|^(section b )?assets (and|&) liabilities|\bassets (and|&) liabilities (as )?at\b|^what we (own|have)\b.*\bowe\b/i],
   ["sofa", /statement of financial activit/i],
   ["bs", /^balance sheet\b|\bbalance sheet (as )?at\b/i],
   ["notes", /^notes\b.{0,12}\b(to|forming|on)\b.*(accounts|statements)|^notes$|^notes to /i],
@@ -23,8 +23,11 @@ function headingKind(l: Line): Kind | null {
   if (t.length > 120 || /[.;,]$/.test(t) || !/^[A-Z"(]/.test(t) || l.cells.filter((c) => amount(c.text) !== null).length > 1) return null;
   // A sentence that happens to fit on one line isn't a heading.
   if (/\b(is|are|was|were|have|has|you|we|I|should|must|which|basis)\b/.test(t)) return null;
-  return HEADINGS.find(([, re]) => re.test(t))?.[0] ?? null;
+  const k = HEADINGS.find(([, re]) => re.test(t))?.[0] ?? null;
+  // Last year's statement, repeated in full, belongs to the notes.
+  return k === "sofa" && /\b(last|prior|previous|comparative)\b/i.test(t) ? null : k;
 }
+const STATEMENT = new Set<Kind>(["rp", "sal", "sofa", "bs"]);
 
 const numeric = (l: Line) => l.cells.length > 1 && l.cells.slice(1).some((c) => amount(c.text) !== null && /\d/.test(c.text));
 
@@ -42,6 +45,8 @@ export function sectionsOf(pages: Page[]): Section[] {
       let k = contents ? null : headingKind(l);
       // Running headers: only their first appearance can open a section.
       if (k && (seenOn.get(key(l))?.size ?? 0) >= 3) { if (first.has(key(l))) k = null; first.add(key(l)); }
+      // A numbered heading inside the notes is a note, whatever it's called.
+      if (k && STATEMENT.has(k) && cur.kind === "notes" && /^(note )?\d/i.test(l.text)) k = null;
       if (k && k !== cur.kind) { cur = { kind: k, lines: [] }; out.push(cur); }
       cur.lines.push(l);
     }
@@ -49,7 +54,7 @@ export function sectionsOf(pages: Page[]): Section[] {
   // A statement heading with no figures under it was only a mention: fold it back.
   const merged: Section[] = [];
   for (const s of out) {
-    const weak = ["rp", "sal", "sofa", "bs"].includes(s.kind) && s.lines.filter(numeric).length < (s.kind === "sal" ? 1 : 3);
+    const weak = STATEMENT.has(s.kind) && s.lines.filter(numeric).length < (s.kind === "sal" ? 1 : 3);
     const prev = merged.at(-1);
     if (prev && (weak || prev.kind === s.kind)) prev.lines.push(...s.lines); else merged.push({ ...s });
   }
@@ -73,7 +78,7 @@ export function tableOf(sec: Section, endYear: number): Table {
       if (v === null) { if (/^£$/.test(c.text) && nums.length) { i--; continue; } break; }
       nums.unshift({ v, x0: c.x0, x1: c.x1, raw: c.text }); i--;
     }
-    const label = cells.slice(0, i).map((c) => c.text).join(" ").trim();
+    const label = cells.slice(0, i).map((c) => c.text).join(" ").replace(/(\s?[.…_]){3,}/g, "").trim();
     const heady = nums.length > 0 && nums.every((n) => yearish(n.raw)) || /\b(unrestricted|restricted|endowment|total)\b.*\b(funds?|total|unrestricted|restricted)\b/i.test(l.text) && !nums.length;
     if (nums.length && !heady && !(nums.length === 1 && /^(page|\d*)$/i.test(label) && nums[0].v < 200 && !/,/.test(nums[0].raw))) {
       // A bare dash inside prose isn't a figure.
@@ -104,10 +109,11 @@ export function tableOf(sec: Section, endYear: number): Table {
 
   // Note column: leftmost, small whole numbers only, with money columns to its right.
   let noteX: number | null = null;
-  if (xs.length > 1) {
-    const vals = raws.flatMap((r) => r.nums.filter((n) => Math.abs(n.x1 - xs[0]) < 24)).map((n) => n.raw);
-    const headed = header.some((l) => l.cells.some((c) => /^notes?$/i.test(c.text) && Math.abs(c.x1 - xs[0]) < 45));
-    if (vals.length && vals.every((r) => /^\d{1,2}$|^-$/.test(r)) && (headed || vals.every((r) => Number(r) <= 30))) { noteX = xs[0]; xs = xs.slice(1); }
+  for (const at of [xs[0], xs.at(-1)!]) {
+    if (xs.length < 2 || noteX !== null) break;
+    const vals = raws.flatMap((r) => r.nums.filter((n) => Math.abs(n.x1 - at) < 24)).map((n) => n.raw);
+    const headed = header.some((l) => l.cells.some((c) => /^notes?$/i.test(c.text) && Math.abs(c.x1 - at) < 45));
+    if (vals.length && vals.every((r) => /^\d{1,2}$|^-$/.test(r)) && (headed || at === xs[0] && vals.every((r) => Number(r) <= 30))) { noteX = at; xs = xs.filter((x) => x !== at); }
   }
   let bad = 0;
   const rows: Row[] = [];
@@ -122,21 +128,45 @@ export function tableOf(sec: Section, endYear: number): Table {
     }
     if (used) rows.push({ label: r.label, note, v, line: r.line, marks });
   }
-  const firstY = raws.length ? lines.indexOf(raws[0].line) : 0;
-  const headCells = lines.slice(0, Math.max(0, firstY + 1)).filter((l) => header.includes(l) || l === lines[firstY]).flatMap((l) => l.cells).concat(header.slice(0, 14).flatMap((l) => l.cells));
-  const cols: Col[] = xs.map((x, i) => {
-    const words = headCells.filter((c) => {
-      const mid = (c.x0 + c.x1) / 2, left = i ? (xs[i - 1] + x) / 2 - 18 : x - 80, right = i < xs.length - 1 ? (x + xs[i + 1]) / 2 : x + 60;
-      return c.x1 - c.x0 < 150 && (Math.abs(c.x1 - x) < 14 || mid > left && mid < right && mid > x - 80);
-    }).map((c) => c.text).join(" ").toLowerCase();
-    const fund: Fund = /unrestricted|general|designated/.test(words) ? "u" : /restricted/.test(words) ? "r" : /endow/.test(words) ? "e" : "t";
-    const year = new RegExp(`\\b${endYear - 1}\\b|last year|prior|previous`).test(words) && !new RegExp(`\\b${endYear}\\b`).test(words) ? "prior" : "cur";
-    return { x, fund: /total/.test(words) ? "t" : fund, year };
+  // A balance sheet often uses an inner and an outer column for each year. No line uses both, so fold them together.
+  if (sec.kind === "bs") for (let k = 0; xs.length > 2 && k < xs.length - 1; k++) {
+    if (rows.some((r) => r.v[k] !== null && r.v[k + 1] !== null)) continue;
+    for (const r of rows) { r.v[k] ??= r.v[k + 1]; r.marks[k] ??= r.marks[k + 1]; r.v.splice(k + 1, 1); r.marks.splice(k + 1, 1); }
+    xs[k] = xs[k + 1]; xs = xs.filter((_, q) => q !== k + 1);
+  }
+
+  // Words above the first figures, placed by position: "Unrestricted Restricted" can be one run of text.
+  const firstRow = rows.length ? lines.indexOf(rows[0].line) : 0;
+  const top = lines.slice(Math.max(0, firstRow - 12), firstRow + 1).filter((l) => header.includes(l));
+  const words = top.flatMap((l) => l.cells).filter((c) => c.x1 - c.x0 < 170).flatMap((c) => {
+    const per = (c.x1 - c.x0) / c.text.length;
+    return [...c.text.matchAll(/\S+/g)].map((m) => ({ t: m[0].toLowerCase(), x0: c.x0 + m.index * per, x1: c.x0 + (m.index + m[0].length) * per }));
   });
-  // Two total columns with no years on them: the right-hand one is last year.
-  const ts = cols.filter((c) => c.fund === "t" && c.year === "cur");
-  if (ts.length === 2 && !cols.some((c) => c.year === "prior")) ts[1].year = "prior";
-  const keys = cols.map((c) => c.fund + c.year);
-  const clean = cols.length > 0 && bad <= raws.length * 0.08 && new Set(keys).size === keys.length;
+  const funds: Fund[] = xs.map((x, i) => {
+    const left = i ? (xs[i - 1] + x) / 2 - 18 : x - 80, right = i < xs.length - 1 ? (x + xs[i + 1]) / 2 : x + 60;
+    const w = words.filter((c) => { const mid = (c.x0 + c.x1) / 2; return Math.abs(c.x1 - x) < 14 || mid > left && mid < right && mid > x - 80; }).map((c) => c.t).join(" ");
+    return /total/.test(w) ? "t" : /unrestricted|general|designated/.test(w) ? "u" : /restricted/.test(w) ? "r" : /endow/.test(w) ? "e" : "t";
+  });
+  // The figures themselves say which column is a total, and that beats the headings.
+  for (let t = xs.length - 1; t >= 2; t--) for (let a = 0; a <= t - 2; a++) {
+    const use = rows.filter((r) => r.v[t] !== null && r.v.slice(a, t).some((x) => x !== null));
+    const fits = use.filter((r) => Math.abs(r.v.slice(a, t).reduce<number>((n, x) => n + (x ?? 0), 0) - r.v[t]!) <= 2);
+    if (use.length < 4 || fits.length < use.length * 0.75 || !fits.some((r) => r.v.slice(a, t).filter(Boolean).length > 1)) continue;
+    funds[t] = "t";
+    for (let k = a; k < t; k++) if (funds[k] === "t") funds[k] = k === a ? "u" : "r";
+    t = a; break;
+  }
+  // Fund columns and the total after them are one year; a total alone is another.
+  const unit: number[] = []; let u = 0;
+  funds.forEach((f, i) => { if (i && funds[i - 1] === "t") u++; unit.push(u); });
+  const yearOf = (t: string) => { const m = /(?:^|\D)(20\d\d)\s?[-/]\s?(?:20)?(\d\d)$/.exec(t); if (m) return 2000 + Number(m[2]); const d = /\d{1,2}[./]\d{1,2}[./](?:20)?(\d\d)$/.exec(t); if (d) return 2000 + Number(d[1]); const y = /(20\d\d)/.exec(t); return y ? Number(y[1]) : /^(last|prior|previous)$/.test(t) ? endYear - 1 : null; };
+  const edge = xs.length ? xs[0] - 70 : 0;
+  const years = top.filter((l) => !headingKind(l)).flatMap((l) => l.cells).filter((c) => c.text.length < 34 && c.x1 > edge).flatMap((c) => { const per = (c.x1 - c.x0) / c.text.length; return [...c.text.replace(/,/g, " ").matchAll(/\S+/g)].map((m) => ({ x: c.x0 + (m.index + m[0].length) * per, y: yearOf(m[0].toLowerCase()) })); })
+    .filter((w) => w.y === endYear || w.y === endYear - 1).sort((p, q) => p.x - q.x);
+  const flipped = years.length > 1 && years[0].y === endYear - 1 && years.at(-1)!.y === endYear;
+  const n = u + 1, only = years.length > 0 && years.every((w) => w.y === endYear - 1);
+  const cols: Col[] = xs.map((x, i) => ({ x, fund: funds[i], year: (n === 1 ? only : flipped ? unit[i] === 0 : unit[i] === n - 1) ? "prior" : "cur" }));
+  const totals = cols.filter((c) => c.fund === "t").map((c) => c.year);
+  const clean = cols.length > 0 && n <= 2 && bad <= raws.length * 0.08 && new Set(totals).size === totals.length;
   return { cols, rows, clean, pence: raws.some((r) => r.nums.some((n) => /\.\d\d/.test(n.raw))), kind: sec.kind, lines };
 }

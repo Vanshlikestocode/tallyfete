@@ -20,20 +20,39 @@ const find = (t: Table, re: RegExp, not?: RegExp, last = false) => {
 export type Anchors = { inc?: Row; exp?: Row; net?: Row; tran?: Row; open?: Row; close?: Row; gains?: Row; move?: Row };
 
 export function anchors(t: Table): Anchors {
-  const inc = find(t, /^total (gross )?(receipts|income|incoming resources)|^(gross|total) (income|receipts)|total receipts|total income/i, /less|over|net|exp|payments/i, true);
-  const exp = find(t, /^total (payments|expenditure|expenses|resources expended|outgoings)|total payments|total expenditure/i, /less|over|net|income|receipts/i, true);
-  const net = find(t, /^net (of )?(receipts|income|incoming|\(?(expenditure|payments)|surplus|outgoing|movement in cash)|^(\(?deficit\)?|surplus|excess)\b|receipts (less|over) payments|net receipts/i);
-  const tran = find(t, /transfers?\b.*(between|funds)|^transfers?$/i);
-  const gains = find(t, /(gains?|loss(es)?)\b.*(invest|reval)|net gains/i);
-  const open = find(t, /brought forward|b\/f(wd)?\b|last year end|opening (balance|cash|bank|funds)|at (the )?(start|beginning)|at 1 \w+|at 0?1[/.]/i);
-  const close = find(t, /carried forward|c\/f(wd)?\b|this year end|closing (balance|cash|bank|funds)|at (the )?(end|close) of|funds at (30|31|28|29)/i, undefined, true);
+  const spent = "payments|expenditure|expenses|spending|spent|costs|outgoings|paid out|money out|resources expended";
+  let inc = find(t, /^total (gross )?(receipts|income|incoming resources|money in)|^(gross|total) (income|receipts)|total receipts|total income/i, /less|over|net|exp|payments/i, true);
+  let exp = find(t, new RegExp(`^total (${spent})|total (${spent})`, "i"), /less|over|net|income|receipts/i, true);
+  // "Income from … Total … Expenditure on … Total".
+  const bare = t.rows.filter((r) => /^totals?$/i.test(r.label));
+  if (!inc && !exp && bare.length >= 2 && t.kind !== "bs" && t.kind !== "sal") [inc, exp] = bare;
+  const net = find(t, /^net (of )?(receipts|income|incoming|\(?(expenditure|payments|spending)|surplus|outgoing|movement in cash)|^\(?(surplus|deficit|excess)\b|(receipts|income) (less|over|minus) (payments|expenditure|spending)|net receipts/i, /brought|carried/i);
+  const tran = find(t, /transfers?\b.*(between|funds)|^(gross )?transfers?$/i);
+  const gains = find(t, /(gains?|loss(es)?)\b.*(invest|reval)|net gains/i, /before/i);
+  const open = find(t, /brought forward|b\/f(wd)?\b|last year end|opening (balance|cash|bank|funds)|at (the )?(start|beginning)|at (1|1st|0?1[/.]|first) ?\w*|\bfrom last year\b/i);
+  const close = find(t, /carried forward|c\/f(wd)?\b|this year end|closing (balance|cash|bank|funds)|at (the )?(end|close)\b|\bat (28|29|30|31)(st|th)?\b/i, undefined, true);
   const move = find(t, /^net movement/i);
   return { inc, exp, net, tran, open, close, gains, move };
 }
 
-const isTotal = (l: string) => /\btotals?\b|sub-?total|^net |^$|carried forward|surplus|deficit|excess|brought forward|less total/i.test(l);
+/** Some charities give each fund an account of its own, one under another. */
+export function blocks(t: Table): Table[] {
+  if (t.kind !== "rp") return [t];
+  const ends = t.rows.map((r, i) => (/carried forward|closing (balance|cash|bank)|at (the )?end of|c\/f/i.test(r.label) ? i : -1)).filter((i) => i >= 0);
+  if (ends.length < 2 || t.rows.filter((r) => /^total (receipts|income|money in)/i.test(r.label)).length < 2) return [t];
+  return ends.map((e, k) => ({ ...t, rows: t.rows.slice(k ? ends[k - 1] + 1 : 0, k === ends.length - 1 ? t.rows.length : e + 1) }));
+}
 
-export function checkTable(t: Table): Sum[] {
+/** Sums of any of a few lines, for rows the statement puts between one total and the next. */
+const anyOf = (xs: number[]) => xs.slice(0, 5).reduce<number[]>((s, x) => [...s, ...s.map((y) => y + x)], [0]);
+
+const isTotal = (l: string) => /\btotals?\b|sub-?total|^net |^$|carried forward|^\(?(surplus|deficit|excess)|brought forward|less total/i.test(l);
+
+export function checkTable(whole: Table): Sum[] {
+  return blocks(whole).flatMap(checkBlock);
+}
+
+function checkBlock(t: Table): Sum[] {
   const out: Sum[] = [], a = anchors(t), tol = t.pence ? 0.011 : 2;
   const add = (id: string, r: Row, c: number, want: number, how: string) => {
     const got = r.v[c]!, ok = Math.abs(got - want) <= tol;
@@ -59,29 +78,29 @@ export function checkTable(t: Table): Sum[] {
       if (!n) return;
       const hit = tries.find((x) => Math.abs(x - got) <= tol);
       if (hit !== undefined) add("cast", r, c, got, "");
-      else if (r.label) add("cast", r, c, since ?? items, "the lines above add to");
+      // A line with no label is usually a sub-total, but only a balance sheet is regular enough to say so.
+      else if (r.label || t.kind === "bs" && n > 1 && t.rows[i - 1]?.v[c] != null) add(r.label ? "cast" : "bs", r, c, since ?? items, "the lines above add to");
     });
 
     const inc = val(a.inc), exp = val(a.exp), net = val(a.net), open = val(a.open), close = val(a.close);
-    const gain = val(a.gains) ?? 0, tran = val(a.tran) ?? 0;
+    const between = (x: Row, y: Row) => anyOf(t.rows.slice(t.rows.indexOf(x) + 1, Math.max(0, t.rows.indexOf(y))).filter((r) => r !== a.open && r !== a.net && r !== a.move && !/^net |total|^$/i.test(r.label)).map((r) => r.v[c] ?? 0).filter(Boolean));
     if ((t.kind === "rp" || t.kind === "sofa") && inc !== null && exp !== null && a.net && net !== null) {
-      const plain = inc - Math.abs(exp), withGain = plain + gain, want = [plain, withGain, plain + tran].find((w) => Math.abs(w - net) <= tol) ?? plain;
+      const plain = inc - Math.abs(exp), want = between(a.exp!, a.net).map((x) => plain + x).find((w) => Math.abs(w - net) <= tol) ?? plain;
       add("net", a.net, c, want, "what came in less what went out is");
     }
     if ((t.kind === "rp" || t.kind === "sofa") && a.close && open !== null && close !== null && (net !== null || (inc !== null && exp !== null))) {
-      const base = net ?? inc! - Math.abs(exp!);
-      const opts = [open + base, open + base + tran, open + base + gain, open + base + gain + tran];
-      if (a.move && a.move.v[c] !== null) opts.unshift(open + a.move.v[c]!);
-      const want = opts.find((w) => Math.abs(w - close) <= tol) ?? opts.at(-1)!;
+      const base = net ?? inc! - Math.abs(exp!), moved = a.move?.v[c] ?? null;
+      const opts = between(a.net ?? a.exp!, a.close).map((x) => open + base + x);
+      if (moved !== null) opts.unshift(open + moved);
+      const want = opts.find((w) => Math.abs(w - close) <= tol) ?? (moved !== null ? open + moved : opts.at(-1)!);
       add("roll", a.close, c, want, "opening plus the year's movement is");
     }
   });
 
   // Across the fund columns.
   for (const yr of ["cur", "prior"] as const) {
-    const idx = (f: Fund) => t.cols.findIndex((c) => c.fund === f && c.year === yr);
-    const tc = idx("t"), parts = (["u", "r", "e"] as Fund[]).map(idx).filter((i) => i >= 0);
-    if (tc < 0 || !parts.length || parts.length === 1 && !t.cols.some((c) => c.fund !== "t" && c.year === yr)) continue;
+    const tc = t.cols.findIndex((c) => c.fund === "t" && c.year === yr), parts = t.cols.flatMap((c, i) => (c.fund !== "t" && c.year === yr ? [i] : []));
+    if (tc < 0 || !parts.length) continue;
     for (const r of t.rows) {
       if (r.v[tc] === null || parts.every((p) => r.v[p] === null)) continue;
       add("crosscast", r, tc, parts.reduce((s, p) => s + (r.v[p] ?? 0), 0), "the fund columns add to");
@@ -95,15 +114,19 @@ export function checkTable(t: Table): Sum[] {
   }
 
   if (t.kind === "bs") {
-    const fixed = find(t, /total fixed assets/i) ?? find(t, /tangible assets|fixed assets/i), cur = find(t, /total current assets/i), cred = find(t, /(creditors|liabilities).*(within|one year)|^creditors/i, /after|more than/i);
-    const nca = find(t, /net current (assets|liabilit)/i), talcl = find(t, /total assets less/i), long = find(t, /(creditors|liabilities).*(after|more than)/i), na = find(t, /^(total )?net assets/i, /current/i), tf = find(t, /total (charity )?funds|^total funds/i, undefined, true);
+    const cur = find(t, /total current assets/i), cred = find(t, /(creditors|liabilities|amounts).*(within|one year)|^creditors/i, /after|more than|net current/i);
+    const nca = find(t, /net current (assets|liabilit)/i), talcl = find(t, /total assets less/i), long = find(t, /(creditors|liabilities).*(after|more than)/i), na = find(t, /^(total )?net assets/i, /current/i), tf = find(t, /total (charity )?funds/i, undefined, true);
     t.cols.forEach((_, c) => {
       const g = (r?: Row) => r?.v[c] ?? null;
       const L = (r?: Row) => -Math.abs(g(r) ?? 0);
+      // Fixed assets: whatever comes before the first current asset.
+      const k = t.rows.findIndex((r) => /current|debtors|stock|cash|bank|owed to us|prepay/i.test(r.label));
+      const items = t.rows.slice(0, Math.max(0, k)).filter((r) => !isTotal(r.label)).reduce((s, r) => s + (r.v[c] ?? 0), 0), shown = t.rows.slice(0, Math.max(0, k)).filter((r) => isTotal(r.label)).at(-1)?.v[c];
+      const fx = shown ?? items;
       if (nca && g(nca) !== null && cur && g(cur) !== null && cred) add("bs", nca, c, g(cur)! + L(cred), "current assets less creditors is");
-      if (talcl && g(talcl) !== null && nca && g(nca) !== null) add("bs", talcl, c, (g(fixed) ?? 0) + g(nca)!, "fixed assets plus net current assets is");
+      if (talcl && g(talcl) !== null && nca && g(nca) !== null) add("bs", talcl, c, fx + g(nca)!, "fixed assets plus net current assets is");
       if (na && g(na) !== null) {
-        const base = g(talcl) ?? (g(nca) !== null ? (g(fixed) ?? 0) + g(nca)! : null);
+        const base = g(talcl) ?? (g(nca) !== null ? fx + g(nca)! : null);
         if (base !== null) add("bs", na, c, base + L(long), "assets less liabilities is");
         if (tf && tf !== na && g(tf) !== null) add("bs", tf, c, g(na)!, "net assets are");
       }
@@ -114,8 +137,9 @@ export function checkTable(t: Table): Sum[] {
 
 /** Closing funds in the statement of activity against the statement of position. */
 export function checkAgree(act: Table, pos: Table): Sum[] | null {
-  const close = anchors(act).close;
-  if (!close) return null;
+  const parts = blocks(act).map((b) => anchors(b).close).filter((r): r is Row => !!r), last = parts.at(-1);
+  if (!last) return null;
+  const close: Row = parts.length > 1 ? { ...last, v: last.v.map((_, i) => parts.reduce((s, r) => s + (r.v[i] ?? 0), 0)) } : last;
   const out: Sum[] = [], tol = act.pence && pos.pence ? 0.011 : 2;
   for (const yr of ["cur", "prior"] as const) {
     const ac = act.cols.findIndex((c) => c.fund === "t" && c.year === yr);
@@ -160,7 +184,9 @@ export function checkNotes(faces: Table[], notes: Section | undefined): Sum[] {
       if (k < 0) continue;
       const nums = notes.lines.slice(order[k][1], order[k + 1]?.[1]).flatMap((l) => (l.text.match(/\(?£?\d[\d,]*(?:\.\d\d)?\)?/g) ?? []).map((s) => Math.abs(Number(s.replace(/[^\d.]/g, "")))));
       if (nums.filter((x) => x >= 100).length < 2) continue;
-      const ok = nums.some((x) => Math.abs(x - Math.abs(got)) <= (t.pence ? 0.011 : 1));
+      // The note may give it in pieces.
+      const near = (x: number) => Math.abs(x - Math.abs(got)) <= (t.pence ? 0.011 : 2);
+      const ok = nums.some((x, i) => near(x) || nums.some((y, q) => q > i && near(x + y)));
       out.push({ id: "notes", ok, page: r.line.page, marks: [mark(r, c, ok)], say: ok ? "" : `"${r.label}" is ${money(got)} on page ${r.line.page}, but that figure isn't in note ${r.note} on page ${notes.lines[order[k][1]].page}.` });
     }
   }

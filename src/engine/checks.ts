@@ -1,7 +1,7 @@
 import type { Line, Page } from "./read.ts";
 import { profile, SRC, type Answers, type Profile, type Rule } from "./rules.ts";
 import { sectionsOf, tableOf, type Kind, type Section, type Table } from "./structure.ts";
-import { anchors, checkAgree, checkNotes, checkTable, money, type Mark, type Sum } from "./sums.ts";
+import { anchors, blocks, checkAgree, checkNotes, checkTable, money, type Mark, type Sum } from "./sums.ts";
 
 export type Status = "missing" | "sums" | "unsure" | "seen";
 export type Group = "The documents" | "The sums" | "Trustees' report" | "Signatures and dates" | "Your report" | "Notes";
@@ -12,7 +12,11 @@ type Hit = { page: number; quote: string; at: number };
 class Text {
   text = ""; lines: Line[]; private starts: [number, Line][] = [];
   constructor(lines: Line[]) {
-    this.lines = lines;
+    this.lines = [];
+    this.add(lines);
+  }
+  add(lines: Line[]) {
+    this.lines = [...this.lines, ...lines];
     for (const l of lines) { this.starts.push([this.text.length, l]); this.text += l.text + " "; }
   }
   page(at: number) { let p = this.lines[0]?.page ?? 1; for (const [s, l] of this.starts) { if (s > at) break; p = l.page; } return p; }
@@ -74,10 +78,16 @@ export function check(pages: Page[], a: Answers): Result {
     put(id, group, title, "missing", miss, rule);
   };
 
+  /** Things people put in their own words: not finding them is a reason to look, not a finding. */
+  const soft = (id: string, group: Group, title: string, t: Text, res: RegExp[], miss: string, rule: Rule) => {
+    const s = t.find(...res);
+    put(id, group, title, s ? "seen" : "unsure", s ? "Found. Read it and decide if it's enough." : miss, rule, s ?? tarLines[0]);
+  };
+
   // ---- Documents
   const D: Group = "The documents";
-  const doc = (id: string, title: string, s: Line[], miss: string, rule: Rule) => s.length ? put(id, D, title, "seen", "Found.", rule, { page: s[0].page }) : put(id, D, title, "missing", miss, rule);
   const tarLines = of("tar");
+  const doc = (id: string, title: string, s: Line[], miss: string, rule: Rule) => s.length ? put(id, D, title, "seen", "Found.", rule, { page: s[0].page }) : put(id, D, title, "missing", miss, rule);
   const tarSays = tar.find(/public benefit/i, /trustees?.{0,60}(who served|during the year)/i, /objects of the charity|charity's (objects|purposes)/i);
   if (tarLines.length && !tarSays && textLen(tarLines) < 400) doc("tar", "Trustees' annual report", [], "There's a heading, but no report under it.", R.bench("trustees' annual report"));
   else doc("tar", "Trustees' annual report", tarLines, "No trustees' annual report was found. Every registered charity needs one.", R.bench("trustees' annual report"));
@@ -133,7 +143,8 @@ export function check(pages: Page[], a: Answers): Result {
   }
 
   // Figures quoted in the trustees' report.
-  const an = actT ? anchors(actT) : {};
+  // With an account per fund there is no one total to compare with.
+  const an = actT && blocks(actT).length === 1 ? anchors(actT) : {};
   const tot = actT ? actT.cols.findIndex((c) => c.fund === "t" && c.year === "cur") : -1, one = tot >= 0 ? tot : 0;
   const known = new Set(tables.flatMap((t) => t.rows.flatMap((r) => r.v.filter((x): x is number => x !== null).map((x) => Math.round(Math.abs(x))))));
   const NARR: [string, RegExp, number | null | undefined][] = [
@@ -142,16 +153,28 @@ export function check(pages: Page[], a: Answers): Result {
     ["reserves", /\breserves?\b[^.£]{0,70}£([\d,]+(?:\.\d\d)?)/gi, undefined],
   ];
   let narr = 0;
+  const wrongFigure = (what: string, v: number, want: number | null | undefined, sure: boolean, hit: { page: number; quote: string }) => {
+    if (known.has(Math.round(v))) return;
+    if (want === undefined || want === null) return void put("narrative", S, "Trustees' report against the accounts", "unsure", `The report gives ${what} of ${money(v)}. That figure isn't in the statements, so check how it was worked out.`, R.cc32("Direction 12, para 12.3"), hit);
+    // "about £12,000" is allowed to be rounded.
+    if (v % 100 === 0 && Math.abs(v - Math.abs(want)) < Math.max(100, want * 0.01)) return;
+    put("narrative", S, "Trustees' report against the accounts", sure ? "sums" : "unsure", `The report gives ${what} of ${money(v)}. The accounts show ${money(Math.abs(want))}.`, R.cc32("Direction 12"), hit);
+  };
+  const num = (t: string) => Number(t.replace(/,/g, "")), said = new Set<number>();
+  // "We took in £x and spent £y."
+  for (const m of tar.text.matchAll(/\b(?:income|receipts|received|took in|takings|raised)\b[^.£]{0,40}£([\d,]+(?:\.\d\d)?)(?: \([^)]*\))?,?[^.£]{0,60}?\b(?:spent|spending|paid out|payments|expenditure|outgoings|costs)\b[^.£]{0,30}£([\d,]+(?:\.\d\d)?)/gi)) {
+    if (narr >= 12) break;
+    const hit = { page: tar.page(m.index), quote: m[0] }, x = num(m[1]), y = num(m[2]);
+    narr += 2; said.add(x).add(y);
+    wrongFigure("income", x, an.inc?.v[one], true, hit); wrongFigure("spending", y, an.exp?.v[one], true, hit);
+  }
   for (const [what, re, want] of NARR) for (const m of tar.text.matchAll(re)) {
-    const v = Number(m[1].replace(/,/g, "")), hit = { page: tar.page(m.index), quote: m[0] };
+    const v = num(m[1]), hit = { page: tar.page(m.index), quote: m[0] };
+    if (said.has(v)) continue;
     if (++narr > 12) break;
     if (what === "reserves" && [...known].some((x) => known.has(Math.round(x - v)) && x > v)) continue; // one figure less another, such as funds less fixed assets
-    if (known.has(Math.round(v)) || /target|policy|aim|at least|between|equivalent|months/i.test(m[0])) continue;
-    if (want !== undefined && want !== null) {
-      // "about £12,000" is allowed to be rounded.
-      if (v % 100 === 0 && Math.abs(v - Math.abs(want)) < Math.max(100, want * 0.01)) continue;
-      put("narrative", S, "Trustees' report against the accounts", /total|gross|for the year|in the year/i.test(m[0]) ? "sums" : "unsure", `The report gives ${what} of ${money(v)}. The accounts show ${money(Math.abs(want))}.`, R.cc32("Direction 12"), hit);
-    } else put("narrative", S, "Trustees' report against the accounts", "unsure", `The report gives ${what} of ${money(v)}. That figure isn't in the statements, so check how it was worked out.`, R.cc32("Direction 12, para 12.3"), hit);
+    if (/target|policy|aim|at least|between|equivalent|months|weeks/i.test(m[0])) continue;
+    wrongFigure(what, v, want, /^[A-Z]|total|gross|for the year|in the year/.test(m[0]), hit);
   }
   if (!findings.some((f) => f.id === "narrative")) put("narrative", S, "Trustees' report against the accounts", narr ? "seen" : "unsure", narr ? `${narr} figure${narr > 1 ? "s" : ""} in the report matched the accounts.` : "No figures in the report could be matched. Compare them by eye.", R.cc32("Direction 12"), tarLines[0]);
   if (an.inc && an.inc.v[one] && Math.abs(an.inc.v[one]! - a.income) > Math.max(2, a.income * 0.02))
@@ -160,21 +183,23 @@ export function check(pages: Page[], a: Answers): Result {
   // ---- Trustees' report
   const T: Group = "Trustees' report";
   if (tarLines.length) {
-    look("tar-number", T, "Charity number", body, [/(charity|charitable|registered|registration)[^.]{0,40}?\b\d{6,7}\b/i], [/charity (number|no)/i], "No charity registration number was found.", R.tar("reference details", "1.55", "1.27"));
+    look("tar-number", T, "Charity number", body, [/(charity|charitable|registered|registration)[^\d]{0,40}?\b\d{6,7}\b/i], [/charity (number|no)/i], "No charity registration number was found.", R.tar("reference details", "1.55", "1.27"));
     look("tar-address", T, "Charity's address", body, [/\b[A-Z]{1,2}\d[A-Z\d]? ?\d[A-Z]{2}\b/], [/(principal|registered|contact|correspondence) (office|address)|address:/i], "No address for the charity was found.", R.tar("reference details", "1.55", "1.27"));
     const title = pages[0]?.lines.slice(0, 4).map((l) => l.text).join(" ") ?? "";
-    const lists = [...tar.text.matchAll(/(trustees|directors|committee|members|names?)\b/gi)].map((m) => ({ at: m.index, n: names(tar.text.slice(m.index, m.index + 260), title).size })).sort((x, y) => y.n - x.n)[0];
-    put("tar-trustees", T, "Trustees' names", (lists?.n ?? 0) >= 2 ? "seen" : "missing", (lists?.n ?? 0) >= 2 ? "Found a list of names. Check it's complete." : "No list of trustees was found.", R.tar("reference details", "1.55", "1.27"), (lists?.n ?? 0) >= 2 ? { page: tar.page(lists.at), quote: tar.text.slice(lists.at, lists.at + 140) } : null);
+    // The people who sign aren't a list of who served.
+    const lists = [...tar.text.matchAll(/(trustees|directors|committee|members|names?)\b/gi)].filter((m) => !/(signed|approved|behalf|agreed|order)\b[^.]{0,60}$/i.test(tar.text.slice(Math.max(0, m.index - 70), m.index))).map((m) => ({ at: m.index, n: names(tar.text.slice(m.index, m.index + 260).split(/\b(?:signed|approved|agreed) (?:by|on|at)\b/i)[0], title).size })).sort((x, y) => y.n - x.n)[0];
+    const nNames = lists?.n ?? 0;
+    put("tar-trustees", T, "Trustees' names", nNames >= 3 ? "seen" : nNames === 2 ? "unsure" : "missing", nNames >= 3 ? "Found a list of names. Check it's complete." : nNames ? "Only a name or two was found, not a list of trustees." : "No list of trustees was found.", R.tar("reference details", "1.55", "1.27"), nNames ? { page: tar.page(lists.at), quote: tar.text.slice(lists.at, lists.at + 140) } : null);
     look("tar-govdoc", T, "Governing document", tar, [/trust deed|declaration of trust|constitution\b|articles of association|memorandum and articles|royal charter|commission scheme|\bscheme (dated|of)|\bwill of\b|governed by/i], [/governing document/i], "The report doesn't say what the governing document is.", R.tar("structure and governance", "1.50", "1.25"));
-    if (accr) look("tar-appoint", T, "How trustees are appointed", tar, [/trustees?[^.]{0,120}\b(appointed|elected|recruited|co-opted|appoint)\b|\b(appoint|elect|recruit)\w*[^.]{0,60}trustees?/i], [/appointed|elected|co-opted/i], "The report doesn't say how trustees are appointed.", R.tar("", "1.50", "1.25"));
-    else look("tar-appoint", T, "Who can appoint trustees", tar, [/trustees?[^.]{0,120}\b(appointed|elected|co-opted|appoint|nominated)\b|\b(appoint|elect)\w*[^.]{0,60}trustees?/i], [/appointed|elected/i], "The report doesn't say who appoints trustees. It must if an outside person or body can.", R.tar("structure and governance"));
-    look("tar-purposes", T, "The charity's purposes", tar, [/\b(objects|purposes?|objectives|aims)\b[^.]{0,60}?(\bof the (charity|cio|trust|company|association)|\b(is|are)\b|: )|\b(established|set up|exists|formed) (to|for)\b/i], [/objectives|purpose/i], "The report doesn't set out the charity's purposes.", R.tar("objectives", "1.19", "1.17"));
+    if (accr) soft("tar-appoint", T, "How trustees are appointed", tar, [/(trustees?|committee|directors)\b[^.]{0,120}\b(appoint|elect|recruit|co-opt|nominat|chosen|vote|invited)|\b(appoint|elect|recruit|co-opt|nominat|vote|choose)\w*[^.]{0,60}(trustees?|committee|directors)/i], "Couldn't find how trustees are appointed. Look for it.", R.tar("", "1.50", "1.25"));
+    else soft("tar-appoint", T, "Who can appoint trustees", tar, [/(trustees?|committee|directors)\b[^.]{0,120}\b(appoint|elect|recruit|co-opt|nominat|chosen|vote|invited)|\b(appoint|elect|recruit|co-opt|nominat|vote|choose)\w*[^.]{0,60}(trustees?|committee|directors)/i], "Couldn't find who appoints trustees. The report must say if an outside person or body can.", R.tar("structure and governance"));
+    soft("tar-purposes", T, "The charity's purposes", tar, [/\b(objects?|purposes?|objectives|aims)\b[^.]{0,60}?(\bof the (charity|cio|trust|company|association)|\b(is|are)\b|: )|\b(objects?|purposes?|aims) "?(to|the|for)\b|\b(established|set up|exists|formed|founded) (to|for)\b|what we('re| are) (for|here to do)|why we exist/i], "Couldn't find the charity's purposes. Look for them.", R.tar("objectives", "1.19", "1.17"));
     look("tar-benefit", T, "Public benefit statement", tar, [/(regard|considered|consideration|complied|account|read|aware|referred|mind)[^.]{0,140}public benefit|public benefit[^.]{0,120}(regard|guidance)/i], [/public benefit/i], "The report doesn't say whether the trustees had regard to the Commission's public benefit guidance.", R.tar("objectives", "1.20", "1.18"));
-    look("tar-achieve", T, "Main achievements", tar, [/achiev|highlights?\b|accomplish/i], [/during the year|this year|the year (has|saw|was)|we (ran|held|helped|supported|delivered)/i], "The report doesn't describe what was achieved.", R.tar("achievements", "1.27", "1.20"));
-    look("tar-reserves", T, "Reserves", tar, [/reserves?[^.]{0,200}(£|policy|months|not (to )?hold|no policy|unnecessary)|no reserves/i, /(policy|months)[^.]{0,120}reserves/i], [/reserves?/i], "The report doesn't explain any reserves policy, or say there isn't one.", R.tar("financial review", "1.37", "1.22"));
-    if (accr) look("tar-review", T, "Financial review", tar, [/financial (review|position|performance|results?|summary)|review of (the )?financ/i], [/(income|surplus|deficit|expenditure)[^.]{0,80}£/i], "The report doesn't review the charity's finances.", R.tar("", "1.34", "1.21"));
+    soft("tar-achieve", T, "Main achievements", tar, [/achiev(?!ements? and performance (financial|structure|public))|highlights?\b|accomplish|what we (did|got done|managed)|(review|work|story) of the (year|period)|(our|the) year in (numbers|brief|review)|in the past year we/i], "Couldn't find what was achieved. Look for it.", R.tar("achievements", "1.27", "1.20"));
+    look("tar-reserves", T, "Reserves", tar, [/reserves?\b[^.]{0,200}(£|months|weeks|not (to )?hold|no policy|unnecessary|policy (is|of|that)|(is|are) to (hold|keep|maintain))|no reserves/i, /(£|months|weeks|\b(aim|keep|hold)\w*)[^.]{0,120}reserves?/i], [/reserves?/i], "The report doesn't explain any reserves policy, or say there isn't one.", R.tar("financial review", "1.37", "1.22"));
+    if (accr) soft("tar-review", T, "Financial review", tar, [/financial (review|position|performance|results?|summary)|review of (the )?financ|\b(finances?|money|money went)\b.{0,30}\b(income|we|receipts|total)\b/i, /\b(income|received|took in|receipts)\b[^.]{0,60}£[^.]{0,80}\b(spent|spending|expenditure|outgoings|costs)\b/i], "Couldn't find a review of the charity's finances. Look for it.", R.tar("", "1.34", "1.21"));
     if (accr && p.sorp === 2026) {
-      look("tar-plans", T, "Plans for the future", tar, [/(plans?|planning|priorities|aims?)\b[^.]{0,60}(future|coming|next|ahead|forthcoming)|(future|next year|coming year|looking ahead)[^.]{0,60}/i], [/\bplans?\b/i], "The report doesn't summarise plans. SORP 2026 asks every charity for this.", R.tar("", "1.47"));
+      soft("tar-plans", T, "Plans for the future", tar, [/(plans?|planning|priorities|aims?|hope|intend)\b[^.]{0,60}(future|coming|next year|ahead|forthcoming)|(future plans|the future\b|next year|coming year|looking (ahead|forward)|years? ahead)/i, new RegExp(`\\b(in|during|for|by) ${endYear + 1}\\b[^.]{0,20}\\b(we|the trustees|the charity)\\b|\\b(will|intend|plan|hope)\\w*\\b[^.]{0,80}\\b${endYear + 1}\\b`, "i")], "Couldn't find plans for the future. SORP 2026 asks every charity for them.", R.tar("", "1.47"));
       look("tar-volunteers", T, "Volunteers", tar, [/volunteer/i], [/give (their|up) time|unpaid/i], "The report doesn't explain what volunteers contribute. SORP 2026 asks every charity for this.", R.tar("", "1.21"));
     }
     const close = an.close;
@@ -186,15 +211,17 @@ export function check(pages: Page[], a: Answers): Result {
 
   // ---- Signatures and dates
   const G: Group = "Signatures and dates";
-  const signed = /(signed|approved)\b[^.]{0,160}|on behalf of (the )?(trustees|board|charity|committee)/gi;
-  const stamps = (t: Text) => [...t.text.matchAll(signed)].map((m) => ({ at: m.index, page: t.page(m.index), quote: m[0].slice(0, 160), dates: datesIn(t.text.slice(m.index, m.index + 320)).map((d) => d.iso).filter((d) => d !== a.end && d !== a.start) }));
+  const signed = /\b(signed|approved|agreed|adopted)\b[^.]{0,160}|on behalf of (the )?(trustees|board|charity|committee)/gi;
+  const stamps = (t: Text) => [...t.text.matchAll(signed)].map((m) => ({ at: m.index, page: t.page(m.index), quote: m[0].slice(0, 160), dates: datesIn(t.text.slice(m.index, m.index + 320)).map((d) => d.iso).filter((d) => d !== a.end && d > a.start) }));
   const sign = (id: string, title: string, t: Text, miss: string, rule: Rule) => {
     const st = stamps(t), ok = st.find((s) => s.dates.length);
-    put(id, G, title, ok ? "seen" : st.length ? "unsure" : "missing", ok ? `Dated ${say(ok.dates[0])}. Check the signature itself.` : st.length ? "There's a place to sign, but no date was found." : miss, rule, ok ?? st[0]);
+    put(id, G, title, ok ? "seen" : "missing", ok ? `Dated ${say(ok.dates[0])}. Check the signature itself.` : st.length ? "There's a place to sign, but no date was found." : miss, rule, ok ?? st[0]);
     return ok?.dates[0];
   };
   const tarDate = tarLines.length ? sign("sign-tar", "Trustees' report signed and dated", tar, "The trustees' report doesn't look signed or dated.", R.tar("about reports")) : undefined;
   const accText = new Text([...(act?.lines ?? []), ...(pos && pos !== act ? pos.lines : [])]);
+  // Receipts and payments accounts are often signed after the notes.
+  if (!accr && !stamps(accText).some((x) => x.dates.length) && stamps(new Text(of("notes"))).some((x) => x.dates.length)) accText.add(of("notes"));
   const accDate = act || pos ? sign("sign-accounts", accr ? "Balance sheet signed and dated" : "Accounts signed and dated", accText, "The accounts don't look signed or dated by a trustee.", accr ? sorpRef("10.10", "10.8") : R.cc32("Direction 13, para 13.16")) : undefined;
   const ierDates = datesIn(ier.text).map((d) => d.iso).filter((d) => d > a.end), ierDate = ierDates.at(-1);
   const approved = [tarDate, accDate].filter((d): d is string => !!d).sort().at(-1);
@@ -202,16 +229,21 @@ export function check(pages: Page[], a: Answers): Result {
   else if (ierDate && approved && ierDate < approved) put("dates-order", G, "Order of signing", "sums", `The examiner's report is dated ${say(ierDate)}, before the trustees approved the accounts on ${say(approved)}.`, R.cc32("Direction 13, para 13.16"), ier.lines[0]);
   else put("dates-order", G, "Order of signing", ierDate && approved ? "seen" : "unsure", ierDate && approved ? "Trustees first, then you." : "Couldn't find both dates. You must sign after the trustees approve.", R.cc32("Direction 13, para 13.16"));
   const wrong: { iso: string; page: number; quote: string }[] = [];
-  for (const m of all.text.matchAll(/(year|period)s? (ended|ending|to)(?: on)? ([^.]{0,30})/gi)) {
+  const before = new Date(Date.parse(a.start) - 864e5).toISOString().slice(0, 10), prior = `${endYear - 1}${a.end.slice(4)}`, next = `${endYear + 1}${a.end.slice(4)}`;
+  for (const m of all.text.matchAll(/(year|period|month)s? (ended|ending|to)(?: on)? ([^.]{0,30})/gi)) {
     const d = datesIn(m[3])[0]?.iso;
-    const prior = `${endYear - 1}${a.end.slice(4)}`, next = `${endYear + 1}${a.end.slice(4)}`;
-    if (d && d !== a.end && d !== prior && d !== next && d.slice(0, 7) !== a.end.slice(0, 7)) wrong.push({ iso: d, page: all.page(m.index), quote: m[0] });
-    else if (d && (d === prior || d === next) && (ier.text.includes(m[0]) || [act, pos].some((s) => s && s.lines.slice(0, 5).some((l) => l.text.includes(m[0].slice(0, 20)) && datesIn(l.text).every((x) => x.iso === d)))) && !/(last|previous|prior|comparative)/i.test(all.text.slice(Math.max(0, m.index - 60), m.index)))
+    if (d && d !== a.end && d !== prior && d !== next && d !== before && d.slice(0, 7) !== a.end.slice(0, 7)) wrong.push({ iso: d, page: all.page(m.index), quote: m[0] });
+    else if (d && (d === prior || d === next) && ier.text.includes(m[0]) && !/(last|previous|prior|comparative)/i.test(all.text.slice(Math.max(0, m.index - 60), m.index)))
       wrong.push({ iso: d, page: all.page(m.index), quote: m[0] });
+  }
+  // The heading of each statement.
+  for (const s of [act, pos]) if (s) {
+    const top = s.lines.slice(0, 4).filter((l) => l.page === s.lines[0].page && !/compan(y|ies)|charity n/i.test(l.text)), ds = datesIn(top.map((l) => l.text).join(" ")).map((d) => d.iso).filter((d) => d !== a.start);
+    if (ds.length && !ds.includes(a.end)) wrong.push({ iso: ds[0], page: top[0].page, quote: top.map((l) => l.text).join(" ").slice(0, 140) });
   }
   if (wrong.length) put("year", G, "Year end throughout", "sums", `Page ${wrong[0].page} says ${say(wrong[0].iso)}, not ${say(a.end)}. Often a leftover from another year.`, R.tar("the report must give its financial year"), wrong[0]);
   else put("year", G, "Year end throughout", datesIn(all.text).some((d) => d.iso === a.end) ? "seen" : "missing", datesIn(all.text).some((d) => d.iso === a.end) ? `${say(a.end)} throughout, as far as could be read.` : `The year end ${say(a.end)} doesn't appear anywhere.`, R.tar("the report must give its financial year"));
-  const ph = all.find(/\[(insert|name|date|charity|address|amount|delete|your|enter)[^\]]*\]|\bx{3,}\b|\bDD ?\/ ?MM|\bTBC\b|lorem ipsum|delete as (applicable|appropriate)|please delete/i);
+  const ph = all.find(/\[(insert|name|date|charity|address|amount|delete|your|enter)[^\]]*\]|\bx{3,}\b|\bDD ?\/ ?MM|\bTBC\b|lorem ipsum|delete as (applicable|appropriate)|please delete|\[(DN|TBA|draft|client|note)\b[^\]]*\]|\[[^\]]{0,60}(to (provide|confirm|follow|be )|check with)[^\]]{0,60}\]/i);
   if (ph) put("placeholder", G, "Leftover template wording", "sums", "This looks like wording nobody filled in.", R.bench("report worded correctly"), ph);
 
   // ---- Examiner's report
@@ -219,25 +251,27 @@ export function check(pages: Page[], a: Answers): Result {
   if (ier.lines.length) {
     const w = (id: string, title: string, strong: RegExp[], weak: RegExp[], miss: string, ref: string) => look(id, E, title, ier, strong, weak, miss, R.cc32(ref));
     w("ier-145", "Section 145", [/section 145\b(?!\(5\))|s\.? ?145\b/i], [/145/], "It doesn't say the examination was under section 145 of the Charities Act 2011.", "app. 3, reg 31(g)");
-    w("ier-directions", "Commission's Directions", [/directions[^.]{0,80}(commission|145 ?\(5\))|(commission)[^.]{0,40}directions/i], [/directions|145\(5\)/i], "It doesn't say the Commission's Directions were followed.", "app. 3, reg 31(g)");
+    w("ier-directions", "Commission's Directions", [/directions?\b[^.]{0,80}(commission|145 ?\(5\))|(commission)[^.]{0,40}directions?/i], [/directions|145\(5\)/i], "It doesn't say the Commission's Directions were followed.", "app. 3, reg 31(g)");
     if (a.kind === "company") {
-      w("ier-records", "Accounting records (section 386)", [/section 386\b|s\.? ?386\b/i], [/accounting records/i], "It doesn't refer to records under section 386 of the Companies Act 2006.", "app. 3, reg 31(h)");
+      w("ier-records", "Accounting records (section 386)", [/section 386\b|s\.? ?386\b/i], [], "It doesn't refer to records under section 386 of the Companies Act 2006.", "app. 3, reg 31(h)");
       w("ier-company", "Company audit not required", [/not (required|subject)[^.]{0,80}audit|Part 16/i, /audit[^.]{0,60}not required/i], [], "It doesn't confirm that a Companies Act audit isn't required.", "app. 3, reg 31(c)");
-      w("ier-form", "Section 396 and the SORP", [/section 396\b[\s\S]{0,400}(statement of recommended practice|sorp)/i], [/section 396|recommended practice|sorp/i], "It doesn't cover section 396 of the Companies Act and the SORP.", "para 13.7");
+      w("ier-form", "Section 396 and the SORP", [/section 396\b[\s\S]{0,400}(statement of recommended practice|sorp)/i], [], "It doesn't cover section 396 of the Companies Act and the SORP.", "para 13.7");
     } else {
-      w("ier-records", "Accounting records (section 130)", [/section 130\b|s\.? ?130\b/i], [/accounting records/i], "It doesn't refer to records under section 130 of the Charities Act 2011.", "app. 3, reg 31(h)");
-      if (accr) w("ier-form", "Form and content of accounts", [/form and content|Accounts and Reports\)? Regulations/i], [/comply with/i], "Accruals accounts need a third statement, on the 2008 Regulations' form and content. This reads like a receipts and payments report.", "para 13.7");
+      w("ier-records", "Accounting records (section 130)", [/section 130\b|s\.? ?130\b/i], [], "It doesn't refer to records under section 130 of the Charities Act 2011.", "app. 3, reg 31(h)");
+      if (accr) w("ier-form", "Form and content of accounts", [/form and content|Accounts and Reports\)? Regulations/i], [], "Accruals accounts need a third statement, on the 2008 Regulations' form and content. This reads like a receipts and payments report.", "para 13.7");
     }
     w("ier-accord", "Accounts agree with the records", [/accord with (those|the|its|their|such)[^.]{0,30}records|(agree|consistent|accordance) with (those|the)[^.]{0,20}records/i], [], "It doesn't cover whether the accounts accord with the records.", "app. 3, reg 31(h)");
-    w("ier-understanding", "Proper understanding", [/proper understanding/i], [], "It doesn't say whether anything needs drawing to attention for a proper understanding.", "app. 3, reg 31(i)");
-    const pc = /\b[A-Z]{1,2}\d[A-Z\d]? ?\d[A-Z]{2}\b/.test(ier.text), nm = names(ier.text.slice(-420)).size > 0;
+    w("ier-understanding", "Proper understanding", [/proper(ly)? underst|underst(and|ood)[^.]{0,30}properly/i], [], "It doesn't say whether anything needs drawing to attention for a proper understanding.", "app. 3, reg 31(i)");
+    // Some examiners put their address above the heading.
+    const p0 = pages.find((x) => x.n === ier.lines[0].page)!, head = p0.lines.slice(0, Math.max(0, p0.lines.indexOf(ier.lines[0])));
+    const pc = head.length < 9 && /\b[A-Z]{1,2}\d[A-Z\d]? ?\d[A-Z]{2}\b/.test(new Text(head).text) || /\b[A-Z]{1,2}\d[A-Z\d]? ?\d[A-Z]{2}\b/.test(ier.text), nm = names(ier.text.slice(-420)).size > 0;
     const lacks = [!pc && "address", !ierDate && "date", !nm && "name"].filter(Boolean);
     put("ier-identity", E, "Your name, address and date", lacks.length === 0 ? "seen" : "missing", lacks.length ? `Couldn't find your ${lacks.join(" or ")}.` : "Found.", R.cc32("app. 3, reg 31(a) to (c)"), { page: ier.lines.at(-1)!.page });
-    if (p.qualified) w("ier-qualified", "Your listed body", [/\b(ICAEW|ACCA|AAT|ACIE|CIPFA|CIMA|ICAS|FCIE|FCA|ACA|FCCA|MAAT|IFA|CAI|AIA)\b|(association|institute) of (charity|chartered|accounting|certified|independent|financial|international|authorised)/i], [/\bqualified\b|member of/i], `Income is over ${money(p.qualifiedAbove)}, so the report must name the listed body you belong to.`, "app. 3, reg 31(d)");
-    const op = ier.find(/in (my|our) opinion[^.]{0,120}true and fair|(give|gives|giving|show|shows|present) a true and fair view(?! ?'?"? ?,? ?which is not)/i, /\b(i|we) have audited|independent auditor|my audit\b|audit opinion/i);
-    const safe = op && /other than any requirement|not (a matter )?considered|no opinion|not an audit|do(es)? not (give|express)/i.test(ier.text.slice(Math.max(0, op.at - 140), op.at + 220));
+    if (p.qualified) w("ier-qualified", "Your listed body", [/\b(ICAEW|ACCA|AAT|ACIE|CIPFA|CIMA|ICAS|FCIE|FCA|ACA|FCCA|MAAT|IFA|CAI|AIA)\b|association of (charity independent|chartered certified|accounting tech|international acc)|institute of (chartered acc|financial acc|public finance)|institute of management acc|chartered governance institute|public finance and accountancy/i], [/\bqualified\b|member of/i], `Income is over ${money(p.qualifiedAbove)}, so the report must name the listed body you belong to.`, "app. 3, reg 31(d)");
+    const op = ier.find(/in (my|our) opinion[^.]{0,120}true and fair|(give|gives|giving|show|shows|present|presents) a true and fair view(?! ?'?"? ?,? ?which is not)/i, /\b(i|we) have audited|independent auditor|my audit\b|audit opinion|present(s|ed)? fairly|(conducted|performed|carried out|completed) (an|my|our|the) audit/i);
+    const safe = op && /(other than|apart from|leaving aside|except for) any requirement|not (a matter )?consider|not something|no part of|any view on|(does|do|is) not (cover|concern|consider)|no opinion|not an audit|do(es)? not (give|express)/i.test(ier.text.slice(Math.max(0, op.at - 140), op.at + 220));
     if (op && !safe) put("ier-opinion", E, "Sounds like an audit", "sums", "An independent examination doesn't give an audit opinion.", R.bench("report worded correctly"), op);
-    const old = ier.find(/1993 Act|Charities Act 1993|section 43\b|section 41\b|General Directions/i);
+    const old = ier.find(/1993 Act|Charities Act 1993|section 43\b|section 41\b/i);
     if (old) put("ier-oldact", E, "Out-of-date law", "sums", "This wording comes from before the Charities Act 2011.", R.bench("correct legislation"), old);
   }
 
@@ -253,14 +287,14 @@ export function check(pages: Page[], a: Answers): Result {
     else put("n-sorp", N, "The right SORP", bad ? "sums" : sorpAt ? "unsure" : "missing", bad ? `The accounts name a different edition. A year starting ${say(a.start)} uses SORP ${p.sorp}.` : sorpAt ? `The SORP is mentioned, but not which edition. It should be ${p.sorp}.` : `The notes don't say the accounts follow SORP ${p.sorp}.`, R.bench("correct SORP"), bad ?? sorpAt);
     n("n-pbe", "Public benefit entity", [/public benefit entity/i], [], "The notes don't say the charity is a public benefit entity.", "3.41", "3.40");
     n("n-going", "Going concern", [/going concern/i], [/foreseeable future/i], "The notes say nothing on going concern.", "3.18", "3.39");
-    n("n-trusteepay", "Trustees' pay", [/trustees?[^.]{0,120}(remunerat|paid|benefits?|salar)|(remunerat|benefits?|salar)\w*[^.]{0,80}trustees?/i], [/remuneration/i], "The notes don't say whether any trustee was paid.", "9.6", "9.6");
-    n("n-trusteeexp", "Trustees' expenses", [/trustees?[^.]{0,140}(expenses|reimburs)|(expenses|reimburs)\w*[^.]{0,80}trustees?/i], [/out-of-pocket/i], "The notes don't say whether any trustee claimed expenses.", "9.11", "9.11");
+    n("n-trusteepay", "Trustees' pay", [/trustees?[^.]{0,120}(remunerat|\bpaid\b(?! (back|for|their|travel))|\bbenefits?\b|emolument)|(remunerat|emolument|no benefits?)\w*[^.]{0,80}trustees?/i], [/remuneration/i], "The notes don't say whether any trustee was paid.", "9.6", "9.6");
+    n("n-trusteeexp", "Trustees' expenses", [/trustees?[^.]{0,140}(expenses|reimburs|repaid|refunded|travel|mileage|claimed)|(expenses|reimburs|refunded)\w*[^.]{0,80}trustees?/i], [/out-of-pocket/i], "The notes don't say whether any trustee claimed expenses.", "9.11", "9.11");
     n("n-fee", "Your fee", [/(independent )?examin(er|ation)[^.]{0,80}(fee|£|\d{2,})|fees?[^.]{0,60}examin/i], [/independent examin|accountancy/i], "The notes don't show the examiner's fee.", "9.25", "9.23");
-    n("n-staff", "Number of staff", [/(average|mean)[^.]{0,60}(number|headcount|head count|employees|staff)|no (employees|(paid )?staff)|(headcount|head count)/i], [/staff costs|employees/i], "The notes don't give the average number of staff.", "9.33", "9.29");
-    n("n-60k", "Pay over £60,000", [/£?60,?000|£60k/i, /no (employees|(paid )?staff)\b/i], [/higher.paid/i], "The notes don't say whether anyone earned over £60,000.", "9.34", "9.30");
-    if (p.sorp === 2019) n("n-related", "Related parties", [/related part(y|ies)/i], [/connected person/i], "The notes don't mention related party transactions. SORP 2019 wants a statement even if there were none.", "", "9.19");
+    n("n-staff", "Number of staff", [/(average|mean)[^.]{0,60}(number|headcount|head count|employees|staff|people|persons)|(employ|staff|people|persons?)\w*[^.]{0,40}on average|\bno (employees|(paid )?staff)\b(?! (received|earned|was|were|had|got|member))|head ?count/i], [/staff costs|employees/i], "The notes don't give the average number of staff.", "9.33", "9.29");
+    n("n-60k", "Pay over £60,000", [/£?60,?000|£60k/i, /\bno (employees|(paid )?staff)\b(?! (received|earned|was|were|had|got|member))/i, /(nobody|no one|none)[^.]{0,40}£?60,000/i], [/higher.paid/i], "The notes don't say whether anyone earned over £60,000.", "9.34", "9.30");
+    if (p.sorp === 2019) n("n-related", "Related parties", [/related part(y|ies) transactions?|transactions? with[^.]{0,30}related|related parties[^.]{0,60}\b(no|none|were|was|paid)\b/i], [/connected person|related part/i], "The notes don't mention related party transactions. SORP 2019 wants a statement even if there were none.", "", "9.19");
     else { const rel = notes.find(/related part(y|ies)/i); put("n-related", N, "Related parties", rel ? "seen" : "unsure", rel ? "Found." : "Nothing on related parties. SORP 2026 only asks if there were any, so ask the trustees.", sorpRef("9.23", ""), rel); }
-    n("n-funds", "Movement in funds", [/(movement|analysis|reconciliation|statement|summary)s? (in|of|on)( the)?( charity'?s?)? (restricted |unrestricted |individual )?funds/i], [/restricted funds?[^.]{0,40}\d,\d{3}/i], "No note showing how each fund moved in the year was found.", "2.35", "2.29");
+    n("n-funds", "Movement in funds", [/\bFunds\b[^.]{0,60}\b(start|opening|balance|b\/f|brought|at 1)\b[^.]{0,90}\b(end|closing|c\/f|carried|at 3\d)\b/i, /(movement|analysis|reconciliation|statement|summary)s? (in|of|on)( the)?( charity'?s?)? (restricted |unrestricted |individual )?funds/i], [/restricted funds?[^.]{0,40}\d,\d{3}/i], "No note showing how each fund moved in the year was found.", "2.35", "2.29");
     if (a.kind === "company") {
       const b = new Text(of("bs"));
       look("n-company-bs", N, "Audit exemption statement", b, [/section 477\b|s\.? ?477\b/i], [/exempt|audit/i], "The balance sheet doesn't carry the Companies Act audit exemption statement.", { ref: "Commission rules for charitable companies, 3.1 and 3.2", url: SRC.companies });

@@ -1,0 +1,487 @@
+{
+ "documents": 207,
+ "charities": 10,
+ "cleanDocuments": 10,
+ "total": {
+  "planted": 197,
+  "caught": 123,
+  "hinted": 47,
+  "missed": 27,
+  "alarms": 32,
+  "clean": 417
+ },
+ "per": {
+  "tar": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "ier": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "accounts": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 10,
+   "alarms": 0
+  },
+  "position": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 1
+  },
+  "basis": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "funds": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 1,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "cast": {
+   "planted": 6,
+   "caught": 3,
+   "hinted": 3,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "net": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 1
+  },
+  "roll": {
+   "planted": 3,
+   "caught": 1,
+   "hinted": 2,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 1
+  },
+  "bfwd": {
+   "planted": 4,
+   "caught": 1,
+   "hinted": 3,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 2
+  },
+  "agree": {
+   "planted": 6,
+   "caught": 2,
+   "hinted": 4,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 1
+  },
+  "narrative": {
+   "planted": 8,
+   "caught": 0,
+   "hinted": 5,
+   "missed": 3,
+   "clean": 10,
+   "alarms": 0
+  },
+  "income": {
+   "planted": 0,
+   "caught": 0,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 5,
+   "alarms": 0
+  },
+  "tar-number": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 1,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 1
+  },
+  "tar-address": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "tar-trustees": {
+   "planted": 3,
+   "caught": 1,
+   "hinted": 0,
+   "missed": 2,
+   "clean": 10,
+   "alarms": 0
+  },
+  "tar-govdoc": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "tar-appoint": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 2
+  },
+  "tar-purposes": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 1,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 2
+  },
+  "tar-benefit": {
+   "planted": 4,
+   "caught": 3,
+   "hinted": 1,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "tar-achieve": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 10,
+   "alarms": 3
+  },
+  "tar-reserves": {
+   "planted": 5,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 2,
+   "clean": 10,
+   "alarms": 0
+  },
+  "sign-tar": {
+   "planted": 4,
+   "caught": 1,
+   "hinted": 3,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 1
+  },
+  "sign-accounts": {
+   "planted": 4,
+   "caught": 0,
+   "hinted": 4,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 1
+  },
+  "dates-order": {
+   "planted": 4,
+   "caught": 4,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "year": {
+   "planted": 4,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 2,
+   "clean": 10,
+   "alarms": 1
+  },
+  "ier-145": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "ier-directions": {
+   "planted": 4,
+   "caught": 4,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "ier-records": {
+   "planted": 3,
+   "caught": 1,
+   "hinted": 2,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "ier-accord": {
+   "planted": 4,
+   "caught": 4,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 0
+  },
+  "ier-understanding": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 10,
+   "alarms": 1
+  },
+  "ier-identity": {
+   "planted": 4,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 10,
+   "alarms": 1
+  },
+  "placeholder": {
+   "planted": 4,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 0,
+   "alarms": 0
+  },
+  "crosscast": {
+   "planted": 5,
+   "caught": 2,
+   "hinted": 3,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "ier-oldact": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 1,
+   "alarms": 1
+  },
+  "deficit": {
+   "planted": 4,
+   "caught": 0,
+   "hinted": 0,
+   "missed": 4,
+   "clean": 0,
+   "alarms": 0
+  },
+  "ier-opinion": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 2,
+   "alarms": 2
+  },
+  "n-cio": {
+   "planted": 0,
+   "caught": 0,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 2,
+   "alarms": 0
+  },
+  "bs": {
+   "planted": 5,
+   "caught": 0,
+   "hinted": 4,
+   "missed": 1,
+   "clean": 5,
+   "alarms": 0
+  },
+  "notes": {
+   "planted": 4,
+   "caught": 0,
+   "hinted": 4,
+   "missed": 0,
+   "clean": 5,
+   "alarms": 0
+  },
+  "comparatives": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 5,
+   "alarms": 1
+  },
+  "tar-review": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 1,
+   "missed": 0,
+   "clean": 5,
+   "alarms": 1
+  },
+  "ier-form": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 1,
+   "missed": 0,
+   "clean": 5,
+   "alarms": 0
+  },
+  "ier-qualified": {
+   "planted": 3,
+   "caught": 1,
+   "hinted": 1,
+   "missed": 1,
+   "clean": 2,
+   "alarms": 0
+  },
+  "n-sorp": {
+   "planted": 4,
+   "caught": 3,
+   "hinted": 1,
+   "missed": 0,
+   "clean": 5,
+   "alarms": 0
+  },
+  "n-pbe": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 5,
+   "alarms": 0
+  },
+  "n-going": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 5,
+   "alarms": 0
+  },
+  "n-trusteepay": {
+   "planted": 3,
+   "caught": 1,
+   "hinted": 0,
+   "missed": 2,
+   "clean": 5,
+   "alarms": 0
+  },
+  "n-trusteeexp": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 5,
+   "alarms": 2
+  },
+  "n-fee": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 5,
+   "alarms": 0
+  },
+  "n-staff": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 5,
+   "alarms": 3
+  },
+  "n-60k": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 5,
+   "alarms": 0
+  },
+  "n-related": {
+   "planted": 2,
+   "caught": 0,
+   "hinted": 0,
+   "missed": 2,
+   "clean": 5,
+   "alarms": 0
+  },
+  "n-funds": {
+   "planted": 3,
+   "caught": 1,
+   "hinted": 1,
+   "missed": 1,
+   "clean": 5,
+   "alarms": 2
+  },
+  "ier-company": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 2,
+   "alarms": 0
+  },
+  "n-company-bs": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 2,
+   "alarms": 0
+  },
+  "n-ie": {
+   "planted": 2,
+   "caught": 1,
+   "hinted": 1,
+   "missed": 0,
+   "clean": 2,
+   "alarms": 0
+  },
+  "tar-plans": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 3,
+   "alarms": 1
+  },
+  "tar-volunteers": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 3,
+   "alarms": 0
+  }
+ }
+}

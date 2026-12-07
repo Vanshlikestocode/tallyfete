@@ -1,5 +1,5 @@
 // Builds the held-out set: one clean PDF per invented charity and one PDF per planted fault.
-// From the project root: /usr/bin/lockf -k /tmp/factory-heavy.lock node evals/heldout/make.mjs
+// From the project root: /usr/bin/lockf -k /tmp/factory-heavy.lock node evals/dev/make.mjs
 import { chromium } from '@playwright/test'
 import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
