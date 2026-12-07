@@ -1,0 +1,2900 @@
+[
+ {
+  "file": "01-thistlewick--clean.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": null,
+  "where": "clean: nothing changed"
+ },
+ {
+  "file": "01-thistlewick--roll.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "roll",
+  "where": "brought-forward balances raised by 250.00 in both years (and 2024 opening), closing balance left, so this year no longer rolls"
+ },
+ {
+  "file": "01-thistlewick--bfwd.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "bfwd",
+  "where": "last year's opening and closing balance both 80.10 higher, so 2026 opening is not 2025 closing"
+ },
+ {
+  "file": "01-thistlewick--net.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "net",
+  "where": "last year's surplus shown 100.00 too high (opening balance adjusted so it still rolls)"
+ },
+ {
+  "file": "01-thistlewick--cast.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "cast",
+  "where": "minibus fuel printed 4,061.38 instead of 4,016.38 (digits transposed); totals unchanged"
+ },
+ {
+  "file": "01-thistlewick--tar-number.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "tar-number",
+  "where": "registered charity number removed from the heading and the report"
+ },
+ {
+  "file": "01-thistlewick--tar-govdoc.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "tar-govdoc",
+  "where": "sentence naming the constitution cut from the report"
+ },
+ {
+  "file": "01-thistlewick--tar-benefit.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "tar-benefit",
+  "where": "reference to the Commission’s public benefit guidance reworded away"
+ },
+ {
+  "file": "01-thistlewick--narrative.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "narrative",
+  "where": "total receipts in the report given as 33,456.47 (accounts 34,356.47)"
+ },
+ {
+  "file": "01-thistlewick--tar-reserves.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "tar-reserves",
+  "where": "reserves policy paragraph replaced by a remark about the minibus"
+ },
+ {
+  "file": "01-thistlewick--placeholder.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "placeholder",
+  "where": "leftover “XXX volunteers … [Owen to check number]” in the thanks paragraph"
+ },
+ {
+  "file": "01-thistlewick--sign-tar.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "sign-tar",
+  "where": "report signature line left blank and undated"
+ },
+ {
+  "file": "01-thistlewick--position.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "position",
+  "where": "statement of assets and liabilities page dropped; accounts signature moved to foot of the receipts and payments page"
+ },
+ {
+  "file": "01-thistlewick--dates-order.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "dates-order",
+  "where": "examiner’s report dated 2nd June 2026, a week before the committee approved the accounts"
+ },
+ {
+  "file": "01-thistlewick--ier-identity.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "ier-identity",
+  "where": "examiner’s address cut from the head of the report"
+ },
+ {
+  "file": "01-thistlewick--ier-145.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "ier-145",
+  "where": "reference to section 145 removed from the basis paragraph"
+ },
+ {
+  "file": "01-thistlewick--ier-accord.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "ier-accord",
+  "where": "second statement (accounts accord with records) cut"
+ },
+ {
+  "file": "01-thistlewick--tar.pdf",
+  "charity": "Thistlewick Vale Good Neighbours",
+  "layout": "Word-style Times, one fund, pounds and pence, last year in the left-hand column, accounts before examiner letter",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 34356.47
+  },
+  "fault": "tar",
+  "where": "annual report of the committee left out of the pack"
+ },
+ {
+  "file": "02-pennyhithe--clean.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": null,
+  "where": "clean: nothing changed"
+ },
+ {
+  "file": "02-pennyhithe--funds.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "funds",
+  "where": "fund columns removed from the account and fund column from the assets statement, leaving one Total column although restricted kitchen money is received"
+ },
+ {
+  "file": "02-pennyhithe--net.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "net",
+  "where": "last year's net receipts shown 90 too low (funds b/f adjusted to still roll)"
+ },
+ {
+  "file": "02-pennyhithe--crosscast.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "crosscast",
+  "where": "restricted column: kitchen appeal and grant differ from the total column by +/- 300 (two rows no longer add across, columns still add)"
+ },
+ {
+  "file": "02-pennyhithe--agree.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "agree",
+  "where": "current account balance on the assets statement 198 lower, so cash does not equal closing cash funds"
+ },
+ {
+  "file": "02-pennyhithe--year.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "year",
+  "where": "the assets and liabilities statement is headed 30 June 2025"
+ },
+ {
+  "file": "02-pennyhithe--tar-govdoc.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "tar-govdoc",
+  "where": "type of governing document row deleted from section B"
+ },
+ {
+  "file": "02-pennyhithe--tar-address.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "tar-address",
+  "where": "principal address row deleted from section A"
+ },
+ {
+  "file": "02-pennyhithe--tar-achieve.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "tar-achieve",
+  "where": "section D main achievements box left with a heading remark only"
+ },
+ {
+  "file": "02-pennyhithe--tar-reserves.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "tar-reserves",
+  "where": "reserves policy row left blank in section E"
+ },
+ {
+  "file": "02-pennyhithe--sign-accounts.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "sign-accounts",
+  "where": "signature and date boxes under the assets statement left empty"
+ },
+ {
+  "file": "02-pennyhithe--ier-oldact.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "ier-oldact",
+  "where": "examiner’s report cites the Charities Act 1993 instead of 2011"
+ },
+ {
+  "file": "02-pennyhithe--ier-directions.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "ier-directions",
+  "where": "clause about the Commission’s Directions cut"
+ },
+ {
+  "file": "02-pennyhithe--ier-understanding.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "ier-understanding",
+  "where": "proper-understanding statement cut to “I have no concerns.”"
+ },
+ {
+  "file": "02-pennyhithe--basis.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "basis",
+  "where": "answers say the charity is a company, yet it files receipts and payments accounts (document unchanged)"
+ },
+ {
+  "file": "02-pennyhithe--position.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "position",
+  "where": "section B statement of assets and liabilities left out"
+ },
+ {
+  "file": "02-pennyhithe--ier.pdf",
+  "charity": "Pennyhithe and Sallow Green Village Hall",
+  "layout": "CC16a-like boxed form in Arial, whole pounds, unrestricted/restricted/endowment (all nil)/total/last year columns",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 62725
+  },
+  "fault": "ier",
+  "where": "examiner’s report left out"
+ },
+ {
+  "file": "03-marrowdale--clean.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": null,
+  "where": "clean: nothing changed"
+ },
+ {
+  "file": "03-marrowdale--basis.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 281797
+  },
+  "fault": "basis",
+  "where": "an extra 95,000 restricted grant and matching pantry spending: income goes over the 250,000 limit for a year ending Aug 2026, still receipts and payments"
+ },
+ {
+  "file": "03-marrowdale--deficit.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "deficit",
+  "where": "34,000 of wages moved from General to the restricted pantry column, leaving the restricted fund overdrawn with no explanation in the report"
+ },
+ {
+  "file": "03-marrowdale--roll.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "roll",
+  "where": "last year’s opening balance shown 1,000 too low, so 2025 column does not roll to its closing figure"
+ },
+ {
+  "file": "03-marrowdale--crosscast.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "crosscast",
+  "where": "Total 2026 cells of two payment rows (rent, van running) swapped, so neither row adds across"
+ },
+ {
+  "file": "03-marrowdale--cast.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "cast",
+  "where": "“IT, phones, till” printed 2,460 in the 2025 column (should be 2,640); total unchanged"
+ },
+ {
+  "file": "03-marrowdale--agree.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "agree",
+  "where": "Savings balance on the assets and liabilities statement 1,080 higher than needed, total cash does not match closing funds"
+ },
+ {
+  "file": "03-marrowdale--year.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "year",
+  "where": "receipts and payments account headed “year ended 31 August 2025”"
+ },
+ {
+  "file": "03-marrowdale--tar-trustees.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "tar-trustees",
+  "where": "list of trustees’ names replaced by a bare statement that there are seven"
+ },
+ {
+  "file": "03-marrowdale--tar-purposes.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "tar-purposes",
+  "where": "purposes section removed from the report"
+ },
+ {
+  "file": "03-marrowdale--tar-achieve.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "tar-achieve",
+  "where": "“The year in numbers” achievements section deleted; only the shop opening hours remain"
+ },
+ {
+  "file": "03-marrowdale--narrative.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "narrative",
+  "where": "total payments quoted in the report 1,800 less than the account"
+ },
+ {
+  "file": "03-marrowdale--sign-tar.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "sign-tar",
+  "where": "report signature and date left as blank underlines"
+ },
+ {
+  "file": "03-marrowdale--ier-records.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "ier-records",
+  "where": "first statement (records kept under section 130) removed, list renumbered"
+ },
+ {
+  "file": "03-marrowdale--ier-opinion.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "ier-opinion",
+  "where": "added sentence: in my opinion the accounts give a true and fair view"
+ },
+ {
+  "file": "03-marrowdale--ier-understanding.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "ier-understanding",
+  "where": "proper-understanding statement replaced by thanks to the treasurer"
+ },
+ {
+  "file": "03-marrowdale--accounts.pdf",
+  "charity": "Marrowdale Foodshare",
+  "layout": "Excel printout: gridlines, landscape statement, minus signs and blank nils, general/designated/restricted columns; sans report",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-09-01",
+   "end": "2026-08-31",
+   "income": 186797
+  },
+  "fault": "accounts",
+  "where": "receipts and payments account sheet left out"
+ },
+ {
+  "file": "04-brindlemere--clean.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": null,
+  "where": "clean: nothing changed"
+ },
+ {
+  "file": "04-brindlemere--deficit.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "deficit",
+  "where": "41,000 of groom wages charged to the restricted arena/bursary column instead of unrestricted, so restricted funds are overdrawn and the report does not say so"
+ },
+ {
+  "file": "04-brindlemere--roll.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "roll",
+  "where": "last year’s opening balance shown as 2,700 higher so that column does not roll"
+ },
+ {
+  "file": "04-brindlemere--bfwd.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "bfwd",
+  "where": "last year’s opening and closing figures both 615 lower; this year’s opening left alone"
+ },
+ {
+  "file": "04-brindlemere--crosscast.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "crosscast",
+  "where": "unrestricted cells of farrier and saddlery rows changed by +450/-450, rows no longer add across"
+ },
+ {
+  "file": "04-brindlemere--cast.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "cast",
+  "where": "deposit interest row (1,046) deleted from the unrestricted and total columns’ list; totals unchanged"
+ },
+ {
+  "file": "04-brindlemere--dates-order.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "dates-order",
+  "where": "trustees’ report and accounts approved 14 October 2026, before the 31 October year end"
+ },
+ {
+  "file": "04-brindlemere--tar-address.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "tar-address",
+  "where": "principal office address replaced by a vague sentence; contact page has no address either"
+ },
+ {
+  "file": "04-brindlemere--tar-trustees.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "tar-trustees",
+  "where": "trustees’ names removed from the report"
+ },
+ {
+  "file": "04-brindlemere--tar-benefit.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "tar-benefit",
+  "where": "statement on Commission guidance replaced with a claim of public benefit"
+ },
+ {
+  "file": "04-brindlemere--narrative.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "narrative",
+  "where": "income in the report includes the 2,500 tractor sale so disagrees with the accounts"
+ },
+ {
+  "file": "04-brindlemere--placeholder.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "placeholder",
+  "where": "“[insert]” left in the finances paragraph"
+ },
+ {
+  "file": "04-brindlemere--ier-oldact.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "ier-oldact",
+  "where": "examiner’s report says Charities Act 1993"
+ },
+ {
+  "file": "04-brindlemere--ier-directions.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "ier-directions",
+  "where": "sentence on Commission Directions replaced by one about vouchers"
+ },
+ {
+  "file": "04-brindlemere--ier-identity.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "ier-identity",
+  "where": "examiner’s report is undated"
+ },
+ {
+  "file": "04-brindlemere--tar.pdf",
+  "charity": "Brindlemere Ponies for All",
+  "layout": "Small accountancy practice, Garamond-ish serif, contents page, running header, dot leaders, note column, £ signs on totals; income over 250k but year ends after 30 Sep 2026",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-11-01",
+   "end": "2026-10-31",
+   "income": 268759
+  },
+  "fault": "tar",
+  "where": "Report of the Trustees left out (and struck from the contents)"
+ },
+ {
+  "file": "05-orrelby--clean.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": null,
+  "where": "clean: nothing changed"
+ },
+ {
+  "file": "05-orrelby--funds.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "funds",
+  "where": "the two fund accounts are merged into one with no mention of fund types, though the report says tour money is restricted"
+ },
+ {
+  "file": "05-orrelby--net.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "net",
+  "where": "general fund, 2025 column: surplus shown as 1,350 instead of computed figure (opening adjusted)"
+ },
+ {
+  "file": "05-orrelby--cast.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "cast",
+  "where": "tour fund: sponsored blow line shown 1,660 instead of 1,642; total receipts unchanged"
+ },
+ {
+  "file": "05-orrelby--agree.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "agree",
+  "where": "bank balance and total on the assets and liabilities statement 450 lower than the account balances"
+ },
+ {
+  "file": "05-orrelby--tar-number.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "tar-number",
+  "where": "charity number deleted everywhere"
+ },
+ {
+  "file": "05-orrelby--year.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "year",
+  "where": "examiner’s report refers to the year ended 30 September 2025"
+ },
+ {
+  "file": "05-orrelby--ier-145.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "ier-145",
+  "where": "reference to section 145 taken out of both places"
+ },
+ {
+  "file": "05-orrelby--ier-opinion.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "ier-opinion",
+  "where": "basis paragraph calls the work an audit and gives a view that the accounts present fairly"
+ },
+ {
+  "file": "05-orrelby--ier-accord.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "ier-accord",
+  "where": "words about accounts according with the records removed"
+ },
+ {
+  "file": "05-orrelby--tar-purposes.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "tar-purposes",
+  "where": "sentence giving the charity’s purpose replaced with chat"
+ },
+ {
+  "file": "05-orrelby--narrative.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "narrative",
+  "where": "general fund income in the report 990 higher than the account"
+ },
+ {
+  "file": "05-orrelby--tar-reserves.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "tar-reserves",
+  "where": "reserves policy and amount removed, only the basses sentence kept"
+ },
+ {
+  "file": "05-orrelby--sign-accounts.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "sign-accounts",
+  "where": "accounts carry the treasurer’s name but no signature or date"
+ },
+ {
+  "file": "05-orrelby--basis.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "company",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "basis",
+  "where": "answers say the charity is a company although it files receipts and payments accounts (document unchanged)"
+ },
+ {
+  "file": "05-orrelby--accounts.pdf",
+  "charity": "Orrelby Youth Brass",
+  "layout": "Modern coloured sans, separate account for each fund stacked on a page (no fund columns), £ on every figure, examiner’s report first",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "income": 52570
+  },
+  "fault": "accounts",
+  "where": "both receipts and payments accounts left out"
+ },
+ {
+  "file": "06-tarnside--clean.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": null,
+  "where": "clean: nothing changed"
+ },
+ {
+  "file": "06-tarnside--comparatives.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "comparatives",
+  "where": "2025 columns removed from the SoFA, balance sheet and every note, and the comparative notes removed"
+ },
+ {
+  "file": "06-tarnside--deficit.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "deficit",
+  "where": "36,000 of staff costs moved to restricted funds so the restricted column closes overdrawn; nothing in the report explains it"
+ },
+ {
+  "file": "06-tarnside--bfwd.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "bfwd",
+  "where": "2025 opening and closing unrestricted funds (and the 2025 balance sheet and notes) all 900 higher; 2026 opening left"
+ },
+ {
+  "file": "06-tarnside--notes.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "notes",
+  "where": "note 5 hardship payments and note total 1,300 higher than the charitable activities line on the SoFA"
+ },
+ {
+  "file": "06-tarnside--crosscast.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "crosscast",
+  "where": "SoFA 2026 total column: “raising funds” shown 9,415 and “charitable activities” 1,000 lower, so those rows do not add across"
+ },
+ {
+  "file": "06-tarnside--bs.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "bs",
+  "where": "balance sheet: “net current assets” 2026 overstated by 1,090, total net assets unchanged"
+ },
+ {
+  "file": "06-tarnside--tar-address.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "tar-address",
+  "where": "principal office line deleted from the report"
+ },
+ {
+  "file": "06-tarnside--tar-appoint.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "tar-appoint",
+  "where": "trustee appointment sentence replaced by one about meetings and delegation"
+ },
+ {
+  "file": "06-tarnside--tar-benefit.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "tar-benefit",
+  "where": "public benefit guidance statement weakened so it does not mention the guidance"
+ },
+ {
+  "file": "06-tarnside--tar-review.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "tar-review",
+  "where": "Financial review section removed, reserves paragraph kept"
+ },
+ {
+  "file": "06-tarnside--dates-order.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "dates-order",
+  "where": "examiner’s report dated 29 September 2026, before the trustees approved on 6 October"
+ },
+ {
+  "file": "06-tarnside--ier-directions.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "ier-directions",
+  "where": "following the Commission’s Directions replaced by “good professional practice”"
+ },
+ {
+  "file": "06-tarnside--ier-qualified.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "ier-qualified",
+  "where": "listed-body membership replaced by “suitably qualified and experienced”, and ACA dropped from signature"
+ },
+ {
+  "file": "06-tarnside--ier-form.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "ier-form",
+  "where": "third statement (form and content) omitted, as if this were receipts and payments"
+ },
+ {
+  "file": "06-tarnside--n-sorp.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "n-sorp",
+  "where": "note 1 names SORP 2005"
+ },
+ {
+  "file": "06-tarnside--n-pbe.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "n-pbe",
+  "where": "public benefit entity sentence cut"
+ },
+ {
+  "file": "06-tarnside--n-fee.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "n-fee",
+  "where": "examiner’s fee line removed from note 5 (merged into “Legal and professional”) and sentence deleted"
+ },
+ {
+  "file": "06-tarnside--n-60k.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "n-60k",
+  "where": "sentence about employees over £60,000 removed"
+ },
+ {
+  "file": "06-tarnside--n-trusteepay.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "n-trusteepay",
+  "where": "sentence on trustee remuneration removed, expenses sentence kept"
+ },
+ {
+  "file": "06-tarnside--n-related.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "n-related",
+  "where": "statement that there were no related party transactions removed"
+ },
+ {
+  "file": "06-tarnside--accounts.pdf",
+  "charity": "Tarnside Debt Advice Point",
+  "layout": "Small practice Arial, note column, brackets and dashes, unrestricted/restricted/2026/2025; last year by fund in a note; numbered notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 259280
+  },
+  "fault": "accounts",
+  "where": "Statement of financial activities left out"
+ },
+ {
+  "file": "07-kestrelby--clean.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": null,
+  "where": "clean: nothing changed"
+ },
+ {
+  "file": "07-kestrelby--cast.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "cast",
+  "where": "SoFA 2025: unrestricted “Other trading activities” (and 2025 total) printed 1,000 low; total income unchanged"
+ },
+ {
+  "file": "07-kestrelby--agree.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "agree",
+  "where": "balance sheet bank, net assets and unrestricted funds all 3,000 lower than the SoFA closing funds"
+ },
+ {
+  "file": "07-kestrelby--bs.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "bs",
+  "where": "2025 balance sheet: current assets subtotal 500 too high"
+ },
+ {
+  "file": "07-kestrelby--notes.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "notes",
+  "where": "trade debtors and total in note 8 both 360 higher than the balance sheet"
+ },
+ {
+  "file": "07-kestrelby--tar-trustees.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "tar-trustees",
+  "where": "trustees’ names removed from the reference page, replaced by “details held at Companies House”"
+ },
+ {
+  "file": "07-kestrelby--tar-purposes.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "tar-purposes",
+  "where": "heading and paragraph giving the charity’s objects removed"
+ },
+ {
+  "file": "07-kestrelby--tar-review.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "tar-review",
+  "where": "financial position section removed; reserves policy kept"
+ },
+ {
+  "file": "07-kestrelby--narrative.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "narrative",
+  "where": "total income in the financial review 318,572 (digits of 315,872 transposed)"
+ },
+ {
+  "file": "07-kestrelby--tar-reserves.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "tar-reserves",
+  "where": "reserves policy and amount replaced by “under review”"
+ },
+ {
+  "file": "07-kestrelby--placeholder.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "placeholder",
+  "where": "“[DN – client to provide wording]” left under a Principal risks heading"
+ },
+ {
+  "file": "07-kestrelby--ier-company.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "ier-company",
+  "where": "clause that no audit is required under Part 16 removed"
+ },
+ {
+  "file": "07-kestrelby--ier-qualified-2.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "ier-qualified",
+  "where": "examiner claims membership of a body that is not listed (Institute of Certified Bookkeepers); firm and letters changed to match"
+ },
+ {
+  "file": "07-kestrelby--ier-qualified.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "ier-qualified",
+  "where": "whole paragraph naming the listed body removed; firm name shortened and letters dropped"
+ },
+ {
+  "file": "07-kestrelby--ier-opinion.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "ier-opinion",
+  "where": "true and fair opinion sentence added"
+ },
+ {
+  "file": "07-kestrelby--ier-records.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "ier-records",
+  "where": "statement 1 (section 386 records) removed and list renumbered"
+ },
+ {
+  "file": "07-kestrelby--ier-accord.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "ier-accord",
+  "where": "statement 2 (accord with records) removed and list renumbered"
+ },
+ {
+  "file": "07-kestrelby--n-ie.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "n-ie",
+  "where": "subheading “incorporating an income and expenditure account” removed from the SoFA"
+ },
+ {
+  "file": "07-kestrelby--n-company-bs.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "n-company-bs",
+  "where": "s477 exemption and s476 member statements removed, the directors’ responsibility and small companies wording kept"
+ },
+ {
+  "file": "07-kestrelby--sign-accounts.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "sign-accounts",
+  "where": "balance sheet signature and approval date left as dotted lines"
+ },
+ {
+  "file": "07-kestrelby--n-funds.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "n-funds",
+  "where": "note 10 movement in funds removed"
+ },
+ {
+  "file": "07-kestrelby--n-sorp.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "n-sorp",
+  "where": "reference to the Charities SORP removed, FRS 102 and the Companies Act kept"
+ },
+ {
+  "file": "07-kestrelby--n-going.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "n-going",
+  "where": "going concern policy removed"
+ },
+ {
+  "file": "07-kestrelby--n-fee.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "n-fee",
+  "where": "examiner’s fee disclosure removed and the analysis row renamed “Governance”"
+ },
+ {
+  "file": "07-kestrelby--n-trusteeexp.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "n-trusteeexp",
+  "where": "trustees’ expenses paragraph removed"
+ },
+ {
+  "file": "07-kestrelby--n-staff.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "n-staff",
+  "where": "average number of employees table removed"
+ },
+ {
+  "file": "07-kestrelby--n-60k.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "n-60k",
+  "where": "sentence on emoluments over £60,000 removed"
+ },
+ {
+  "file": "07-kestrelby--n-related.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "n-related",
+  "where": "“no related party transactions” sentence replaced by one about the guarantee"
+ },
+ {
+  "file": "07-kestrelby--ier.pdf",
+  "charity": "Kestrelby Furniture Reuse Limited",
+  "layout": "Practice-software company accounts: cover, contents, legal page, SoFA with three columns each year (2025 by fund on the face), inner-column balance sheet, page-header on each page",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 315872
+  },
+  "fault": "ier",
+  "where": "examiner’s report left out and removed from the contents"
+ },
+ {
+  "file": "08-ludmoor--clean.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": null,
+  "where": "clean: nothing changed"
+ },
+ {
+  "file": "08-ludmoor--comparatives.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "comparatives",
+  "where": "all 2025 columns and the comparative statement and funds tables removed"
+ },
+ {
+  "file": "08-ludmoor--crosscast.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "crosscast",
+  "where": "restricted column cells of exhibitions and community projects changed by +600/-600 so those rows do not add across"
+ },
+ {
+  "file": "08-ludmoor--deficit.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "deficit",
+  "where": "18,000 of community project cost moved from general to restricted funds: restricted funds close overdrawn, no mention in the report"
+ },
+ {
+  "file": "08-ludmoor--agree.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "agree",
+  "where": "balance sheet cash, net assets and general fund all 2,420 higher than the SoFA"
+ },
+ {
+  "file": "08-ludmoor--bs.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "bs",
+  "where": "2026 “Total current assets” on the balance sheet 700 less than its parts; everything below unchanged"
+ },
+ {
+  "file": "08-ludmoor--year.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "year",
+  "where": "the balance sheet is headed “at 31 December 2025”"
+ },
+ {
+  "file": "08-ludmoor--tar-volunteers.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "tar-volunteers",
+  "where": "volunteers section removed"
+ },
+ {
+  "file": "08-ludmoor--narrative.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "narrative",
+  "where": "expenditure in the report overstated by 8,100"
+ },
+ {
+  "file": "08-ludmoor--tar-reserves.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "tar-reserves",
+  "where": "reserves paragraph replaced by a comment on the cash position"
+ },
+ {
+  "file": "08-ludmoor--tar-plans.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "tar-plans",
+  "where": "plans for the future section removed"
+ },
+ {
+  "file": "08-ludmoor--tar-appoint.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "tar-appoint",
+  "where": "recruitment and appointment of trustees replaced by a line on board meetings"
+ },
+ {
+  "file": "08-ludmoor--sign-tar.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "sign-tar",
+  "where": "approval date and signature removed from the report, chair’s name only"
+ },
+ {
+  "file": "08-ludmoor--ier-company.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "ier-company",
+  "where": "sentence that Part 16 audit is not required removed"
+ },
+ {
+  "file": "08-ludmoor--ier-145.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "ier-145",
+  "where": "section 145 references reworded out"
+ },
+ {
+  "file": "08-ludmoor--ier-form.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "ier-form",
+  "where": "statement on section 396 accounting requirements removed"
+ },
+ {
+  "file": "08-ludmoor--ier-understanding.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "ier-understanding",
+  "where": "proper-understanding statement replaced by thanks"
+ },
+ {
+  "file": "08-ludmoor--n-ie.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "n-ie",
+  "where": "words “and income and expenditure account” dropped from the SoFA heading and footnote"
+ },
+ {
+  "file": "08-ludmoor--n-company-bs.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "n-company-bs",
+  "where": "section 477/476 audit exemption sentence removed"
+ },
+ {
+  "file": "08-ludmoor--n-sorp.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "n-sorp",
+  "where": "note 1 names the 2019 SORP though the year began on 1 January 2026"
+ },
+ {
+  "file": "08-ludmoor--n-pbe.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "n-pbe",
+  "where": "public benefit entity statement swapped for place of registration"
+ },
+ {
+  "file": "08-ludmoor--n-fee.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "n-fee",
+  "where": "sentence giving the examiner’s fee removed"
+ },
+ {
+  "file": "08-ludmoor--n-staff.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "n-staff",
+  "where": "average headcount sentence removed"
+ },
+ {
+  "file": "08-ludmoor--n-trusteepay.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "n-trusteepay",
+  "where": "statement that trustees are not paid removed"
+ },
+ {
+  "file": "08-ludmoor--tar.pdf",
+  "charity": "Ludmoor Arts Exchange Ltd",
+  "layout": "Designed report: Georgia/Gill headings, landscape SoFA with general/designated/restricted columns and last year leftmost, minus signs, £ only in headings; income just under 500k",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 467170
+  },
+  "fault": "tar",
+  "where": "trustees’ annual report replaced by a title page"
+ },
+ {
+  "file": "09-frayne--clean.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": null,
+  "where": "clean: nothing changed"
+ },
+ {
+  "file": "09-frayne--comparatives.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "comparatives",
+  "where": "the figures for the year to 31 December 2025 removed from every statement and note"
+ },
+ {
+  "file": "09-frayne--cast.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "cast",
+  "where": "utilities in the unrestricted and total columns printed 8,195 (should be 8,915); total expenditure unchanged"
+ },
+ {
+  "file": "09-frayne--agree.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "agree",
+  "where": "on the balance sheet, cash, net assets and unrestricted funds are each 540 below the SoFA closing figure"
+ },
+ {
+  "file": "09-frayne--bs.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "bs",
+  "where": "balance sheet fixed assets subtotal for 2026 shown 1,000 too high"
+ },
+ {
+  "file": "09-frayne--notes.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "notes",
+  "where": "note 6: investment loss 6,420 and closing value 180 lower than the balance sheet (and SoFA loss 6,240)"
+ },
+ {
+  "file": "09-frayne--tar-number.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "tar-number",
+  "where": "registered number removed from the report; given nowhere"
+ },
+ {
+  "file": "09-frayne--tar-appoint.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "tar-appoint",
+  "where": "sentence on nomination and co-option of trustees replaced by one on meetings"
+ },
+ {
+  "file": "09-frayne--tar-achieve.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "tar-achieve",
+  "where": "the paragraph on the period’s work removed, leaving only activities in general terms"
+ },
+ {
+  "file": "09-frayne--tar-volunteers.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "tar-volunteers",
+  "where": "paragraph about volunteers removed"
+ },
+ {
+  "file": "09-frayne--narrative.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "narrative",
+  "where": "reserves figure in the report 70,778 (unrestricted funds are 77,708)"
+ },
+ {
+  "file": "09-frayne--tar-plans.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "tar-plans",
+  "where": "section on future plans removed"
+ },
+ {
+  "file": "09-frayne--sign-accounts.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "sign-accounts",
+  "where": "two blank lines in place of signatures on the balance sheet, no approval date"
+ },
+ {
+  "file": "09-frayne--n-funds.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "n-funds",
+  "where": "note 8 on the movement of funds removed"
+ },
+ {
+  "file": "09-frayne--n-pbe.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "n-pbe",
+  "where": "public benefit entity sentence removed"
+ },
+ {
+  "file": "09-frayne--n-going.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "n-going",
+  "where": "going concern sentence removed"
+ },
+ {
+  "file": "09-frayne--n-trusteepay.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "n-trusteepay",
+  "where": "no-remuneration statement replaced by a remark that trustees give time willingly"
+ },
+ {
+  "file": "09-frayne--n-trusteeexp.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "n-trusteeexp",
+  "where": "words “and claimed no expenses” cut"
+ },
+ {
+  "file": "09-frayne--placeholder.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "placeholder",
+  "where": "“xx/xx/xxxx” left in note 8"
+ },
+ {
+  "file": "09-frayne--ier-records.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "ier-records",
+  "where": "statement on keeping records under section 130 removed"
+ },
+ {
+  "file": "09-frayne--ier-form.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "ier-form",
+  "where": "third statement (form and content under the 2008 Regulations) removed"
+ },
+ {
+  "file": "09-frayne--ier-identity.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "ier-identity",
+  "where": "examiner’s name removed, signed with initials only"
+ },
+ {
+  "file": "09-frayne--position.pdf",
+  "charity": "Dame Ottoline Frayne’s Almshouse and Relief Charity",
+  "layout": "Traditional Baskerville typescript by the Clerk, nine-month period, unrestricted/restricted/endowment columns, investment loss, natural analysis, notes before examiner",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "income": 84430
+  },
+  "fault": "position",
+  "where": "balance sheet left out, approval and signature kept"
+ },
+ {
+  "file": "10-saltmarrow--clean.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": null,
+  "where": "clean: nothing changed"
+ },
+ {
+  "file": "10-saltmarrow--funds.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "funds",
+  "where": "unrestricted/restricted columns removed from the SoFA and balance sheet, and the funds note and comparative removed, though the report speaks of restricted grants"
+ },
+ {
+  "file": "10-saltmarrow--bfwd.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "bfwd",
+  "where": "2025 opening and closing unrestricted funds, 2025 bank and funds note all 1,040 lower; 2026 opening left"
+ },
+ {
+  "file": "10-saltmarrow--bs.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "bs",
+  "where": "balance sheet: net assets for 2026 do not equal fixed plus net current assets (net current assets 400 too low)"
+ },
+ {
+  "file": "10-saltmarrow--notes.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "notes",
+  "where": "note 2: Early Years Partnership and the note total 2,500 less than donations and grants on the SoFA"
+ },
+ {
+  "file": "10-saltmarrow--dates-order.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "dates-order",
+  "where": "examiner’s report dated 1 March 2027, before the trustees approved the accounts on 22 March"
+ },
+ {
+  "file": "10-saltmarrow--tar-govdoc.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "tar-govdoc",
+  "where": "constitution sentence changed so no governing document is named"
+ },
+ {
+  "file": "10-saltmarrow--tar-benefit.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "tar-benefit",
+  "where": "public benefit guidance sentence replaced with “think hard about what will do most good”"
+ },
+ {
+  "file": "10-saltmarrow--tar-volunteers.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "tar-volunteers",
+  "where": "volunteers paragraph deleted"
+ },
+ {
+  "file": "10-saltmarrow--tar-review.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "tar-review",
+  "where": "the “How the money went” review deleted, reserves kept"
+ },
+ {
+  "file": "10-saltmarrow--narrative.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "narrative",
+  "where": "income in the report 6,000 less than the accounts (town council grant left out)"
+ },
+ {
+  "file": "10-saltmarrow--tar-plans.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "tar-plans",
+  "where": "Looking ahead section deleted"
+ },
+ {
+  "file": "10-saltmarrow--sign-tar.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "sign-tar",
+  "where": "report signature and meeting date blank"
+ },
+ {
+  "file": "10-saltmarrow--n-funds.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "n-funds",
+  "where": "note 8 (fund movements) removed and its reference left on the SoFA"
+ },
+ {
+  "file": "10-saltmarrow--n-sorp.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "n-sorp",
+  "where": "SORP and FRS 102 reference replaced by “normal accounting practice”"
+ },
+ {
+  "file": "10-saltmarrow--n-going.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "n-going",
+  "where": "going concern wording cut, budgets sentence kept"
+ },
+ {
+  "file": "10-saltmarrow--n-staff.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "n-staff",
+  "where": "average staff number sentence removed"
+ },
+ {
+  "file": "10-saltmarrow--n-60k.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "n-60k",
+  "where": "sentence on £60,000 removed"
+ },
+ {
+  "file": "10-saltmarrow--n-trusteeexp.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "n-trusteeexp",
+  "where": "trustee expenses sentence removed"
+ },
+ {
+  "file": "10-saltmarrow--ier-oldact.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "ier-oldact",
+  "where": "examiner’s report cites the 1993 Act"
+ },
+ {
+  "file": "10-saltmarrow--ier-directions.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "ier-directions",
+  "where": "reference to the Commission’s Directions cut"
+ },
+ {
+  "file": "10-saltmarrow--ier-accord.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "ier-accord",
+  "where": "second bullet (accord with records) cut"
+ },
+ {
+  "file": "10-saltmarrow--ier-identity.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "ier-identity",
+  "where": "examiner’s address removed"
+ },
+ {
+  "file": "10-saltmarrow--ier.pdf",
+  "charity": "Saltmarrow Family Centre",
+  "layout": "Home-made Word (Verdana), figures kept in pence but printed to the nearest pound so some columns are out by £1, note column on the right, notes in a running list, examiner last",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 143733.33
+  },
+  "fault": "ier",
+  "where": "examiner’s report left out of the file"
+ }
+]

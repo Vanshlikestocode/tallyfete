@@ -1,0 +1,246 @@
+{
+ "sums": 39,
+ "problem": "\"Total payments\" (total) shows £53,888, but the lines above add to £53,618.",
+ "rows": [
+  {
+   "label": "Donations and collections",
+   "v": [
+    18420,
+    0,
+    18420,
+    17105
+   ],
+   "m": [
+    "",
+    "",
+    "ok",
+    ""
+   ]
+  },
+  {
+   "label": "Grants received",
+   "v": [
+    6000,
+    21500,
+    27500,
+    24800
+   ],
+   "m": [
+    "",
+    "",
+    "ok",
+    ""
+   ]
+  },
+  {
+   "label": "Hall hire and lettings",
+   "v": [
+    14385,
+    0,
+    14385,
+    13240
+   ],
+   "m": [
+    "",
+    "",
+    "ok",
+    ""
+   ]
+  },
+  {
+   "label": "Gift Aid reclaimed",
+   "v": [
+    3912,
+    0,
+    3912,
+    3650
+   ],
+   "m": [
+    "",
+    "",
+    "ok",
+    ""
+   ]
+  },
+  {
+   "label": "Bank interest",
+   "v": [
+    211,
+    0,
+    211,
+    168
+   ],
+   "m": [
+    "",
+    "",
+    "ok",
+    ""
+   ]
+  },
+  {
+   "label": "Total receipts",
+   "v": [
+    42928,
+    21500,
+    64428,
+    58963
+   ],
+   "m": [
+    "ok",
+    "ok",
+    "ok",
+    "ok"
+   ]
+  },
+  {
+   "label": "Wages and sessional staff",
+   "v": [
+    17240,
+    14860,
+    32100,
+    30110
+   ],
+   "m": [
+    "",
+    "",
+    "ok",
+    ""
+   ]
+  },
+  {
+   "label": "Heat, light and water",
+   "v": [
+    5318,
+    0,
+    5318,
+    5902
+   ],
+   "m": [
+    "",
+    "",
+    "ok",
+    ""
+   ]
+  },
+  {
+   "label": "Insurance",
+   "v": [
+    1644,
+    0,
+    1644,
+    1580
+   ],
+   "m": [
+    "",
+    "",
+    "ok",
+    ""
+   ]
+  },
+  {
+   "label": "Activities and materials",
+   "v": [
+    6211,
+    4125,
+    10336,
+    9344
+   ],
+   "m": [
+    "",
+    "",
+    "ok",
+    ""
+   ]
+  },
+  {
+   "label": "Repairs",
+   "v": [
+    3870,
+    0,
+    3870,
+    1215
+   ],
+   "m": [
+    "",
+    "",
+    "ok",
+    ""
+   ]
+  },
+  {
+   "label": "Independent examination",
+   "v": [
+    350,
+    0,
+    350,
+    320
+   ],
+   "m": [
+    "",
+    "",
+    "ok",
+    ""
+   ]
+  },
+  {
+   "label": "Total payments",
+   "v": [
+    34903,
+    18985,
+    53888,
+    48471
+   ],
+   "m": [
+    "bad",
+    "ok",
+    "bad",
+    "ok"
+   ]
+  },
+  {
+   "label": "Net receipts/(payments)",
+   "v": [
+    8295,
+    2515,
+    10810,
+    10492
+   ],
+   "m": [
+    "bad",
+    "ok",
+    "bad",
+    "ok"
+   ]
+  },
+  {
+   "label": "Cash funds brought forward",
+   "v": [
+    17180,
+    4300,
+    21480,
+    10988
+   ],
+   "m": [
+    "",
+    "",
+    "ok",
+    ""
+   ]
+  },
+  {
+   "label": "Cash funds carried forward",
+   "v": [
+    25475,
+    6815,
+    32290,
+    21480
+   ],
+   "m": [
+    "ok",
+    "ok",
+    "bad",
+    "ok"
+   ]
+  }
+ ]
+}

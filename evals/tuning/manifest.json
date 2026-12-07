@@ -1,0 +1,2438 @@
+[
+ {
+  "file": "rp0-clean.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": null
+ },
+ {
+  "file": "rp0-tar.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "tar"
+ },
+ {
+  "file": "rp0-ier.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "ier"
+ },
+ {
+  "file": "rp0-accounts.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "accounts"
+ },
+ {
+  "file": "rp0-position.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "position"
+ },
+ {
+  "file": "rp0-cast.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "cast"
+ },
+ {
+  "file": "rp0-crosscast.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "crosscast"
+ },
+ {
+  "file": "rp0-net.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "net"
+ },
+ {
+  "file": "rp0-roll.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "roll"
+ },
+ {
+  "file": "rp0-agree.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "agree"
+ },
+ {
+  "file": "rp0-bfwd.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "bfwd"
+ },
+ {
+  "file": "rp0-narrative.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "narrative"
+ },
+ {
+  "file": "rp0-tar-number.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "tar-number"
+ },
+ {
+  "file": "rp0-tar-address.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "tar-address"
+ },
+ {
+  "file": "rp0-tar-trustees.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "tar-trustees"
+ },
+ {
+  "file": "rp0-tar-govdoc.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "tar-govdoc"
+ },
+ {
+  "file": "rp0-tar-appoint.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "tar-appoint"
+ },
+ {
+  "file": "rp0-tar-purposes.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "tar-purposes"
+ },
+ {
+  "file": "rp0-tar-benefit.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "tar-benefit"
+ },
+ {
+  "file": "rp0-tar-achieve.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "tar-achieve"
+ },
+ {
+  "file": "rp0-tar-reserves.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "tar-reserves"
+ },
+ {
+  "file": "rp0-sign-tar.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "sign-tar"
+ },
+ {
+  "file": "rp0-sign-accounts.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "sign-accounts"
+ },
+ {
+  "file": "rp0-dates-order.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "dates-order"
+ },
+ {
+  "file": "rp0-year.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "year"
+ },
+ {
+  "file": "rp0-ier-145.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "ier-145"
+ },
+ {
+  "file": "rp0-ier-directions.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "ier-directions"
+ },
+ {
+  "file": "rp0-ier-records.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "ier-records"
+ },
+ {
+  "file": "rp0-ier-accord.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "ier-accord"
+ },
+ {
+  "file": "rp0-ier-understanding.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "ier-understanding"
+ },
+ {
+  "file": "rp0-ier-identity.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "ier-identity"
+ },
+ {
+  "file": "rp0-funds.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "funds"
+ },
+ {
+  "file": "rp0-placeholder.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "placeholder"
+ },
+ {
+  "file": "rp0-ier-opinion.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "ier-opinion"
+ },
+ {
+  "file": "rp0-ier-oldact.pdf",
+  "charity": "rp0",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64428
+  },
+  "fault": "ier-oldact"
+ },
+ {
+  "file": "rp1-clean.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": null
+ },
+ {
+  "file": "rp1-tar.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "tar"
+ },
+ {
+  "file": "rp1-ier.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "ier"
+ },
+ {
+  "file": "rp1-accounts.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "accounts"
+ },
+ {
+  "file": "rp1-position.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "position"
+ },
+ {
+  "file": "rp1-cast.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "cast"
+ },
+ {
+  "file": "rp1-crosscast.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "crosscast"
+ },
+ {
+  "file": "rp1-net.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "net"
+ },
+ {
+  "file": "rp1-roll.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "roll"
+ },
+ {
+  "file": "rp1-agree.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "agree"
+ },
+ {
+  "file": "rp1-bfwd.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "bfwd"
+ },
+ {
+  "file": "rp1-narrative.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "narrative"
+ },
+ {
+  "file": "rp1-tar-number.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "tar-number"
+ },
+ {
+  "file": "rp1-tar-address.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "tar-address"
+ },
+ {
+  "file": "rp1-tar-trustees.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "tar-trustees"
+ },
+ {
+  "file": "rp1-tar-govdoc.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "tar-govdoc"
+ },
+ {
+  "file": "rp1-tar-appoint.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "tar-appoint"
+ },
+ {
+  "file": "rp1-tar-purposes.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "tar-purposes"
+ },
+ {
+  "file": "rp1-tar-benefit.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "tar-benefit"
+ },
+ {
+  "file": "rp1-tar-achieve.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "tar-achieve"
+ },
+ {
+  "file": "rp1-tar-reserves.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "tar-reserves"
+ },
+ {
+  "file": "rp1-sign-tar.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "sign-tar"
+ },
+ {
+  "file": "rp1-sign-accounts.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "sign-accounts"
+ },
+ {
+  "file": "rp1-dates-order.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "dates-order"
+ },
+ {
+  "file": "rp1-year.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "year"
+ },
+ {
+  "file": "rp1-ier-145.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "ier-145"
+ },
+ {
+  "file": "rp1-ier-directions.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "ier-directions"
+ },
+ {
+  "file": "rp1-ier-records.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "ier-records"
+ },
+ {
+  "file": "rp1-ier-accord.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "ier-accord"
+ },
+ {
+  "file": "rp1-ier-understanding.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "ier-understanding"
+ },
+ {
+  "file": "rp1-ier-identity.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "ier-identity"
+ },
+ {
+  "file": "rp1-funds.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "funds"
+ },
+ {
+  "file": "rp1-placeholder.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "placeholder"
+ },
+ {
+  "file": "rp1-ier-opinion.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "ier-opinion"
+ },
+ {
+  "file": "rp1-ier-oldact.pdf",
+  "charity": "rp1",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 64738
+  },
+  "fault": "ier-oldact"
+ },
+ {
+  "file": "rp2-clean.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": null
+ },
+ {
+  "file": "rp2-tar.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "tar"
+ },
+ {
+  "file": "rp2-ier.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "ier"
+ },
+ {
+  "file": "rp2-accounts.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "accounts"
+ },
+ {
+  "file": "rp2-position.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "position"
+ },
+ {
+  "file": "rp2-cast.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "cast"
+ },
+ {
+  "file": "rp2-crosscast.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "crosscast"
+ },
+ {
+  "file": "rp2-net.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "net"
+ },
+ {
+  "file": "rp2-roll.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "roll"
+ },
+ {
+  "file": "rp2-agree.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "agree"
+ },
+ {
+  "file": "rp2-bfwd.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "bfwd"
+ },
+ {
+  "file": "rp2-narrative.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "narrative"
+ },
+ {
+  "file": "rp2-tar-number.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "tar-number"
+ },
+ {
+  "file": "rp2-tar-address.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "tar-address"
+ },
+ {
+  "file": "rp2-tar-trustees.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "tar-trustees"
+ },
+ {
+  "file": "rp2-tar-govdoc.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "tar-govdoc"
+ },
+ {
+  "file": "rp2-tar-appoint.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "tar-appoint"
+ },
+ {
+  "file": "rp2-tar-purposes.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "tar-purposes"
+ },
+ {
+  "file": "rp2-tar-benefit.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "tar-benefit"
+ },
+ {
+  "file": "rp2-tar-achieve.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "tar-achieve"
+ },
+ {
+  "file": "rp2-tar-reserves.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "tar-reserves"
+ },
+ {
+  "file": "rp2-sign-tar.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "sign-tar"
+ },
+ {
+  "file": "rp2-sign-accounts.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "sign-accounts"
+ },
+ {
+  "file": "rp2-dates-order.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "dates-order"
+ },
+ {
+  "file": "rp2-year.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "year"
+ },
+ {
+  "file": "rp2-ier-145.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "ier-145"
+ },
+ {
+  "file": "rp2-ier-directions.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "ier-directions"
+ },
+ {
+  "file": "rp2-ier-records.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "ier-records"
+ },
+ {
+  "file": "rp2-ier-accord.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "ier-accord"
+ },
+ {
+  "file": "rp2-ier-understanding.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "ier-understanding"
+ },
+ {
+  "file": "rp2-ier-identity.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "ier-identity"
+ },
+ {
+  "file": "rp2-funds.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "funds"
+ },
+ {
+  "file": "rp2-placeholder.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "placeholder"
+ },
+ {
+  "file": "rp2-ier-opinion.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "ier-opinion"
+ },
+ {
+  "file": "rp2-ier-oldact.pdf",
+  "charity": "rp2",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 65048
+  },
+  "fault": "ier-oldact"
+ },
+ {
+  "file": "ac0-clean.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": null
+ },
+ {
+  "file": "ac0-tar.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "tar"
+ },
+ {
+  "file": "ac0-ier.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "ier"
+ },
+ {
+  "file": "ac0-accounts.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "accounts"
+ },
+ {
+  "file": "ac0-position.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "position"
+ },
+ {
+  "file": "ac0-cast.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "cast"
+ },
+ {
+  "file": "ac0-crosscast.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "crosscast"
+ },
+ {
+  "file": "ac0-net.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "net"
+ },
+ {
+  "file": "ac0-roll.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "roll"
+ },
+ {
+  "file": "ac0-agree.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "agree"
+ },
+ {
+  "file": "ac0-bfwd.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "bfwd"
+ },
+ {
+  "file": "ac0-narrative.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "narrative"
+ },
+ {
+  "file": "ac0-tar-number.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "tar-number"
+ },
+ {
+  "file": "ac0-tar-address.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "tar-address"
+ },
+ {
+  "file": "ac0-tar-trustees.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "tar-trustees"
+ },
+ {
+  "file": "ac0-tar-govdoc.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "tar-govdoc"
+ },
+ {
+  "file": "ac0-tar-appoint.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "tar-appoint"
+ },
+ {
+  "file": "ac0-tar-purposes.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "tar-purposes"
+ },
+ {
+  "file": "ac0-tar-benefit.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "tar-benefit"
+ },
+ {
+  "file": "ac0-tar-achieve.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "tar-achieve"
+ },
+ {
+  "file": "ac0-tar-reserves.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "tar-reserves"
+ },
+ {
+  "file": "ac0-sign-tar.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "sign-tar"
+ },
+ {
+  "file": "ac0-sign-accounts.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "sign-accounts"
+ },
+ {
+  "file": "ac0-dates-order.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "dates-order"
+ },
+ {
+  "file": "ac0-year.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "year"
+ },
+ {
+  "file": "ac0-ier-145.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "ier-145"
+ },
+ {
+  "file": "ac0-ier-directions.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "ier-directions"
+ },
+ {
+  "file": "ac0-ier-records.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "ier-records"
+ },
+ {
+  "file": "ac0-ier-accord.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "ier-accord"
+ },
+ {
+  "file": "ac0-ier-understanding.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "ier-understanding"
+ },
+ {
+  "file": "ac0-ier-identity.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "ier-identity"
+ },
+ {
+  "file": "ac0-bs.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "bs"
+ },
+ {
+  "file": "ac0-notes.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "notes"
+ },
+ {
+  "file": "ac0-comparatives.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "comparatives"
+ },
+ {
+  "file": "ac0-tar-review.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "tar-review"
+ },
+ {
+  "file": "ac0-deficit.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "deficit"
+ },
+ {
+  "file": "ac0-ier-form.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "ier-form"
+ },
+ {
+  "file": "ac0-n-sorp.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "n-sorp"
+ },
+ {
+  "file": "ac0-n-pbe.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "n-pbe"
+ },
+ {
+  "file": "ac0-n-going.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "n-going"
+ },
+ {
+  "file": "ac0-n-trusteepay.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "n-trusteepay"
+ },
+ {
+  "file": "ac0-n-trusteeexp.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "n-trusteeexp"
+ },
+ {
+  "file": "ac0-n-fee.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "n-fee"
+ },
+ {
+  "file": "ac0-n-staff.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "n-staff"
+ },
+ {
+  "file": "ac0-n-60k.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "n-60k"
+ },
+ {
+  "file": "ac0-n-funds.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "n-funds"
+ },
+ {
+  "file": "ac0-n-related.pdf",
+  "charity": "ac0",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 207900
+  },
+  "fault": "n-related"
+ },
+ {
+  "file": "ac2-clean.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": null
+ },
+ {
+  "file": "ac2-tar.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "tar"
+ },
+ {
+  "file": "ac2-ier.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "ier"
+ },
+ {
+  "file": "ac2-accounts.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "accounts"
+ },
+ {
+  "file": "ac2-position.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "position"
+ },
+ {
+  "file": "ac2-cast.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "cast"
+ },
+ {
+  "file": "ac2-crosscast.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "crosscast"
+ },
+ {
+  "file": "ac2-net.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "net"
+ },
+ {
+  "file": "ac2-roll.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "roll"
+ },
+ {
+  "file": "ac2-agree.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "agree"
+ },
+ {
+  "file": "ac2-bfwd.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "bfwd"
+ },
+ {
+  "file": "ac2-narrative.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "narrative"
+ },
+ {
+  "file": "ac2-tar-number.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "tar-number"
+ },
+ {
+  "file": "ac2-tar-address.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "tar-address"
+ },
+ {
+  "file": "ac2-tar-trustees.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "tar-trustees"
+ },
+ {
+  "file": "ac2-tar-govdoc.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "tar-govdoc"
+ },
+ {
+  "file": "ac2-tar-appoint.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "tar-appoint"
+ },
+ {
+  "file": "ac2-tar-purposes.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "tar-purposes"
+ },
+ {
+  "file": "ac2-tar-benefit.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "tar-benefit"
+ },
+ {
+  "file": "ac2-tar-achieve.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "tar-achieve"
+ },
+ {
+  "file": "ac2-tar-reserves.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "tar-reserves"
+ },
+ {
+  "file": "ac2-sign-tar.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "sign-tar"
+ },
+ {
+  "file": "ac2-sign-accounts.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "sign-accounts"
+ },
+ {
+  "file": "ac2-dates-order.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "dates-order"
+ },
+ {
+  "file": "ac2-year.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "year"
+ },
+ {
+  "file": "ac2-ier-145.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "ier-145"
+ },
+ {
+  "file": "ac2-ier-directions.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "ier-directions"
+ },
+ {
+  "file": "ac2-ier-records.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "ier-records"
+ },
+ {
+  "file": "ac2-ier-accord.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "ier-accord"
+ },
+ {
+  "file": "ac2-ier-understanding.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "ier-understanding"
+ },
+ {
+  "file": "ac2-ier-identity.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "ier-identity"
+ },
+ {
+  "file": "ac2-bs.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "bs"
+ },
+ {
+  "file": "ac2-notes.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "notes"
+ },
+ {
+  "file": "ac2-comparatives.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "comparatives"
+ },
+ {
+  "file": "ac2-tar-review.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "tar-review"
+ },
+ {
+  "file": "ac2-deficit.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "deficit"
+ },
+ {
+  "file": "ac2-ier-form.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "ier-form"
+ },
+ {
+  "file": "ac2-n-sorp.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "n-sorp"
+ },
+ {
+  "file": "ac2-n-pbe.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "n-pbe"
+ },
+ {
+  "file": "ac2-n-going.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "n-going"
+ },
+ {
+  "file": "ac2-n-trusteepay.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "n-trusteepay"
+ },
+ {
+  "file": "ac2-n-trusteeexp.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "n-trusteeexp"
+ },
+ {
+  "file": "ac2-n-fee.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "n-fee"
+ },
+ {
+  "file": "ac2-n-staff.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "n-staff"
+ },
+ {
+  "file": "ac2-n-60k.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "n-60k"
+ },
+ {
+  "file": "ac2-n-funds.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "n-funds"
+ },
+ {
+  "file": "ac2-ier-company.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "ier-company"
+ },
+ {
+  "file": "ac2-n-company-bs.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "n-company-bs"
+ },
+ {
+  "file": "ac2-n-ie.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "n-ie"
+ },
+ {
+  "file": "ac2-tar-plans.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "tar-plans"
+ },
+ {
+  "file": "ac2-tar-volunteers.pdf",
+  "charity": "ac2",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 207900
+  },
+  "fault": "tar-volunteers"
+ }
+]
