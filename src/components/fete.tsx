@@ -83,7 +83,7 @@ export function Fete() {
           <div className="wrap grid w-full items-end gap-x-10 pb-3 lg:grid-cols-[1.5fr_1fr] lg:pb-9">
             <div data-panel className="panel rounded-b-none px-5 pt-4 max-lg:shadow-none lg:contents">
               <div className="lg:pointer-events-none">
-                <h1 className="display text-[clamp(2.2rem,6.2vw,6.6rem)] leading-[0.95]">Slip one past us.</h1>
+                <h1 className="display text-[clamp(2.2rem,6.2vw,6.6rem)] leading-[0.95] max-lg:pb-2">Slip one past us.</h1>
                 <p className={`mt-1 max-w-[40ch] ${res.say ? "max-lg:hidden" : ""} lg:mt-3 lg:text-xl`}>Tap a flag to swap two of its digits.<span className="max-lg:hidden"> We re-add these invented charity accounts as you do.</span></p>
               </div>
             </div>

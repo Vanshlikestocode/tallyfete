@@ -96,8 +96,8 @@ export async function readPdf(doc: PdfDoc): Promise<Page[]> {
     }
     const lines = linesOf(items, n);
     let readable = isReadable(lines);
-    // Almost no text: a blank page is fine, but a picture or a page of outlines isn't. (82 to 88 are pdf.js's image operations.)
-    if (!readable && lines.map((l) => l.text).join(" ").length < 25) { const ops = (await p.getOperatorList()).fnArray; readable = ops.length < 150 && !ops.some((o) => o >= 82 && o <= 88); }
+    // Almost no text: a blank page is fine, but a picture or a page of outlines isn't. (83 to 90 are pdf.js's image operations.)
+    if (!readable && lines.map((l) => l.text).join(" ").length < 25) { const ops = (await p.getOperatorList()).fnArray; readable = ops.length < 150 && !ops.some((o) => o >= 83 && o <= 90); }
     pages.push({ n, width: v.width, height: v.height, lines, readable });
   }
   for (let n = MAX_PAGES + 1; n <= Math.min(doc.numPages, 1000); n++) pages.push({ n, width: 595, height: 842, lines: [], readable: false });

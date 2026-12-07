@@ -21,7 +21,7 @@ const alarmLog: string[] = [], missLog: string[] = [];
 for (const e of man) {
   const doc = await getDocument({ data: new Uint8Array(readFileSync(`${dir}/pdf/${e.file}`)), verbosity: 0 }).promise;
   const r = check(await readPdf(doc as unknown as PdfDoc), e.answers);
-  await doc.destroy();
+  await doc.loadingTask.destroy();
   if (e.fault) {
     const mine = r.findings.filter((f) => f.id === e.fault && !cleanSays.get(e.charity)?.has(key(f))), x = row(e.fault);
     x.planted++;

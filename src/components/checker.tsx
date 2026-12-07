@@ -42,8 +42,8 @@ export function Checker() {
     try {
       const bytes = await bytesOf(file), sha = await fingerprint(bytes), doc = await openPdf(bytes);
       const pages = await readPdf(doc as unknown as PdfDoc);
-      if (mine !== alive.current) { doc.destroy(); return; }
-      if (pages.every((p) => !p.readable || !p.lines.length)) { doc.destroy(); throw new Error("Couldn't read any text in that PDF. It's probably a scan. Ask the treasurer for the version saved from Word or Excel."); }
+      if (mine !== alive.current) { doc.loadingTask.destroy(); return; }
+      if (pages.every((p) => !p.readable || !p.lines.length)) { doc.loadingTask.destroy(); throw new Error("Couldn't read any text in that PDF. It's probably a scan. Ask the treasurer for the version saved from Word or Excel."); }
       const o = { file, sha, doc, pages, guess: guess(pages) };
       if (demoAnswers) show(o, demoAnswers, true); else { setOpen(o); scrollTo({ top: 0 }); }
     } catch (e) { if (mine === alive.current) setError((e as Error).message || "Something went wrong reading that file."); }
@@ -70,9 +70,9 @@ export function Checker() {
   useEffect(() => {
     const stop = (e: DragEvent) => e.preventDefault(), count = alive;
     addEventListener("dragover", stop); addEventListener("drop", stop);
-    return () => { removeEventListener("dragover", stop); removeEventListener("drop", stop); count.current++; held.current?.destroy(); };
+    return () => { removeEventListener("dragover", stop); removeEventListener("drop", stop); count.current++; held.current?.loadingTask.destroy(); };
   }, []);
-  const reset = () => { (run?.doc ?? open?.doc)?.destroy(); setRun(null); setOpen(null); history.replaceState(null, "", "/check"); scrollTo({ top: 0 }); };
+  const reset = () => { (run?.doc ?? open?.doc)?.loadingTask.destroy(); setRun(null); setOpen(null); history.replaceState(null, "", "/check"); scrollTo({ top: 0 }); };
 
   if (run) return <Results key={run.sha} run={run} onDone={reset} />;
   if (open) return <Confirm key={open.sha} o={open} onGo={(a) => show(open, a)} onBack={reset} />;
@@ -172,7 +172,7 @@ function Results({ run, onDone }: { run: Run; onDone: () => void }) {
         {r.unreadable.length > 0 && <p role="alert" className="sheet mt-4 max-w-3xl border-l-4 border-slate p-4">Couldn&rsquo;t read page {r.unreadable.join(", ")}. {r.unreadable.length > 1 ? "They may be scans" : "It may be a scan"}, so anything on {r.unreadable.length > 1 ? "those pages" : "that page"} wasn&rsquo;t checked.</p>}
         {run.pages > MAX_PAGES && <p role="alert" className="sheet mt-4 max-w-3xl border-l-4 border-slate p-4">Only the first {MAX_PAGES} pages were read.</p>}
         <Garland findings={r.findings} decided={decided} onPick={jump} />
-        <ul ref={nums} className="sheet mt-2 flex w-fit max-w-full px-6 py-3 flex-wrap gap-x-8 gap-y-2">{ORDER.map((s) => <li key={s}><a className={`inline-flex min-h-11 items-baseline gap-2 no-underline hover:underline ${STATUS[s].tone}`} href={`#${s}`}><span data-n={count(s)} className="display text-5xl tabular-nums">{count(s)}</span>{STATUS[s].word.toLowerCase()}</a></li>)}</ul>
+        <ul ref={nums} className="sheet mt-2 grid w-fit max-w-full grid-cols-2 px-6 py-3 sm:flex sm:flex-wrap gap-x-8 gap-y-2">{ORDER.map((s) => <li key={s}><a className={`inline-flex min-h-11 items-baseline gap-2 max-sm:flex-col max-sm:gap-0 no-underline hover:underline ${STATUS[s].tone}`} href={`#${s}`}><span data-n={count(s)} className="display text-5xl tabular-nums">{count(s)}</span>{STATUS[s].word.toLowerCase()}</a></li>)}</ul>
         <div className="mt-3 flex flex-wrap gap-3"><button className="btn" onClick={() => print()}>Print or save the worksheet</button><button className="btn quiet" onClick={onDone}>Check another</button></div>
       </div>
 
