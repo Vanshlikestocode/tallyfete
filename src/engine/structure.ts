@@ -8,9 +8,9 @@ export type Row = { label: string; note: number | null; v: (number | null)[]; li
 export type Table = { cols: Col[]; rows: Row[]; clean: boolean; pence: boolean; kind: Kind; lines: Line[] };
 
 const HEADINGS: [Kind, RegExp][] = [
-  ["ier", /independent examiner'?s?'? (report|statement)|report of (the|an) independent examiner|examiner'?s'? report/i],
+  ["ier", /independent examiner'?s?'? (report|statement)|report of (the|an) independent examiner|examiner'?s'? report|^independent examination( report)?$/i],
   ["audit", /auditor'?s?'? report/i],
-  ["sal", /statement of (the )?assets (and|&) liabilities|^(section b )?assets (and|&) liabilities|\bassets (and|&) liabilities (as )?at\b|^what we (own|have)\b.*\bowe\b/i],
+  ["sal", /statement of (the )?assets (and|&) liabilities|^(section b )?assets (and|&) liabilities|\bassets (and|&) liabilities (as )?at\b|^what (we|the \w+) (owns?|have|has)\b.*\bowes?\b/i],
   ["sofa", /statement of financial activit/i],
   ["bs", /^balance sheet\b|\bbalance sheet (as )?at\b/i],
   ["notes", /^notes\b.{0,12}\b(to|forming|on)\b.*(accounts|statements)|^notes$|^notes to /i],
@@ -22,7 +22,7 @@ function headingKind(l: Line): Kind | null {
   const t = l.text.replace(/^(section [a-z]|\d+\.?)\s+/i, "");
   if (t.length > 120 || /[.;,]$/.test(t) || !/^[A-Z"(]/.test(t) || l.cells.filter((c) => amount(c.text) !== null).length > 1) return null;
   // A sentence that happens to fit on one line isn't a heading.
-  if (/\b(is|are|was|were|have|has|you|we|I|should|must|which|basis)\b/.test(t)) return null;
+  if (!/^what we own\b/i.test(t) && /\b(is|are|was|were|have|has|you|we|I|should|must|which|basis)\b/.test(t)) return null;
   const k = HEADINGS.find(([, re]) => re.test(t))?.[0] ?? null;
   // Last year's statement, repeated in full, belongs to the notes.
   return k === "sofa" && /\b(last|prior|previous|comparative)\b/i.test(t) ? null : k;
@@ -46,7 +46,7 @@ export function sectionsOf(pages: Page[]): Section[] {
       // Running headers: only their first appearance can open a section.
       if (k && (seenOn.get(key(l))?.size ?? 0) >= 3) { if (first.has(key(l))) k = null; first.add(key(l)); }
       // A numbered heading inside the notes is a note, whatever it's called.
-      if (k && STATEMENT.has(k) && cur.kind === "notes" && /^(note )?\d/i.test(l.text)) k = null;
+      if (k && (STATEMENT.has(k) || k === "ier") && cur.kind === "notes" && /^(note )?\d/i.test(l.text)) k = null;
       if (k && k !== cur.kind) { cur = { kind: k, lines: [] }; out.push(cur); }
       cur.lines.push(l);
     }

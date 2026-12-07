@@ -46,7 +46,7 @@ test("home to demo results", async ({ page }) => {
   await page.goto("/check"); await page.getByRole("button", { name: "Receipts and payments" }).click();
   await expect(page.getByRole("heading", { name: "Harrowmere Open Door.pdf" })).toBeFocused();
   await expect(page.getByText("This charity is invented.")).toBeVisible();
-  await expect(page.getByText(/shows £53,888, but the lines above add to £53,618/)).toBeVisible();
+  await expect(page.getByRole("paragraph").filter({ hasText: /shows £53,888, but the lines above add to £53,618/ })).toBeVisible();
   await page.getByRole("button", { name: "Page 3" }).first().click(); await expect(page.getByText("Page 3 of 4")).toBeVisible();
   await page.getByRole("button", { name: /^Needs fixing: Column totals/ }).first().click();
   await page.getByLabel(/Your note on: Column totals/).first().fill("Treasurer to correct");

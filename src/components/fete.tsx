@@ -53,7 +53,8 @@ export function Fete() {
     void start();
     const tours = hero.flags.flatMap((f, i) => (f.group === 1 ? [i] : []));
     const onScroll = () => {
-      const b = root.current!.getBoundingClientRect(), p = Math.min(1, Math.max(0, -b.top / (b.height - innerHeight)));
+      if (!root.current) return;
+      const b = root.current.getBoundingClientRect(), p = Math.min(1, Math.max(0, -b.top / (b.height - innerHeight)));
       scene.current?.setScroll(p); setStage(p < 0.13 ? 0 : p < 0.46 ? 1 : p < 0.72 ? 2 : 3);
       setRun(p < 0.17 ? -1 : Math.min(tours.length - 1, Math.floor(((p - 0.185) / 0.23) * (tours.length - 1) + 0.12)));
     };

@@ -18,7 +18,7 @@ export default function Page() {
         <div><dt className="flex min-h-7 items-center">False alarms</dt><dd className="display text-6xl tabular-nums">{t.alarms}</dd></div>
       </dl>
       <p className="mt-5 max-w-[70ch]"><b>Caught</b> means it said &ldquo;likely missing&rdquo; or &ldquo;doesn&rsquo;t add up&rdquo;. <b>Hinted</b> means it said &ldquo;couldn&rsquo;t tell&rdquo; and sent you to look. False alarms are from the {results.cleanDocuments} sets of accounts with nothing wrong: {t.alarms} in {t.clean} checks.</p>
-      <p className="mt-3 max-w-[70ch]">Invented accounts are tidier than real ones, and a few per check is a small sample, so expect worse on yours. An earlier version, on different unseen accounts, caught {first.total.caught} of {first.total.planted} with {first.total.alarms} false alarms. We improved it on those, then wrote these new ones and scored them once.</p>
+      <p className="mt-3 max-w-[70ch]">Invented accounts are tidier than real ones, and a few per check is a small sample, so expect worse on yours. An earlier version, on different unseen accounts, caught {first.total.caught} of {first.total.planted} with {first.total.alarms} false alarms. We improved it on those, then wrote these new ones and scored them once, which gave the figures above. We&rsquo;ve since fixed some of what it missed, and haven&rsquo;t scored that.</p>
 
       <h2 className="display mb-5 mt-16 text-5xl">Check by check</h2>
       <Scores />

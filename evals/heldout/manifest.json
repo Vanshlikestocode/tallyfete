@@ -1,470 +1,2186 @@
 [
  {
-  "file": "01-wenlow-allotments--clean.pdf"
- },
- {
-  "file": "02-fennimore-hall--clean.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--clean.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--clean.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--clean.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--clean.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--clean.pdf"
- },
- {
-  "file": "08-pennywell-arts--clean.pdf"
- },
- {
-  "file": "01-wenlow-allotments--cast.pdf"
- },
- {
-  "file": "02-fennimore-hall--cast.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--cast.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--crosscast.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--crosscast.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--crosscast.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--net.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--net.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--net.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--roll.pdf"
- },
- {
-  "file": "01-wenlow-allotments--roll.pdf"
- },
- {
-  "file": "08-pennywell-arts--roll.pdf"
- },
- {
-  "file": "01-wenlow-allotments--bfwd.pdf"
- },
- {
-  "file": "02-fennimore-hall--bfwd.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--bfwd.pdf"
- },
- {
-  "file": "02-fennimore-hall--agree.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--agree.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--agree.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--bs.pdf"
- },
- {
-  "file": "08-pennywell-arts--bs.pdf"
- },
- {
-  "file": "08-pennywell-arts--notes.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--notes.pdf"
- },
- {
-  "file": "01-wenlow-allotments--narrative.pdf"
- },
- {
-  "file": "02-fennimore-hall--narrative.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--narrative.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--comparatives.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--comparatives.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--accounts.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--accounts.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--accounts.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--position.pdf"
- },
- {
-  "file": "01-wenlow-allotments--position.pdf"
- },
- {
-  "file": "08-pennywell-arts--position.pdf"
- },
- {
-  "file": "01-wenlow-allotments--tar.pdf"
- },
- {
-  "file": "02-fennimore-hall--tar.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--tar.pdf"
- },
- {
-  "file": "02-fennimore-hall--ier.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--ier.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--ier.pdf"
- },
- {
-  "file": "01-wenlow-allotments--basis.pdf"
- },
- {
-  "file": "02-fennimore-hall--basis.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--basis.pdf"
- },
- {
-  "file": "01-wenlow-allotments--funds.pdf"
- },
- {
-  "file": "02-fennimore-hall--funds.pdf"
- },
- {
-  "file": "01-wenlow-allotments--tar-number.pdf"
- },
- {
-  "file": "02-fennimore-hall--tar-number.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--tar-number.pdf"
- },
- {
-  "file": "02-fennimore-hall--tar-address.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--tar-address.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--tar-address.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--tar-trustees.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--tar-trustees.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--tar-trustees.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--tar-govdoc.pdf"
- },
- {
-  "file": "01-wenlow-allotments--tar-govdoc.pdf"
- },
- {
-  "file": "08-pennywell-arts--tar-govdoc.pdf"
- },
- {
-  "file": "01-wenlow-allotments--tar-appoint.pdf"
- },
- {
-  "file": "02-fennimore-hall--tar-appoint.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--tar-appoint.pdf"
- },
- {
-  "file": "02-fennimore-hall--tar-purposes.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--tar-purposes.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--tar-purposes.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--tar-benefit.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--tar-benefit.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--tar-benefit.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--tar-achieve.pdf"
- },
- {
-  "file": "01-wenlow-allotments--tar-achieve.pdf"
- },
- {
-  "file": "08-pennywell-arts--tar-achieve.pdf"
- },
- {
-  "file": "01-wenlow-allotments--tar-reserves.pdf"
- },
- {
-  "file": "02-fennimore-hall--tar-reserves.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--tar-reserves.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--tar-review.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--tar-review.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--tar-plans.pdf"
- },
- {
-  "file": "08-pennywell-arts--tar-plans.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--tar-volunteers.pdf"
- },
- {
-  "file": "08-pennywell-arts--tar-volunteers.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--deficit.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--deficit.pdf"
- },
- {
-  "file": "02-fennimore-hall--sign-tar.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--sign-tar.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--sign-tar.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--sign-accounts.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--sign-accounts.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--sign-accounts.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--dates-order.pdf"
- },
- {
-  "file": "01-wenlow-allotments--dates-order.pdf"
- },
- {
-  "file": "08-pennywell-arts--dates-order.pdf"
- },
- {
-  "file": "01-wenlow-allotments--year.pdf"
- },
- {
-  "file": "02-fennimore-hall--year.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--year.pdf"
- },
- {
-  "file": "02-fennimore-hall--placeholder.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--placeholder.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--placeholder.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--ier-145.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--ier-145.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--ier-145.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--ier-directions.pdf"
- },
- {
-  "file": "01-wenlow-allotments--ier-directions.pdf"
- },
- {
-  "file": "08-pennywell-arts--ier-directions.pdf"
- },
- {
-  "file": "01-wenlow-allotments--ier-records.pdf"
- },
- {
-  "file": "02-fennimore-hall--ier-records.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--ier-records.pdf"
- },
- {
-  "file": "02-fennimore-hall--ier-accord.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--ier-accord.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--ier-accord.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--ier-understanding.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--ier-understanding.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--ier-understanding.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--ier-identity.pdf"
- },
- {
-  "file": "01-wenlow-allotments--ier-identity.pdf"
- },
- {
-  "file": "08-pennywell-arts--ier-identity.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--ier-qualified.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--ier-qualified.pdf"
- },
- {
-  "file": "02-fennimore-hall--ier-opinion.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--ier-opinion.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--ier-opinion.pdf"
- },
- {
-  "file": "03-sandry-rise-sports--ier-oldact.pdf"
- },
- {
-  "file": "04-larkmoor-pantry--ier-oldact.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--ier-oldact.pdf"
- },
- {
-  "file": "08-pennywell-arts--ier-form.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--ier-form.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--ier-company.pdf"
- },
- {
-  "file": "08-pennywell-arts--ier-company.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--n-sorp.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--n-sorp.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--n-pbe.pdf"
- },
- {
-  "file": "08-pennywell-arts--n-pbe.pdf"
- },
- {
-  "file": "08-pennywell-arts--n-going.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--n-going.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--n-trusteepay.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--n-trusteepay.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--n-trusteeexp.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--n-trusteeexp.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--n-fee.pdf"
- },
- {
-  "file": "08-pennywell-arts--n-fee.pdf"
- },
- {
-  "file": "08-pennywell-arts--n-staff.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--n-staff.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--n-60k.pdf"
- },
- {
-  "file": "06-ferncliffe-railway--n-60k.pdf"
- },
- {
-  "file": "05-brindle-hythe-bereavement--n-related.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--n-related.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--n-funds.pdf"
- },
- {
-  "file": "08-pennywell-arts--n-funds.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--n-company-bs.pdf"
- },
- {
-  "file": "08-pennywell-arts--n-company-bs.pdf"
- },
- {
-  "file": "07-halvering-womens-aid--n-ie.pdf"
- },
- {
-  "file": "08-pennywell-arts--n-ie.pdf"
+  "file": "01-wenlow-allotments--clean.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": null,
+  "where": "clean file, no planted fault"
+ },
+ {
+  "file": "02-fennimore-hall--clean.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": null,
+  "where": "clean file, no planted fault"
+ },
+ {
+  "file": "03-sandry-rise-sports--clean.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": null,
+  "where": "clean file, no planted fault"
+ },
+ {
+  "file": "04-larkmoor-pantry--clean.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": null,
+  "where": "clean file, no planted fault"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--clean.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": null,
+  "where": "clean file, no planted fault"
+ },
+ {
+  "file": "06-ferncliffe-railway--clean.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": null,
+  "where": "clean file, no planted fault"
+ },
+ {
+  "file": "07-halvering-safe-rooms--clean.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": null,
+  "where": "clean file, no planted fault"
+ },
+ {
+  "file": "08-pennywell-arts--clean.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": null,
+  "where": "clean file, no planted fault"
+ },
+ {
+  "file": "01-wenlow-allotments--cast.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "cast",
+  "where": "R&P account total payments is £350 more than the sum of its lines (carried into the unrestricted/total columns), later lines follow from the shown total"
+ },
+ {
+  "file": "02-fennimore-hall--cast.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "cast",
+  "where": "R&P account total payments is £240 more than the sum of its lines (carried into the unrestricted/total columns), later lines follow from the shown total"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--cast.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "cast",
+  "where": "SoFA total expenditure is £1000 more than the sum of its lines (carried into the unrestricted/total columns), later lines follow from the shown total"
+ },
+ {
+  "file": "03-sandry-rise-sports--crosscast.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "crosscast",
+  "where": "One receipts row's unrestricted cell is typed £1000 high, so unrestricted + restricted no longer equals the total on that row (and the total row)"
+ },
+ {
+  "file": "04-larkmoor-pantry--crosscast.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "crosscast",
+  "where": "One receipts row's unrestricted cell is typed £120 high, so unrestricted + restricted no longer equals the total on that row (and the total row)"
+ },
+ {
+  "file": "06-ferncliffe-railway--crosscast.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "crosscast",
+  "where": "One income row's unrestricted cell is typed £240 high, so unrestricted + restricted no longer equals the total on that row (and the total row)"
+ },
+ {
+  "file": "03-sandry-rise-sports--net.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "net",
+  "where": "Net receipts/(payments) line is £1000 above total in less total out, and the later lines flow from the shown figure"
+ },
+ {
+  "file": "04-larkmoor-pantry--net.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "net",
+  "where": "Net receipts/(payments) line is £120 above total in less total out, and the later lines flow from the shown figure"
+ },
+ {
+  "file": "07-halvering-safe-rooms--net.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "net",
+  "where": "Net income/(expenditure) line is £60 above total in less total out, and the later lines flow from the shown figure"
+ },
+ {
+  "file": "04-larkmoor-pantry--roll.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "roll",
+  "where": "Closing cash funds is £240 more than opening plus the net movement"
+ },
+ {
+  "file": "01-wenlow-allotments--roll.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "roll",
+  "where": "Closing cash funds is £1000 more than opening plus the net movement"
+ },
+ {
+  "file": "08-pennywell-arts--roll.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "roll",
+  "where": "Closing funds carried forward is £120 more than opening plus the net movement"
+ },
+ {
+  "file": "01-wenlow-allotments--bfwd.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "bfwd",
+  "where": "Opening cash funds is £350 different from last year's closing figure shown in the comparative column"
+ },
+ {
+  "file": "02-fennimore-hall--bfwd.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "bfwd",
+  "where": "Opening cash funds is £240 different from last year's closing figure shown in the comparative column"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--bfwd.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "bfwd",
+  "where": "Opening funds brought forward is £1000 different from last year's closing figure shown in the comparative column"
+ },
+ {
+  "file": "02-fennimore-hall--agree.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "agree",
+  "where": "Statement of assets and liabilities closing funds/cash is £80 different from the closing cash funds in the receipts and payments account (that statement is internally consistent)"
+ },
+ {
+  "file": "03-sandry-rise-sports--agree.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "agree",
+  "where": "Statement of assets and liabilities closing funds/cash is £60 different from the closing cash funds in the receipts and payments account (that statement is internally consistent)"
+ },
+ {
+  "file": "06-ferncliffe-railway--agree.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "agree",
+  "where": "Balance sheet closing funds/cash is £240 different from the SoFA funds carried forward (that statement is internally consistent)"
+ },
+ {
+  "file": "07-halvering-safe-rooms--bs.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "bs",
+  "where": "Balance sheet net current assets is mis-added by £350, so net assets no longer equal total funds"
+ },
+ {
+  "file": "08-pennywell-arts--bs.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "bs",
+  "where": "Balance sheet total current assets is mis-added by £240, so net assets no longer equal total funds"
+ },
+ {
+  "file": "08-pennywell-arts--notes.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "notes",
+  "where": "The inc note first line is typed too high by £80 so the note total does not agree with the face of the accounts"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--notes.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "notes",
+  "where": "The inc note first line is typed too high by £350 so the note total does not agree with the face of the accounts"
+ },
+ {
+  "file": "01-wenlow-allotments--narrative.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "narrative",
+  "where": "Trustees' report quotes unrestricted reserves as a figure that differs from the accounts by £3100"
+ },
+ {
+  "file": "02-fennimore-hall--narrative.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "narrative",
+  "where": "Trustees' report quotes total income as a figure that differs from the accounts by £2400"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--narrative.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "narrative",
+  "where": "Trustees' report quotes unrestricted reserves as a figure that differs from the accounts by £3100"
+ },
+ {
+  "file": "06-ferncliffe-railway--comparatives.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "comparatives",
+  "where": "SoFA has no last-year column (balance sheet comparatives remain)"
+ },
+ {
+  "file": "07-halvering-safe-rooms--comparatives.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "comparatives",
+  "where": "SoFA has no last-year column (balance sheet comparatives remain)"
+ },
+ {
+  "file": "03-sandry-rise-sports--accounts.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "accounts",
+  "where": "Receipts and payments account page is missing entirely"
+ },
+ {
+  "file": "04-larkmoor-pantry--accounts.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "accounts",
+  "where": "Receipts and payments account page is missing entirely"
+ },
+ {
+  "file": "07-halvering-safe-rooms--accounts.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "accounts",
+  "where": "Statement of financial activities page is missing entirely"
+ },
+ {
+  "file": "04-larkmoor-pantry--position.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "position",
+  "where": "Statement of assets and liabilities is missing (approval block left on its page)"
+ },
+ {
+  "file": "01-wenlow-allotments--position.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "position",
+  "where": "Statement of assets and liabilities is missing (approval block left on its page)"
+ },
+ {
+  "file": "08-pennywell-arts--position.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "position",
+  "where": "Balance sheet is missing (approval block left on its page)"
+ },
+ {
+  "file": "01-wenlow-allotments--tar.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "tar",
+  "where": "Trustees' annual report absent from the document"
+ },
+ {
+  "file": "02-fennimore-hall--tar.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "tar",
+  "where": "Trustees' annual report absent from the document"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--tar.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "tar",
+  "where": "Trustees' annual report absent from the document"
+ },
+ {
+  "file": "02-fennimore-hall--ier.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "ier",
+  "where": "Independent examiner's report absent from the document"
+ },
+ {
+  "file": "03-sandry-rise-sports--ier.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "ier",
+  "where": "Independent examiner's report absent from the document"
+ },
+ {
+  "file": "06-ferncliffe-railway--ier.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "ier",
+  "where": "Independent examiner's report absent from the document"
+ },
+ {
+  "file": "01-wenlow-allotments--basis.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "company",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "basis",
+  "where": "Document is a receipts and payments account but the answers say the entity is a company (R&P not allowed)"
+ },
+ {
+  "file": "02-fennimore-hall--basis.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "basis",
+  "where": "Document is a receipts and payments account but the answers say the entity is a company (R&P not allowed)"
+ },
+ {
+  "file": "04-larkmoor-pantry--basis.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 268590.15
+  },
+  "fault": "basis",
+  "where": "Year ends before 30 Sep 2026 and a legacy line lifts receipts above the £250,000 R&P limit (answers.income reflects it)"
+ },
+ {
+  "file": "01-wenlow-allotments--funds.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "funds",
+  "where": "Statement of assets and liabilities shows no unrestricted/restricted fund analysis although restricted grant money is held"
+ },
+ {
+  "file": "02-fennimore-hall--funds.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "funds",
+  "where": "Statement of assets and liabilities shows no unrestricted/restricted fund analysis although restricted grant money is held"
+ },
+ {
+  "file": "01-wenlow-allotments--tar-number.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "tar-number",
+  "where": "Registered charity number removed from the report (and from running heads/headings everywhere)"
+ },
+ {
+  "file": "02-fennimore-hall--tar-number.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "tar-number",
+  "where": "Registered charity number removed from the report (and from running heads/headings everywhere)"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--tar-number.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "tar-number",
+  "where": "Registered charity number removed from the report (and from running heads/headings everywhere)"
+ },
+ {
+  "file": "02-fennimore-hall--tar-address.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "tar-address",
+  "where": "Charity's address removed from the report"
+ },
+ {
+  "file": "03-sandry-rise-sports--tar-address.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "tar-address",
+  "where": "Charity's address removed from the report"
+ },
+ {
+  "file": "06-ferncliffe-railway--tar-address.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "tar-address",
+  "where": "Charity's address removed from the report"
+ },
+ {
+  "file": "03-sandry-rise-sports--tar-trustees.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "tar-trustees",
+  "where": "List of trustees' names removed (only the signing trustee's name remains in the signature)"
+ },
+ {
+  "file": "04-larkmoor-pantry--tar-trustees.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "tar-trustees",
+  "where": "List of trustees' names removed (only the signing trustee's name remains in the signature)"
+ },
+ {
+  "file": "07-halvering-safe-rooms--tar-trustees.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "tar-trustees",
+  "where": "List of trustees' names removed (only the signing trustee's name remains in the signature)"
+ },
+ {
+  "file": "04-larkmoor-pantry--tar-govdoc.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "tar-govdoc",
+  "where": "Report paragraph(s) on govdoc removed"
+ },
+ {
+  "file": "01-wenlow-allotments--tar-govdoc.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "tar-govdoc",
+  "where": "Report paragraph(s) on govdoc removed"
+ },
+ {
+  "file": "08-pennywell-arts--tar-govdoc.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "tar-govdoc",
+  "where": "Report paragraph(s) on govdoc removed"
+ },
+ {
+  "file": "01-wenlow-allotments--tar-appoint.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "tar-appoint",
+  "where": "Report paragraph(s) on appoint removed"
+ },
+ {
+  "file": "02-fennimore-hall--tar-appoint.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "tar-appoint",
+  "where": "Report paragraph(s) on appoint removed"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--tar-appoint.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "tar-appoint",
+  "where": "Report paragraph(s) on appoint removed"
+ },
+ {
+  "file": "02-fennimore-hall--tar-purposes.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "tar-purposes",
+  "where": "Report paragraph(s) on purposes removed"
+ },
+ {
+  "file": "03-sandry-rise-sports--tar-purposes.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "tar-purposes",
+  "where": "Report paragraph(s) on purposes removed"
+ },
+ {
+  "file": "06-ferncliffe-railway--tar-purposes.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "tar-purposes",
+  "where": "Report paragraph(s) on purposes removed"
+ },
+ {
+  "file": "03-sandry-rise-sports--tar-benefit.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "tar-benefit",
+  "where": "Report paragraph(s) on benefit removed"
+ },
+ {
+  "file": "04-larkmoor-pantry--tar-benefit.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "tar-benefit",
+  "where": "Report paragraph(s) on benefit removed"
+ },
+ {
+  "file": "07-halvering-safe-rooms--tar-benefit.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "tar-benefit",
+  "where": "Report paragraph(s) on benefit removed"
+ },
+ {
+  "file": "04-larkmoor-pantry--tar-achieve.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "tar-achieve",
+  "where": "Report paragraph(s) on achieve removed"
+ },
+ {
+  "file": "01-wenlow-allotments--tar-achieve.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "tar-achieve",
+  "where": "Report paragraph(s) on achieve removed"
+ },
+ {
+  "file": "08-pennywell-arts--tar-achieve.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "tar-achieve",
+  "where": "Report paragraph(s) on achieve removed"
+ },
+ {
+  "file": "01-wenlow-allotments--tar-reserves.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "tar-reserves",
+  "where": "Report paragraph(s) on reserves removed"
+ },
+ {
+  "file": "02-fennimore-hall--tar-reserves.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "tar-reserves",
+  "where": "Report paragraph(s) on reserves removed"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--tar-reserves.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "tar-reserves",
+  "where": "Report paragraph(s) on reserves removed"
+ },
+ {
+  "file": "06-ferncliffe-railway--tar-review.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "tar-review",
+  "where": "Report paragraph(s) on review removed"
+ },
+ {
+  "file": "07-halvering-safe-rooms--tar-review.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "tar-review",
+  "where": "Report paragraph(s) on review removed"
+ },
+ {
+  "file": "06-ferncliffe-railway--tar-plans.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "tar-plans",
+  "where": "Report paragraph(s) on plans removed"
+ },
+ {
+  "file": "08-pennywell-arts--tar-plans.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "tar-plans",
+  "where": "Report paragraph(s) on plans removed"
+ },
+ {
+  "file": "06-ferncliffe-railway--tar-volunteers.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "tar-volunteers",
+  "where": "Report paragraph(s) on volunteers removed"
+ },
+ {
+  "file": "08-pennywell-arts--tar-volunteers.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "tar-volunteers",
+  "where": "Report paragraph(s) on volunteers removed"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--deficit.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "deficit",
+  "where": "Restricted fund \"Bereaved parents appeal\" closes negative and the report gives no explanation"
+ },
+ {
+  "file": "06-ferncliffe-railway--deficit.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "deficit",
+  "where": "Restricted fund \"Signal box heritage grant\" closes negative and the report gives no explanation"
+ },
+ {
+  "file": "02-fennimore-hall--sign-tar.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "sign-tar",
+  "where": "Trustees' report signature block unsigned and undated"
+ },
+ {
+  "file": "03-sandry-rise-sports--sign-tar.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "sign-tar",
+  "where": "Trustees' report signature block signed but undated"
+ },
+ {
+  "file": "06-ferncliffe-railway--sign-tar.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "sign-tar",
+  "where": "Trustees' report signature block unsigned and undated"
+ },
+ {
+  "file": "03-sandry-rise-sports--sign-accounts.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "sign-accounts",
+  "where": "Accounts approval block signed but undated"
+ },
+ {
+  "file": "04-larkmoor-pantry--sign-accounts.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "sign-accounts",
+  "where": "Accounts approval block unsigned and undated"
+ },
+ {
+  "file": "07-halvering-safe-rooms--sign-accounts.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "sign-accounts",
+  "where": "Accounts approval block signed but undated"
+ },
+ {
+  "file": "04-larkmoor-pantry--dates-order.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "dates-order",
+  "where": "Examiner's report dated nine days before the trustees' approval date"
+ },
+ {
+  "file": "01-wenlow-allotments--dates-order.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "dates-order",
+  "where": "Examiner's report dated nine days before the trustees' approval date"
+ },
+ {
+  "file": "08-pennywell-arts--dates-order.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "dates-order",
+  "where": "Examiner's report dated nine days before the trustees' approval date"
+ },
+ {
+  "file": "01-wenlow-allotments--year.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "year",
+  "where": "Wrong year end (one year early) in the accounts heading"
+ },
+ {
+  "file": "02-fennimore-hall--year.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "year",
+  "where": "Wrong year end (one year early) in the examiner's report"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--year.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "year",
+  "where": "Wrong year end (one year early) in the examiner's report"
+ },
+ {
+  "file": "02-fennimore-hall--placeholder.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "placeholder",
+  "where": "Leftover template text \"XXXX - to be completed before sign-off\" in the ier"
+ },
+ {
+  "file": "03-sandry-rise-sports--placeholder.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "placeholder",
+  "where": "Leftover template text \"TBC by treasurer\" in the tar"
+ },
+ {
+  "file": "06-ferncliffe-railway--placeholder.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "placeholder",
+  "where": "Leftover template text \"<<insert date>>\" in the tar"
+ },
+ {
+  "file": "03-sandry-rise-sports--ier-145.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "ier-145",
+  "where": "Examiner says nothing about section 145 of the Charities Act 2011"
+ },
+ {
+  "file": "04-larkmoor-pantry--ier-145.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "ier-145",
+  "where": "Examiner says nothing about section 145 of the Charities Act 2011"
+ },
+ {
+  "file": "07-halvering-safe-rooms--ier-145.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "ier-145",
+  "where": "Examiner says nothing about section 145 of the Charities Act 2011"
+ },
+ {
+  "file": "04-larkmoor-pantry--ier-directions.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "ier-directions",
+  "where": "Reference to Commission Directions under s145(5)(b) removed"
+ },
+ {
+  "file": "01-wenlow-allotments--ier-directions.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "ier-directions",
+  "where": "Reference to Commission Directions under s145(5)(b) removed"
+ },
+ {
+  "file": "08-pennywell-arts--ier-directions.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "ier-directions",
+  "where": "Reference to Commission Directions under s145(5)(b) removed"
+ },
+ {
+  "file": "01-wenlow-allotments--ier-records.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "ier-records",
+  "where": "Statement about accounting records (section 130/386) removed"
+ },
+ {
+  "file": "02-fennimore-hall--ier-records.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "ier-records",
+  "where": "Statement about accounting records (section 130/386) removed"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--ier-records.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "ier-records",
+  "where": "Statement about accounting records (section 130/386) removed"
+ },
+ {
+  "file": "02-fennimore-hall--ier-accord.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "ier-accord",
+  "where": "Statement that the accounts accord with the records removed"
+ },
+ {
+  "file": "03-sandry-rise-sports--ier-accord.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "ier-accord",
+  "where": "Statement that the accounts accord with the records removed"
+ },
+ {
+  "file": "06-ferncliffe-railway--ier-accord.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "ier-accord",
+  "where": "Statement that the accounts accord with the records removed"
+ },
+ {
+  "file": "03-sandry-rise-sports--ier-understanding.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "ier-understanding",
+  "where": "'Proper understanding' statement removed"
+ },
+ {
+  "file": "04-larkmoor-pantry--ier-understanding.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "ier-understanding",
+  "where": "'Proper understanding' statement removed"
+ },
+ {
+  "file": "07-halvering-safe-rooms--ier-understanding.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "ier-understanding",
+  "where": "'Proper understanding' statement removed"
+ },
+ {
+  "file": "04-larkmoor-pantry--ier-identity.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "ier-identity",
+  "where": "Examiner's address missing from the report"
+ },
+ {
+  "file": "01-wenlow-allotments--ier-identity.pdf",
+  "charity": "Wenlow Green Allotment and Community Garden Association",
+  "layout": "Arial, chatty volunteer wording, single money column (last year right), pence, minus signs, note column left, tar-acct-pos-notes-ier order",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "income": 30284.5
+  },
+  "fault": "ier-identity",
+  "where": "Examiner's date missing from the report"
+ },
+ {
+  "file": "08-pennywell-arts--ier-identity.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "ier-identity",
+  "where": "Examiner's address missing from the report"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--ier-qualified.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "ier-qualified",
+  "where": "Listed-body statement removed although income exceeds £250,000"
+ },
+ {
+  "file": "07-halvering-safe-rooms--ier-qualified.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "ier-qualified",
+  "where": "Listed-body statement removed although income exceeds £250,000"
+ },
+ {
+  "file": "02-fennimore-hall--ier-opinion.pdf",
+  "charity": "Fennimore Village Hall Trust",
+  "layout": "Georgia serif, formal trust wording, cover page, last-year column LEFT, whole pounds with GBP on every figure, brackets, no note column",
+  "basis": "rp",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 73307
+  },
+  "fault": "ier-opinion",
+  "where": "Report adds an audit-style true and fair opinion"
+ },
+ {
+  "file": "03-sandry-rise-sports--ier-opinion.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "ier-opinion",
+  "where": "Report adds an audit-style true and fair opinion"
+ },
+ {
+  "file": "06-ferncliffe-railway--ier-opinion.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "ier-opinion",
+  "where": "Report adds an audit-style true and fair opinion"
+ },
+ {
+  "file": "03-sandry-rise-sports--ier-oldact.pdf",
+  "charity": "Sandry Rise Youth Sports CIO",
+  "layout": "Helvetica Neue accounts-pack style, accounts first then report, fund columns Unrestricted/Restricted/Total/Prior, GBP on first and total rows, zero as 0, notes column right",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 157385
+  },
+  "fault": "ier-oldact",
+  "where": "Report cites Charities Act 1993 sections 43/41 instead of the 2011 Act"
+ },
+ {
+  "file": "04-larkmoor-pantry--ier-oldact.pdf",
+  "charity": "Larkmoor Community Pantry CIO",
+  "layout": "Trebuchet MS, report then examiner then accounts, R&P columns Last year | Unrestricted | Restricted | Total, pence, brackets, short dates",
+  "basis": "rp",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 238590.15
+  },
+  "fault": "ier-oldact",
+  "where": "Report cites Charities Act 1993 sections 43/41 instead of the 2011 Act"
+ },
+ {
+  "file": "07-halvering-safe-rooms--ier-oldact.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "ier-oldact",
+  "where": "Report cites Charities Act 1993 sections 43/41 instead of the 2011 Act"
+ },
+ {
+  "file": "08-pennywell-arts--ier-form.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "ier-form",
+  "where": "Third statement on section 396 and SORP removed"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--ier-form.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "ier-form",
+  "where": "Third statement on Accounts and Reports Regulations form and content removed"
+ },
+ {
+  "file": "07-halvering-safe-rooms--ier-company.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "ier-company",
+  "where": "Statement that no audit is required under Part 16 of the Companies Act 2006 removed"
+ },
+ {
+  "file": "08-pennywell-arts--ier-company.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "ier-company",
+  "where": "Statement that no audit is required under Part 16 of the Companies Act 2006 removed"
+ },
+ {
+  "file": "06-ferncliffe-railway--n-sorp.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "n-sorp",
+  "where": "Basis note cites the wrong SORP edition (2019)"
+ },
+ {
+  "file": "07-halvering-safe-rooms--n-sorp.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "n-sorp",
+  "where": "Basis note cites the 2015 SORP/FRSSE"
+ },
+ {
+  "file": "07-halvering-safe-rooms--n-pbe.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "n-pbe",
+  "where": "Public benefit entity statement removed"
+ },
+ {
+  "file": "08-pennywell-arts--n-pbe.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "n-pbe",
+  "where": "Public benefit entity statement removed"
+ },
+ {
+  "file": "08-pennywell-arts--n-going.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "n-going",
+  "where": "Going concern statement removed"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--n-going.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "n-going",
+  "where": "Going concern statement removed"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--n-trusteepay.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "n-trusteepay",
+  "where": "Trustee remuneration statement removed"
+ },
+ {
+  "file": "06-ferncliffe-railway--n-trusteepay.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "n-trusteepay",
+  "where": "Trustee remuneration statement removed"
+ },
+ {
+  "file": "06-ferncliffe-railway--n-trusteeexp.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "n-trusteeexp",
+  "where": "Trustee expenses statement removed"
+ },
+ {
+  "file": "07-halvering-safe-rooms--n-trusteeexp.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "n-trusteeexp",
+  "where": "Trustee expenses statement removed"
+ },
+ {
+  "file": "07-halvering-safe-rooms--n-fee.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "n-fee",
+  "where": "Independent examiner's fee statement removed"
+ },
+ {
+  "file": "08-pennywell-arts--n-fee.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "n-fee",
+  "where": "Independent examiner's fee statement removed"
+ },
+ {
+  "file": "08-pennywell-arts--n-staff.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "n-staff",
+  "where": "Average number of employees statement removed (staff cost table stays)"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--n-staff.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "n-staff",
+  "where": "Average number of employees statement removed (staff cost table stays)"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--n-60k.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "n-60k",
+  "where": "Over-£60,000 employee benefits statement removed"
+ },
+ {
+  "file": "06-ferncliffe-railway--n-60k.pdf",
+  "charity": "Ferncliffe Light Railway Preservation Trust",
+  "layout": "Verdana, SORP 2026 trust, examiner report immediately after cover, SoFA last-year column LEFT, notes column right, GBP on every figure, minus signs, chatty notes",
+  "basis": "accruals",
+  "answers": {
+   "kind": "unincorporated",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 324850
+  },
+  "fault": "n-60k",
+  "where": "Over-£60,000 employee benefits statement removed"
+ },
+ {
+  "file": "05-brindle-hythe-bereavement--n-related.pdf",
+  "charity": "Brindle Hythe Bereavement Support CIO",
+  "layout": "Times New Roman, formal SORP 2019 CIO pack, SoFA columns Unrestricted/Restricted/Total/Last year, note column left, pounds, brackets, GBP in column heads",
+  "basis": "accruals",
+  "answers": {
+   "kind": "cio",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "income": 287990
+  },
+  "fault": "n-related",
+  "where": "Related party transactions statement removed"
+ },
+ {
+  "file": "07-halvering-safe-rooms--n-related.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "n-related",
+  "where": "Related party transactions statement removed"
+ },
+ {
+  "file": "07-halvering-safe-rooms--n-funds.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "n-funds",
+  "where": "Fund movements note removed"
+ },
+ {
+  "file": "08-pennywell-arts--n-funds.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "n-funds",
+  "where": "Fund movements note removed"
+ },
+ {
+  "file": "07-halvering-safe-rooms--n-company-bs.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "n-company-bs",
+  "where": "Section 477 audit exemption statement removed from the balance sheet page"
+ },
+ {
+  "file": "08-pennywell-arts--n-company-bs.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "n-company-bs",
+  "where": "Section 477 audit exemption statement removed from the balance sheet page"
+ },
+ {
+  "file": "07-halvering-safe-rooms--n-ie.pdf",
+  "charity": "Halvering Safe Rooms Limited",
+  "layout": "Avenir, charitable company (CLG), software-style terse notes, report then examiner then accounts, GBP on first and total rows, note column left, brackets",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "income": 440120
+  },
+  "fault": "n-ie",
+  "where": "SoFA no longer says it incorporates the income and expenditure account"
+ },
+ {
+  "file": "08-pennywell-arts--n-ie.pdf",
+  "charity": "Pennywell Arts Studio Limited",
+  "layout": "Palatino, small arts company (CLG), SORP 2026, accounts before the report, minus signs, no note column, balance sheet last-year column left, plain template-ish wording",
+  "basis": "accruals",
+  "answers": {
+   "kind": "company",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "income": 63230
+  },
+  "fault": "n-ie",
+  "where": "SoFA no longer says it incorporates the income and expenditure account"
  }
 ]

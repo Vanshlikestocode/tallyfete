@@ -247,7 +247,7 @@ export function check(pages: Page[], a: Answers): Result {
   }
   if (wrong.length) put("year", G, "Year end throughout", "sums", `Page ${wrong[0].page} says ${say(wrong[0].iso)}, not ${say(a.end)}. Often a leftover from another year.`, R.tar("the report must give its financial year"), wrong[0]);
   else put("year", G, "Year end throughout", datesIn(all.text).some((d) => d.iso === a.end) ? "seen" : "missing", datesIn(all.text).some((d) => d.iso === a.end) ? `${say(a.end)} throughout, as far as could be read.` : `The year end ${say(a.end)} doesn't appear anywhere.`, R.tar("the report must give its financial year"));
-  const ph = all.find(/\[(insert|name|date|charity|address|amount|delete|your|enter)[^\]]{0,80}\]|\bx{3,}\b|\bDD ?\/ ?MM|\bTBC\b|lorem ipsum|delete as (applicable|appropriate)|please delete|\[(DN|TBA|draft|client|note(?!s? ?\d))\b[^\]]{0,80}\]|\[[^\]]{0,60}(to (provide|confirm|follow|be )|check with)[^\]]{0,60}\]/i);
+  const ph = all.find(/<<[^<>]{1,60}>>|\[(insert|name|date|charity|address|amount|delete|your|enter)[^\]]{0,80}\]|\bx{3,}\b|\bDD ?\/ ?MM|\bTBC\b|lorem ipsum|delete as (applicable|appropriate)|please delete|\[(DN|TBA|draft|client|note(?!s? ?\d))\b[^\]]{0,80}\]|\[[^\]]{0,60}(to (provide|confirm|follow|be )|check with)[^\]]{0,60}\]/i);
   if (ph) put("placeholder", G, "Leftover template wording", "sums", "This looks like wording nobody filled in.", R.bench("report worded correctly"), ph);
 
   // ---- Examiner's report

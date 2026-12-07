@@ -1,0 +1,1375 @@
+{
+ "documents": 156,
+ "charities": 8,
+ "cleanDocuments": 8,
+ "total": {
+  "planted": 148,
+  "caught": 100,
+  "hinted": 18,
+  "missed": 30,
+  "alarms": 4,
+  "clean": 315
+ },
+ "per": {
+  "tar": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "ier": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 8,
+   "alarms": 2
+  },
+  "accounts": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "position": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 8,
+   "alarms": 1
+  },
+  "basis": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "funds": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "cast": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "net": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 1,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "roll": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "bfwd": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "agree": {
+   "planted": 3,
+   "caught": 1,
+   "hinted": 2,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "narrative": {
+   "planted": 3,
+   "caught": 1,
+   "hinted": 0,
+   "missed": 2,
+   "clean": 8,
+   "alarms": 0
+  },
+  "tar-number": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "tar-address": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 8,
+   "alarms": 0
+  },
+  "tar-trustees": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 8,
+   "alarms": 0
+  },
+  "tar-govdoc": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "tar-appoint": {
+   "planted": 3,
+   "caught": 0,
+   "hinted": 2,
+   "missed": 1,
+   "clean": 8,
+   "alarms": 0
+  },
+  "tar-purposes": {
+   "planted": 3,
+   "caught": 0,
+   "hinted": 2,
+   "missed": 1,
+   "clean": 8,
+   "alarms": 0
+  },
+  "tar-benefit": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "tar-achieve": {
+   "planted": 3,
+   "caught": 0,
+   "hinted": 2,
+   "missed": 1,
+   "clean": 8,
+   "alarms": 0
+  },
+  "tar-reserves": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "sign-tar": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 8,
+   "alarms": 0
+  },
+  "sign-accounts": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 8,
+   "alarms": 0
+  },
+  "dates-order": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 8,
+   "alarms": 0
+  },
+  "year": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 8,
+   "alarms": 0
+  },
+  "ier-145": {
+   "planted": 3,
+   "caught": 0,
+   "hinted": 2,
+   "missed": 1,
+   "clean": 6,
+   "alarms": 0
+  },
+  "ier-directions": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 6,
+   "alarms": 0
+  },
+  "ier-records": {
+   "planted": 3,
+   "caught": 3,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 6,
+   "alarms": 0
+  },
+  "ier-accord": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 6,
+   "alarms": 0
+  },
+  "ier-understanding": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 6,
+   "alarms": 0
+  },
+  "ier-identity": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 6,
+   "alarms": 0
+  },
+  "crosscast": {
+   "planted": 3,
+   "caught": 1,
+   "hinted": 2,
+   "missed": 0,
+   "clean": 6,
+   "alarms": 0
+  },
+  "n-cio": {
+   "planted": 0,
+   "caught": 0,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 2,
+   "alarms": 0
+  },
+  "bs": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 4,
+   "alarms": 0
+  },
+  "notes": {
+   "planted": 2,
+   "caught": 1,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 4,
+   "alarms": 1
+  },
+  "comparatives": {
+   "planted": 2,
+   "caught": 1,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 4,
+   "alarms": 0
+  },
+  "tar-review": {
+   "planted": 2,
+   "caught": 0,
+   "hinted": 0,
+   "missed": 2,
+   "clean": 4,
+   "alarms": 0
+  },
+  "ier-form": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 3,
+   "alarms": 0
+  },
+  "ier-qualified": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 2,
+   "alarms": 0
+  },
+  "n-sorp": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 4,
+   "alarms": 0
+  },
+  "n-pbe": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 4,
+   "alarms": 0
+  },
+  "n-going": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 4,
+   "alarms": 0
+  },
+  "n-trusteepay": {
+   "planted": 2,
+   "caught": 1,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 4,
+   "alarms": 0
+  },
+  "n-trusteeexp": {
+   "planted": 2,
+   "caught": 1,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 4,
+   "alarms": 0
+  },
+  "n-fee": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 4,
+   "alarms": 0
+  },
+  "n-staff": {
+   "planted": 2,
+   "caught": 0,
+   "hinted": 2,
+   "missed": 0,
+   "clean": 4,
+   "alarms": 0
+  },
+  "n-60k": {
+   "planted": 2,
+   "caught": 1,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 4,
+   "alarms": 0
+  },
+  "n-related": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 4,
+   "alarms": 0
+  },
+  "n-funds": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 4,
+   "alarms": 0
+  },
+  "tar-plans": {
+   "planted": 2,
+   "caught": 0,
+   "hinted": 2,
+   "missed": 0,
+   "clean": 2,
+   "alarms": 0
+  },
+  "tar-volunteers": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 2,
+   "alarms": 0
+  },
+  "ier-company": {
+   "planted": 2,
+   "caught": 1,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 2,
+   "alarms": 0
+  },
+  "n-company-bs": {
+   "planted": 2,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 0,
+   "clean": 2,
+   "alarms": 0
+  },
+  "n-ie": {
+   "planted": 2,
+   "caught": 1,
+   "hinted": 1,
+   "missed": 0,
+   "clean": 2,
+   "alarms": 0
+  },
+  "deficit": {
+   "planted": 2,
+   "caught": 0,
+   "hinted": 0,
+   "missed": 2,
+   "clean": 0,
+   "alarms": 0
+  },
+  "placeholder": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 0,
+   "alarms": 0
+  },
+  "ier-opinion": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 0,
+   "alarms": 0
+  },
+  "ier-oldact": {
+   "planted": 3,
+   "caught": 2,
+   "hinted": 0,
+   "missed": 1,
+   "clean": 0,
+   "alarms": 0
+  }
+ },
+ "docs": [
+  {
+   "id": "cast",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "R&P account total payments is £350 more than the sum of its lines (carried into the unrestricted/total columns), later lines follow from the shown total",
+   "got": "caught"
+  },
+  {
+   "id": "cast",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "R&P account total payments is £240 more than the sum of its lines (carried into the unrestricted/total columns), later lines follow from the shown total",
+   "got": "caught"
+  },
+  {
+   "id": "cast",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "SoFA total expenditure is £1000 more than the sum of its lines (carried into the unrestricted/total columns), later lines follow from the shown total",
+   "got": "caught"
+  },
+  {
+   "id": "crosscast",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "One receipts row's unrestricted cell is typed £1000 high, so unrestricted + restricted no longer equals the total on that row (and the total row)",
+   "got": "hinted"
+  },
+  {
+   "id": "crosscast",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "One receipts row's unrestricted cell is typed £120 high, so unrestricted + restricted no longer equals the total on that row (and the total row)",
+   "got": "caught"
+  },
+  {
+   "id": "crosscast",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "One income row's unrestricted cell is typed £240 high, so unrestricted + restricted no longer equals the total on that row (and the total row)",
+   "got": "hinted"
+  },
+  {
+   "id": "net",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Net receipts/(payments) line is £1000 above total in less total out, and the later lines flow from the shown figure",
+   "got": "hinted"
+  },
+  {
+   "id": "net",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Net receipts/(payments) line is £120 above total in less total out, and the later lines flow from the shown figure",
+   "got": "caught"
+  },
+  {
+   "id": "net",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Net income/(expenditure) line is £60 above total in less total out, and the later lines flow from the shown figure",
+   "got": "caught"
+  },
+  {
+   "id": "roll",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Closing cash funds is £240 more than opening plus the net movement",
+   "got": "caught"
+  },
+  {
+   "id": "roll",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Closing cash funds is £1000 more than opening plus the net movement",
+   "got": "caught"
+  },
+  {
+   "id": "roll",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Closing funds carried forward is £120 more than opening plus the net movement",
+   "got": "caught"
+  },
+  {
+   "id": "bfwd",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Opening cash funds is £350 different from last year's closing figure shown in the comparative column",
+   "got": "caught"
+  },
+  {
+   "id": "bfwd",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Opening cash funds is £240 different from last year's closing figure shown in the comparative column",
+   "got": "caught"
+  },
+  {
+   "id": "bfwd",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Opening funds brought forward is £1000 different from last year's closing figure shown in the comparative column",
+   "got": "caught"
+  },
+  {
+   "id": "agree",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Statement of assets and liabilities closing funds/cash is £80 different from the closing cash funds in the receipts and payments account (that statement is internally consistent)",
+   "got": "caught"
+  },
+  {
+   "id": "agree",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Statement of assets and liabilities closing funds/cash is £60 different from the closing cash funds in the receipts and payments account (that statement is internally consistent)",
+   "got": "hinted"
+  },
+  {
+   "id": "agree",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Balance sheet closing funds/cash is £240 different from the SoFA funds carried forward (that statement is internally consistent)",
+   "got": "hinted"
+  },
+  {
+   "id": "bs",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Balance sheet net current assets is mis-added by £350, so net assets no longer equal total funds",
+   "got": "caught"
+  },
+  {
+   "id": "bs",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Balance sheet total current assets is mis-added by £240, so net assets no longer equal total funds",
+   "got": "caught"
+  },
+  {
+   "id": "notes",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "The inc note first line is typed too high by £80 so the note total does not agree with the face of the accounts",
+   "got": "missed"
+  },
+  {
+   "id": "notes",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "The inc note first line is typed too high by £350 so the note total does not agree with the face of the accounts",
+   "got": "caught"
+  },
+  {
+   "id": "narrative",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Trustees' report quotes unrestricted reserves as a figure that differs from the accounts by £3100",
+   "got": "missed"
+  },
+  {
+   "id": "narrative",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Trustees' report quotes total income as a figure that differs from the accounts by £2400",
+   "got": "caught"
+  },
+  {
+   "id": "narrative",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Trustees' report quotes unrestricted reserves as a figure that differs from the accounts by £3100",
+   "got": "missed"
+  },
+  {
+   "id": "comparatives",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "SoFA has no last-year column (balance sheet comparatives remain)",
+   "got": "missed"
+  },
+  {
+   "id": "comparatives",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "SoFA has no last-year column (balance sheet comparatives remain)",
+   "got": "caught"
+  },
+  {
+   "id": "accounts",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Receipts and payments account page is missing entirely",
+   "got": "caught"
+  },
+  {
+   "id": "accounts",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Receipts and payments account page is missing entirely",
+   "got": "caught"
+  },
+  {
+   "id": "accounts",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Statement of financial activities page is missing entirely",
+   "got": "caught"
+  },
+  {
+   "id": "position",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Statement of assets and liabilities is missing (approval block left on its page)",
+   "got": "caught"
+  },
+  {
+   "id": "position",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Statement of assets and liabilities is missing (approval block left on its page)",
+   "got": "missed"
+  },
+  {
+   "id": "position",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Balance sheet is missing (approval block left on its page)",
+   "got": "caught"
+  },
+  {
+   "id": "tar",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Trustees' annual report absent from the document",
+   "got": "caught"
+  },
+  {
+   "id": "tar",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Trustees' annual report absent from the document",
+   "got": "caught"
+  },
+  {
+   "id": "tar",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Trustees' annual report absent from the document",
+   "got": "caught"
+  },
+  {
+   "id": "ier",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Independent examiner's report absent from the document",
+   "got": "caught"
+  },
+  {
+   "id": "ier",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Independent examiner's report absent from the document",
+   "got": "caught"
+  },
+  {
+   "id": "ier",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Independent examiner's report absent from the document",
+   "got": "missed"
+  },
+  {
+   "id": "basis",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Document is a receipts and payments account but the answers say the entity is a company (R&P not allowed)",
+   "got": "caught"
+  },
+  {
+   "id": "basis",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Document is a receipts and payments account but the answers say the entity is a company (R&P not allowed)",
+   "got": "caught"
+  },
+  {
+   "id": "basis",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Year ends before 30 Sep 2026 and a legacy line lifts receipts above the £250,000 R&P limit (answers.income reflects it)",
+   "got": "caught"
+  },
+  {
+   "id": "funds",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Statement of assets and liabilities shows no unrestricted/restricted fund analysis although restricted grant money is held",
+   "got": "caught"
+  },
+  {
+   "id": "funds",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Statement of assets and liabilities shows no unrestricted/restricted fund analysis although restricted grant money is held",
+   "got": "caught"
+  },
+  {
+   "id": "tar-number",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Registered charity number removed from the report (and from running heads/headings everywhere)",
+   "got": "caught"
+  },
+  {
+   "id": "tar-number",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Registered charity number removed from the report (and from running heads/headings everywhere)",
+   "got": "caught"
+  },
+  {
+   "id": "tar-number",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Registered charity number removed from the report (and from running heads/headings everywhere)",
+   "got": "caught"
+  },
+  {
+   "id": "tar-address",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Charity's address removed from the report",
+   "got": "caught"
+  },
+  {
+   "id": "tar-address",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Charity's address removed from the report",
+   "got": "caught"
+  },
+  {
+   "id": "tar-address",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Charity's address removed from the report",
+   "got": "missed"
+  },
+  {
+   "id": "tar-trustees",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "List of trustees' names removed (only the signing trustee's name remains in the signature)",
+   "got": "missed"
+  },
+  {
+   "id": "tar-trustees",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "List of trustees' names removed (only the signing trustee's name remains in the signature)",
+   "got": "caught"
+  },
+  {
+   "id": "tar-trustees",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "List of trustees' names removed (only the signing trustee's name remains in the signature)",
+   "got": "caught"
+  },
+  {
+   "id": "tar-govdoc",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Report paragraph(s) on govdoc removed",
+   "got": "caught"
+  },
+  {
+   "id": "tar-govdoc",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Report paragraph(s) on govdoc removed",
+   "got": "caught"
+  },
+  {
+   "id": "tar-govdoc",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Report paragraph(s) on govdoc removed",
+   "got": "caught"
+  },
+  {
+   "id": "tar-appoint",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Report paragraph(s) on appoint removed",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-appoint",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Report paragraph(s) on appoint removed",
+   "got": "missed"
+  },
+  {
+   "id": "tar-appoint",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Report paragraph(s) on appoint removed",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-purposes",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Report paragraph(s) on purposes removed",
+   "got": "missed"
+  },
+  {
+   "id": "tar-purposes",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Report paragraph(s) on purposes removed",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-purposes",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Report paragraph(s) on purposes removed",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-benefit",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Report paragraph(s) on benefit removed",
+   "got": "caught"
+  },
+  {
+   "id": "tar-benefit",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Report paragraph(s) on benefit removed",
+   "got": "caught"
+  },
+  {
+   "id": "tar-benefit",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Report paragraph(s) on benefit removed",
+   "got": "caught"
+  },
+  {
+   "id": "tar-achieve",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Report paragraph(s) on achieve removed",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-achieve",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Report paragraph(s) on achieve removed",
+   "got": "missed"
+  },
+  {
+   "id": "tar-achieve",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Report paragraph(s) on achieve removed",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-reserves",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Report paragraph(s) on reserves removed",
+   "got": "caught"
+  },
+  {
+   "id": "tar-reserves",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Report paragraph(s) on reserves removed",
+   "got": "caught"
+  },
+  {
+   "id": "tar-reserves",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Report paragraph(s) on reserves removed",
+   "got": "caught"
+  },
+  {
+   "id": "tar-review",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Report paragraph(s) on review removed",
+   "got": "missed"
+  },
+  {
+   "id": "tar-review",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Report paragraph(s) on review removed",
+   "got": "missed"
+  },
+  {
+   "id": "tar-plans",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Report paragraph(s) on plans removed",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-plans",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Report paragraph(s) on plans removed",
+   "got": "hinted"
+  },
+  {
+   "id": "tar-volunteers",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Report paragraph(s) on volunteers removed",
+   "got": "caught"
+  },
+  {
+   "id": "tar-volunteers",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Report paragraph(s) on volunteers removed",
+   "got": "caught"
+  },
+  {
+   "id": "deficit",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Restricted fund \"Bereaved parents appeal\" closes negative and the report gives no explanation",
+   "got": "missed"
+  },
+  {
+   "id": "deficit",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Restricted fund \"Signal box heritage grant\" closes negative and the report gives no explanation",
+   "got": "missed"
+  },
+  {
+   "id": "sign-tar",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Trustees' report signature block unsigned and undated",
+   "got": "caught"
+  },
+  {
+   "id": "sign-tar",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Trustees' report signature block signed but undated",
+   "got": "caught"
+  },
+  {
+   "id": "sign-tar",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Trustees' report signature block unsigned and undated",
+   "got": "missed"
+  },
+  {
+   "id": "sign-accounts",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Accounts approval block signed but undated",
+   "got": "caught"
+  },
+  {
+   "id": "sign-accounts",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Accounts approval block unsigned and undated",
+   "got": "caught"
+  },
+  {
+   "id": "sign-accounts",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Accounts approval block signed but undated",
+   "got": "caught"
+  },
+  {
+   "id": "dates-order",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Examiner's report dated nine days before the trustees' approval date",
+   "got": "missed"
+  },
+  {
+   "id": "dates-order",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Examiner's report dated nine days before the trustees' approval date",
+   "got": "caught"
+  },
+  {
+   "id": "dates-order",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Examiner's report dated nine days before the trustees' approval date",
+   "got": "caught"
+  },
+  {
+   "id": "year",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Wrong year end (one year early) in the accounts heading",
+   "got": "missed"
+  },
+  {
+   "id": "year",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Wrong year end (one year early) in the examiner's report",
+   "got": "caught"
+  },
+  {
+   "id": "year",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Wrong year end (one year early) in the examiner's report",
+   "got": "caught"
+  },
+  {
+   "id": "placeholder",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Leftover template text \"XXXX - to be completed before sign-off\" in the ier",
+   "got": "caught"
+  },
+  {
+   "id": "placeholder",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Leftover template text \"TBC by treasurer\" in the tar",
+   "got": "caught"
+  },
+  {
+   "id": "placeholder",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Leftover template text \"<<insert date>>\" in the tar",
+   "got": "missed"
+  },
+  {
+   "id": "ier-145",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Examiner says nothing about section 145 of the Charities Act 2011",
+   "got": "hinted"
+  },
+  {
+   "id": "ier-145",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Examiner says nothing about section 145 of the Charities Act 2011",
+   "got": "missed"
+  },
+  {
+   "id": "ier-145",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Examiner says nothing about section 145 of the Charities Act 2011",
+   "got": "hinted"
+  },
+  {
+   "id": "ier-directions",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Reference to Commission Directions under s145(5)(b) removed",
+   "got": "missed"
+  },
+  {
+   "id": "ier-directions",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Reference to Commission Directions under s145(5)(b) removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-directions",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Reference to Commission Directions under s145(5)(b) removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-records",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Statement about accounting records (section 130/386) removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-records",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Statement about accounting records (section 130/386) removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-records",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Statement about accounting records (section 130/386) removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-accord",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Statement that the accounts accord with the records removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-accord",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Statement that the accounts accord with the records removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-accord",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Statement that the accounts accord with the records removed",
+   "got": "missed"
+  },
+  {
+   "id": "ier-understanding",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "'Proper understanding' statement removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-understanding",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "'Proper understanding' statement removed",
+   "got": "missed"
+  },
+  {
+   "id": "ier-understanding",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "'Proper understanding' statement removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-identity",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Examiner's address missing from the report",
+   "got": "missed"
+  },
+  {
+   "id": "ier-identity",
+   "charity": "Wenlow Green Allotment and Community Garden Association",
+   "where": "Examiner's date missing from the report",
+   "got": "caught"
+  },
+  {
+   "id": "ier-identity",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Examiner's address missing from the report",
+   "got": "caught"
+  },
+  {
+   "id": "ier-qualified",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Listed-body statement removed although income exceeds £250,000",
+   "got": "caught"
+  },
+  {
+   "id": "ier-qualified",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Listed-body statement removed although income exceeds £250,000",
+   "got": "caught"
+  },
+  {
+   "id": "ier-opinion",
+   "charity": "Fennimore Village Hall Trust",
+   "where": "Report adds an audit-style true and fair opinion",
+   "got": "caught"
+  },
+  {
+   "id": "ier-opinion",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Report adds an audit-style true and fair opinion",
+   "got": "caught"
+  },
+  {
+   "id": "ier-opinion",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Report adds an audit-style true and fair opinion",
+   "got": "missed"
+  },
+  {
+   "id": "ier-oldact",
+   "charity": "Sandry Rise Youth Sports CIO",
+   "where": "Report cites Charities Act 1993 sections 43/41 instead of the 2011 Act",
+   "got": "caught"
+  },
+  {
+   "id": "ier-oldact",
+   "charity": "Larkmoor Community Pantry CIO",
+   "where": "Report cites Charities Act 1993 sections 43/41 instead of the 2011 Act",
+   "got": "missed"
+  },
+  {
+   "id": "ier-oldact",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Report cites Charities Act 1993 sections 43/41 instead of the 2011 Act",
+   "got": "caught"
+  },
+  {
+   "id": "ier-form",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Third statement on section 396 and SORP removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-form",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Third statement on Accounts and Reports Regulations form and content removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-company",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Statement that no audit is required under Part 16 of the Companies Act 2006 removed",
+   "got": "caught"
+  },
+  {
+   "id": "ier-company",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Statement that no audit is required under Part 16 of the Companies Act 2006 removed",
+   "got": "missed"
+  },
+  {
+   "id": "n-sorp",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Basis note cites the wrong SORP edition (2019)",
+   "got": "caught"
+  },
+  {
+   "id": "n-sorp",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Basis note cites the 2015 SORP/FRSSE",
+   "got": "caught"
+  },
+  {
+   "id": "n-pbe",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Public benefit entity statement removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-pbe",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Public benefit entity statement removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-going",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Going concern statement removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-going",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Going concern statement removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-trusteepay",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Trustee remuneration statement removed",
+   "got": "missed"
+  },
+  {
+   "id": "n-trusteepay",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Trustee remuneration statement removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-trusteeexp",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Trustee expenses statement removed",
+   "got": "missed"
+  },
+  {
+   "id": "n-trusteeexp",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Trustee expenses statement removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-fee",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Independent examiner's fee statement removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-fee",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Independent examiner's fee statement removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-staff",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Average number of employees statement removed (staff cost table stays)",
+   "got": "hinted"
+  },
+  {
+   "id": "n-staff",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Average number of employees statement removed (staff cost table stays)",
+   "got": "hinted"
+  },
+  {
+   "id": "n-60k",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Over-£60,000 employee benefits statement removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-60k",
+   "charity": "Ferncliffe Light Railway Preservation Trust",
+   "where": "Over-£60,000 employee benefits statement removed",
+   "got": "missed"
+  },
+  {
+   "id": "n-related",
+   "charity": "Brindle Hythe Bereavement Support CIO",
+   "where": "Related party transactions statement removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-related",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Related party transactions statement removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-funds",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Fund movements note removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-funds",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Fund movements note removed",
+   "got": "caught"
+  },
+  {
+   "id": "n-company-bs",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "Section 477 audit exemption statement removed from the balance sheet page",
+   "got": "caught"
+  },
+  {
+   "id": "n-company-bs",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "Section 477 audit exemption statement removed from the balance sheet page",
+   "got": "caught"
+  },
+  {
+   "id": "n-ie",
+   "charity": "Halvering Safe Rooms Limited",
+   "where": "SoFA no longer says it incorporates the income and expenditure account",
+   "got": "caught"
+  },
+  {
+   "id": "n-ie",
+   "charity": "Pennywell Arts Studio Limited",
+   "where": "SoFA no longer says it incorporates the income and expenditure account",
+   "got": "hinted"
+  }
+ ],
+ "alarms": [
+  "ALARM 01-wenlow-allotments--clean.pdf position: No statement of assets and liabilities was found.",
+  "ALARM 04-larkmoor-pantry--clean.pdf ier: No independent examiner's report was found. Fine if you haven't written it yet.",
+  "ALARM 06-ferncliffe-railway--clean.pdf ier: No independent examiner's report was found. Fine if you haven't written it yet.",
+  "ALARM 07-halvering-safe-rooms--clean.pdf notes: \"Raising funds\" is £9,400 on page 4, but that figure isn't in note 3 on page 6."
+ ]
+}

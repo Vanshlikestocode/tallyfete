@@ -1,0 +1,70 @@
+hint  03-sandry-rise-sports--crosscast.pdf One receipts row's unrestricted cell is typed £1000 high, so unrestricted + restricted no longer equals the total on that row (and the total row)
+hint  06-ferncliffe-railway--crosscast.pdf One income row's unrestricted cell is typed £240 high, so unrestricted + restricted no longer equals the total on that row (and the total row)
+hint  03-sandry-rise-sports--net.pdf Net receipts/(payments) line is £1000 above total in less total out, and the later lines flow from the shown figure
+hint  03-sandry-rise-sports--agree.pdf Statement of assets and liabilities closing funds/cash is £60 different from the closing cash funds in the receipts and payments account (that statement is internally consistent)
+hint  06-ferncliffe-railway--agree.pdf Balance sheet closing funds/cash is £240 different from the SoFA funds carried forward (that statement is internally consistent)
+MISS  08-pennywell-arts--notes.pdf The inc note first line is typed too high by £80 so the note total does not agree with the face of the accounts ()
+MISS  01-wenlow-allotments--narrative.pdf Trustees' report quotes unrestricted reserves as a figure that differs from the accounts by £3100 ()
+MISS  05-brindle-hythe-bereavement--narrative.pdf Trustees' report quotes unrestricted reserves as a figure that differs from the accounts by £3100 ()
+MISS  06-ferncliffe-railway--comparatives.pdf SoFA has no last-year column (balance sheet comparatives remain) ()
+MISS  01-wenlow-allotments--position.pdf Statement of assets and liabilities is missing (approval block left on its page) ()
+MISS  06-ferncliffe-railway--ier.pdf Independent examiner's report absent from the document ()
+MISS  06-ferncliffe-railway--tar-address.pdf Charity's address removed from the report ()
+MISS  03-sandry-rise-sports--tar-trustees.pdf List of trustees' names removed (only the signing trustee's name remains in the signature) ()
+hint  01-wenlow-allotments--tar-appoint.pdf Report paragraph(s) on appoint removed
+MISS  02-fennimore-hall--tar-appoint.pdf Report paragraph(s) on appoint removed ()
+hint  05-brindle-hythe-bereavement--tar-appoint.pdf Report paragraph(s) on appoint removed
+MISS  02-fennimore-hall--tar-purposes.pdf Report paragraph(s) on purposes removed ()
+hint  03-sandry-rise-sports--tar-purposes.pdf Report paragraph(s) on purposes removed
+hint  06-ferncliffe-railway--tar-purposes.pdf Report paragraph(s) on purposes removed
+hint  04-larkmoor-pantry--tar-achieve.pdf Report paragraph(s) on achieve removed
+MISS  01-wenlow-allotments--tar-achieve.pdf Report paragraph(s) on achieve removed ()
+hint  08-pennywell-arts--tar-achieve.pdf Report paragraph(s) on achieve removed
+MISS  06-ferncliffe-railway--tar-review.pdf Report paragraph(s) on review removed ()
+MISS  07-halvering-safe-rooms--tar-review.pdf Report paragraph(s) on review removed ()
+hint  06-ferncliffe-railway--tar-plans.pdf Report paragraph(s) on plans removed
+hint  08-pennywell-arts--tar-plans.pdf Report paragraph(s) on plans removed
+MISS  05-brindle-hythe-bereavement--deficit.pdf Restricted fund "Bereaved parents appeal" closes negative and the report gives no explanation ()
+MISS  06-ferncliffe-railway--deficit.pdf Restricted fund "Signal box heritage grant" closes negative and the report gives no explanation ()
+MISS  06-ferncliffe-railway--sign-tar.pdf Trustees' report signature block unsigned and undated ()
+MISS  04-larkmoor-pantry--dates-order.pdf Examiner's report dated nine days before the trustees' approval date ()
+MISS  01-wenlow-allotments--year.pdf Wrong year end (one year early) in the accounts heading ()
+MISS  06-ferncliffe-railway--placeholder.pdf Leftover template text "<<insert date>>" in the tar ()
+hint  03-sandry-rise-sports--ier-145.pdf Examiner says nothing about section 145 of the Charities Act 2011
+MISS  04-larkmoor-pantry--ier-145.pdf Examiner says nothing about section 145 of the Charities Act 2011 ()
+hint  07-halvering-safe-rooms--ier-145.pdf Examiner says nothing about section 145 of the Charities Act 2011
+MISS  04-larkmoor-pantry--ier-directions.pdf Reference to Commission Directions under s145(5)(b) removed ()
+MISS  06-ferncliffe-railway--ier-accord.pdf Statement that the accounts accord with the records removed ()
+MISS  04-larkmoor-pantry--ier-understanding.pdf 'Proper understanding' statement removed ()
+MISS  04-larkmoor-pantry--ier-identity.pdf Examiner's address missing from the report ()
+MISS  06-ferncliffe-railway--ier-opinion.pdf Report adds an audit-style true and fair opinion ()
+MISS  04-larkmoor-pantry--ier-oldact.pdf Report cites Charities Act 1993 sections 43/41 instead of the 2011 Act ()
+MISS  08-pennywell-arts--ier-company.pdf Statement that no audit is required under Part 16 of the Companies Act 2006 removed ()
+MISS  05-brindle-hythe-bereavement--n-trusteepay.pdf Trustee remuneration statement removed ()
+MISS  06-ferncliffe-railway--n-trusteeexp.pdf Trustee expenses statement removed ()
+hint  08-pennywell-arts--n-staff.pdf Average number of employees statement removed (staff cost table stays)
+hint  05-brindle-hythe-bereavement--n-staff.pdf Average number of employees statement removed (staff cost table stays)
+MISS  06-ferncliffe-railway--n-60k.pdf Over-£60,000 employee benefits statement removed ()
+hint  08-pennywell-arts--n-ie.pdf SoFA no longer says it incorporates the income and expenditure account
+ALARM 01-wenlow-allotments--clean.pdf position: No statement of assets and liabilities was found.
+unsure 01-wenlow-allotments--clean.pdf agree: Couldn't read enough of the figures to check this. Do it by hand.
+unsure 01-wenlow-allotments--clean.pdf tar-reserves: Something close is there, but not clearly this.
+unsure 03-sandry-rise-sports--clean.pdf bfwd: Couldn't read enough of the figures to check this. Do it by hand.
+unsure 03-sandry-rise-sports--clean.pdf n-cio: A CIO must note any guarantee or secured debt. Nothing mentions one, so ask the trustees.
+ALARM 04-larkmoor-pantry--clean.pdf ier: No independent examiner's report was found. Fine if you haven't written it yet.
+unsure 04-larkmoor-pantry--clean.pdf dates-order: Couldn't find both dates. You must sign after the trustees approve.
+unsure 04-larkmoor-pantry--clean.pdf n-cio: A CIO must note any guarantee or secured debt. Nothing mentions one, so ask the trustees.
+ALARM 06-ferncliffe-railway--clean.pdf ier: No independent examiner's report was found. Fine if you haven't written it yet.
+unsure 06-ferncliffe-railway--clean.pdf notes: Couldn't read enough of the figures to check this. Do it by hand.
+unsure 06-ferncliffe-railway--clean.pdf dates-order: Couldn't find both dates. You must sign after the trustees approve.
+unsure 06-ferncliffe-railway--clean.pdf n-funds: Something close is there, but not clearly this.
+ALARM 07-halvering-safe-rooms--clean.pdf notes: "Raising funds" is £9,400 on page 4, but that figure isn't in note 3 on page 6.
+unsure 08-pennywell-arts--clean.pdf notes: Couldn't read enough of the figures to check this. Do it by hand.
+{
+  planted: 148,
+  caught: 100,
+  hinted: 18,
+  missed: 30,
+  alarms: 4,
+  clean: 315
+} clean documents 8

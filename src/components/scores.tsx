@@ -32,7 +32,7 @@ export function Scores() {
                 <tr key={id} className="border-t border-edge/40">
                   <th scope="row" className="py-1 pr-3 font-normal leading-tight">{name}</th>
                   <td>{per[id].planted ? <div className="flex flex-wrap">{docs.filter((d) => d.id === id).map((d) => <button key={d.i} className="grid min-h-9 min-w-7 cursor-pointer place-items-center rounded transition-transform hover:scale-125 aria-pressed:bg-white" aria-pressed={at === d.i} aria-label={`${LOOK[d.got].word}: ${name}, ${d.charity}`} onClick={() => setAt(d.i)} onPointerEnter={(e) => e.pointerType === "mouse" && setAt(d.i)}><Flag got={d.got} /></button>)}</div> : <span className="text-muted">Not tested</span>}</td>
-                  <td className={`pl-2 text-right tabular-nums ${per[id].alarms ? "font-semibold text-red" : ""}`}>{per[id].clean ? `${per[id].alarms} of ${per[id].clean}` : ""}</td>
+                  <td className={`pl-2 text-right tabular-nums ${per[id].alarms ? "font-bold" : ""}`}>{per[id].clean ? `${per[id].alarms} of ${per[id].clean}` : ""}</td>
                 </tr>))}</tbody>
             </table>
           </section>
