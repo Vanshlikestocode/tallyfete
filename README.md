@@ -1,5 +1,11 @@
 # Tallyfete
 
+**[Try it live](https://tallyfete.vercel.app)**: no sign-up needed.
+
+[![Tallyfete home page](docs/images/home.jpg)](https://tallyfete.vercel.app)
+
+![Tallyfete in use](docs/images/in-use.jpg)
+
 For independent examiners of small charities in England and Wales. Open the draft accounts (PDF) and get a list of what's
 missing and what doesn't add up, with the page and the rule. It runs in the browser; the file isn't uploaded.
 
